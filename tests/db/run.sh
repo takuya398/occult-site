@@ -18,6 +18,7 @@ end \$\$"
 # Supabase の既定(新しいテーブルに全権限が付く)を再現する
 q -c "grant usage on schema public to anon, authenticated, service_role;
       alter default privileges in schema public grant all on tables to anon, authenticated, service_role;
+      alter default privileges in schema public grant all on sequences to anon, authenticated, service_role;
       alter default privileges in schema public grant all on functions to anon, authenticated, service_role;"
 q -f docs/sql/admin_auth_migration.sql
 q -f docs/sql/admin_auth_migration.sql 2>/dev/null && echo "ok   re-run"
@@ -27,6 +28,7 @@ for role in anon authenticated; do
   denied $role "insert into admin_sessions values ('x', now())"
   denied $role "delete from admin_login_attempts"
   denied $role "select admin_register_login_attempt('x')"
+  denied $role "select nextval('admin_login_attempts_id_seq')"
 done
 
 call() { q -c "set role service_role" -c "select admin_register_login_attempt('$1')"; }

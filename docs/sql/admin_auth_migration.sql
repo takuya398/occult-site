@@ -19,6 +19,7 @@ create index if not exists admin_login_attempts_ip_idx on public.admin_login_att
 alter table public.admin_sessions enable row level security;
 alter table public.admin_login_attempts enable row level security;
 revoke all on public.admin_sessions, public.admin_login_attempts from public, anon, authenticated;
+revoke all on sequence public.admin_login_attempts_id_seq from public, anon, authenticated;
 grant select, insert, delete on public.admin_sessions, public.admin_login_attempts to service_role;
 
 -- 15分あたり 接続元ごとに5回、全体で100回まで。24時間を過ぎた記録は削除する。
