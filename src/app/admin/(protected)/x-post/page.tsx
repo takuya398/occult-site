@@ -1,3 +1,4 @@
+import { requireAdminPage } from "@/lib/admin/session";
 import { getSpotEntriesFromArticles } from "@/lib/spot-articles";
 import XPostClient from "./XPostClient";
 
@@ -5,6 +6,7 @@ export const dynamic = "force-dynamic";
 export const metadata = { robots: { index: false, follow: false } };
 
 export default async function XPostPage() {
+  await requireAdminPage();
   const spots = await getSpotEntriesFromArticles();
 
   const articles = spots.map((s) => ({

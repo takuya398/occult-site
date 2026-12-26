@@ -1,3 +1,4 @@
+import { requireAdminPage } from "@/lib/admin/session";
 import { createAdminClient } from "@/lib/supabase-admin";
 import { formatBoardDate } from "@/lib/experiences/format";
 import type { ExperienceReport } from "@/lib/experiences/types";
@@ -6,6 +7,7 @@ export const dynamic = "force-dynamic";
 export const metadata = { robots: { index: false, follow: false } };
 
 export default async function AdminExperienceReportsPage() {
+  await requireAdminPage();
   const supabase = createAdminClient();
   const { data, error } = await supabase
     .from("experience_reports")

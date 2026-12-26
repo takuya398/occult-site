@@ -23,7 +23,13 @@ export default function AdminLoginPage() {
     if (res.ok) {
       router.push("/admin/experiences");
     } else {
-      setError("パスワードが違います");
+      setError(
+        res.status === 429
+          ? "試行回数が多すぎます。15分ほど待ってから再度お試しください"
+          : res.status === 401
+            ? "パスワードが違います"
+            : "現在ログインできません。設定を確認してください",
+      );
       setLoading(false);
     }
   }

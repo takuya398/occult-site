@@ -8,7 +8,9 @@
     "prebuild": "npm run validate",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint"
+    "lint": "eslint",
+    "test": "tsx --test tests/*.test.ts",
+    "test:db": "tests/db/run.sh"
   },
   "dependencies": {
     "@supabase/supabase-js": "^2.99.1",
