@@ -7,14 +7,17 @@ import type { Experience } from "@/lib/experiences/types";
 type Props = { spotSlug: string };
 
 export default async function SpotExperienceSection({ spotSlug }: Props) {
-  const supabase = createAdminClient();
-  const { data } = await supabase
-    .from("experiences")
-    .select("id, story_no, slug, title, like_count, comment_count")
-    .eq("related_spot_slug", spotSlug)
-    .eq("status", "published")
-    .order("like_count", { ascending: false })
-    .limit(5);
+  // Preview には管理用キーを置かないので、体験談の一覧を省いてビルドできるようにする
+  const skip = process.env.VERCEL_ENV === "preview" && !process.env.SUPABASE_SERVICE_ROLE_KEY;
+  const { data } = skip
+    ? { data: null }
+    : await createAdminClient()
+        .from("experiences")
+        .select("id, story_no, slug, title, like_count, comment_count")
+        .eq("related_spot_slug", spotSlug)
+        .eq("status", "published")
+        .order("like_count", { ascending: false })
+        .limit(5);
 
   const experiences = (data ?? []) as Pick<
     Experience,
