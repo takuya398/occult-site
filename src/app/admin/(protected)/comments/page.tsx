@@ -1,9 +1,11 @@
+import { requireAdminPage } from "@/lib/admin/session";
 import { createAdminClient } from "@/lib/supabase-admin";
 import CommentsClient, { type AdminComment } from "./CommentsClient";
 
 export const dynamic = "force-dynamic";
 
 export default async function AdminCommentsPage() {
+  await requireAdminPage();
   const supabase = createAdminClient();
   const { data, error } = await supabase
     .from("comments")

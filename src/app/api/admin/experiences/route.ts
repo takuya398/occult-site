@@ -1,15 +1,14 @@
 import { type NextRequest, NextResponse } from "next/server";
-import { cookies } from "next/headers";
+import { isSameOrigin } from "@/lib/admin/request";
+import { isAdmin } from "@/lib/admin/session";
 import { createAdminClient } from "@/lib/supabase-admin";
 import type { ExperienceStatus } from "@/lib/experiences/types";
 
-async function isAdmin(): Promise<boolean> {
-  const cookieStore = await cookies();
-  return cookieStore.get("admin_token")?.value === process.env.ADMIN_PASSWORD;
-}
-
 // 管理操作（ステータス変更）
 export async function PATCH(req: NextRequest) {
+  if (!isSameOrigin(req.headers)) {
+    return NextResponse.json({ error: "Forbidden" }, { status: 403 });
+  }
   if (!(await isAdmin())) {
     return NextResponse.json({ error: "Unauthorized" }, { status: 401 });
   }
