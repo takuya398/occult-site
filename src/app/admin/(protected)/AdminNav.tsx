@@ -7,6 +7,7 @@ import { useState } from "react";
 const LINKS = [
   { href: "/admin/experiences", label: "体験談" },
   { href: "/admin/comments", label: "記事コメント" },
+  { href: "/admin/experience-comments", label: "体験談コメント" },
   { href: "/admin/experience-reports", label: "通報" },
   { href: "/admin/x-post", label: "X投稿" },
 ];
