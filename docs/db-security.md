@@ -1,7 +1,8 @@
 # データベースの権限設計
 
 - ブラウザは Supabase に直接接続しない。すべてサーバー経由。
-- 読み取り(公開データ): `src/lib/supabase.ts`(anon)。許可した列のみ。
+- anon(`src/lib/supabase.ts`、サーバー専用)で読めるのは `comments`、`experience_comments`、`spot_likes` の許可した列のみ。
+- 体験談本体などの公開データは、サーバーで service_role を使い、`published` に絞って読む。
 - 書き込み・管理: `src/lib/supabase-admin.ts`(service_role、サーバー専用)。
 - 回数制限・いいね・通報は DB 関数でまとめて処理する。
 

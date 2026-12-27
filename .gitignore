@@ -39,3 +39,8 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# Claude Code の個人用ファイル
+.claude/settings.local.json
+.claude/*.local.md
+CLAUDE.local.md
