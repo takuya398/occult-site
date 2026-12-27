@@ -1,0 +1,7 @@
+-- 記録: PR-A より前に本番で実行済みの緊急修正。再実行は不要。
+-- alter table public.comment_likes enable row level security;
+-- "Insert comments" ポリシー: with check (is_approved = false and coalesce(good_count,0) = 0)
+-- drop policy "experiences_insert_anon" on public.experiences;
+-- drop policy "comments_insert_anon" on public.experience_comments;
+-- create_experience_comment / update_experience_comment_status:
+--   public, anon, authenticated の execute を取り消し、service_role に付与

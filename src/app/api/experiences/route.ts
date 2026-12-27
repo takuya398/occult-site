@@ -3,7 +3,10 @@ import { headers } from "next/headers";
 import { createAdminClient } from "@/lib/supabase-admin";
 import { validateExperienceTitle, validateExperienceBody, validateDisplayName } from "@/lib/experiences/validate";
 import { generateExperienceSlug } from "@/lib/experiences/slugify";
-import { hashIp, hashUserAgent, checkRateLimit, recordRateLimit } from "@/lib/experiences/rateLimit";
+import { hashIp, hashUserAgent, consumeRateLimit } from "@/lib/experiences/rateLimit";
+import { isClientKey, readJsonObject } from "@/lib/api/input";
+import { GENRES } from "@/lib/experiences/types";
+import { PREFECTURE_ORDER } from "@/constants/prefectures";
 import { getSpotEntriesFromArticles } from "@/lib/spot-articles";
 
 export async function POST(req: NextRequest) {
@@ -13,21 +16,8 @@ export async function POST(req: NextRequest) {
   const ipHash = hashIp(ip);
   const uaHash = hashUserAgent(ua);
 
-  // レート制限チェック
-  const allowed = await checkRateLimit("experience", ipHash);
-  if (!allowed) {
-    return NextResponse.json(
-      { error: "短時間に複数回投稿することはできません。しばらく待ってから再度お試しください。" },
-      { status: 429 }
-    );
-  }
-
-  let body: Record<string, unknown>;
-  try {
-    body = await req.json();
-  } catch {
-    return NextResponse.json({ error: "Invalid JSON" }, { status: 400 });
-  }
+  const body = await readJsonObject(req);
+  if (!body) return NextResponse.json({ error: "Invalid JSON" }, { status: 400 });
 
   // Honeypot
   if (body.website) {
@@ -54,10 +44,14 @@ export async function POST(req: NextRequest) {
   const nameResult = validateDisplayName(displayName);
   if (!nameResult.ok) return NextResponse.json({ error: nameResult.message }, { status: 400 });
 
-  if (!prefecture) return NextResponse.json({ error: "都道府県を選択してください。" }, { status: 400 });
-  if (!genre) return NextResponse.json({ error: "体験ジャンルを選択してください。" }, { status: 400 });
-  if (scareLevel < 1 || scareLevel > 5 || isNaN(scareLevel)) {
+  if (![...PREFECTURE_ORDER, "不明", "海外"].includes(prefecture as never)) return NextResponse.json({ error: "都道府県を選択してください。" }, { status: 400 });
+  if (!GENRES.includes(genre as never)) return NextResponse.json({ error: "体験ジャンルを選択してください。" }, { status: 400 });
+  if (!Number.isInteger(scareLevel) || scareLevel < 1 || scareLevel > 5) {
     return NextResponse.json({ error: "怖さレベルを選択してください。" }, { status: 400 });
+  }
+
+  if (title.length > 100 || (placeName && placeName.length > 100) || (guestKey && !isClientKey(guestKey))) {
+    return NextResponse.json({ error: "タイトル・場所名は100文字以内で入力してください。" }, { status: 400 });
   }
 
   // related_spot_slug のバリデーション
@@ -70,6 +64,14 @@ export async function POST(req: NextRequest) {
 
   // 投稿ステータス決定（bodyResult.status で pending/published が決まる）
   const status = "pending"; // 必ず pending から → 管理者承認で published
+
+  // 入力チェックを通ったものだけを回数に数える
+  if (!(await consumeRateLimit("experience", ipHash, uaHash, guestKey ?? undefined))) {
+    return NextResponse.json(
+      { error: "短時間に複数回投稿することはできません。しばらく待ってから再度お試しください。" },
+      { status: 429 }
+    );
+  }
 
   const adminClient = createAdminClient();
 
@@ -100,9 +102,6 @@ export async function POST(req: NextRequest) {
 
   const slug = generateExperienceSlug(title, placeName ?? null, inserted.story_no);
   await adminClient.from("experiences").update({ slug }).eq("id", inserted.id);
-
-  // レート制限記録
-  await recordRateLimit("experience", ipHash, uaHash, guestKey ?? undefined);
 
   return NextResponse.json({ ok: true, story_no: inserted.story_no, slug });
 }

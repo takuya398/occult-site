@@ -1,7 +1,7 @@
 import { type Metadata } from "next";
 import { notFound, redirect } from "next/navigation";
 import Link from "next/link";
-import { createAdminClient } from "@/lib/supabase-admin";
+import { createAdminClient, isPreviewWithoutDb } from "@/lib/supabase-admin";
 import ScareStars from "@/components/experiences/ScareStars";
 import LikeButton from "@/components/experiences/LikeButton";
 import ReportButton from "@/components/experiences/ReportButton";
@@ -13,6 +13,7 @@ import type { Experience } from "@/lib/experiences/types";
 type Props = { params: Promise<{ storySlug: string }> };
 
 async function getExperience(storyNo: number): Promise<Experience | null> {
+  if (isPreviewWithoutDb()) return null;
   const supabase = createAdminClient();
   const { data } = await supabase
     .from("experiences")

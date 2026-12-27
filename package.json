@@ -10,7 +10,7 @@
     "start": "next start",
     "lint": "eslint",
     "test": "tsx --test tests/*.test.ts",
-    "test:db": "tests/db/run.sh"
+    "test:db": "tests/db/run.sh && tests/db/rls.sh"
   },
   "dependencies": {
     "@supabase/supabase-js": "^2.99.1",

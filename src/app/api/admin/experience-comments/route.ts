@@ -1,6 +1,7 @@
 import { type NextRequest, NextResponse } from "next/server";
 import { isSameOrigin } from "@/lib/admin/request";
 import { isAdmin } from "@/lib/admin/session";
+import { isUuid } from "@/lib/api/input";
 import { createAdminClient } from "@/lib/supabase-admin";
 import type { CommentStatus } from "@/lib/experiences/types";
 
@@ -23,7 +24,7 @@ export async function PATCH(req: NextRequest) {
   const status = String(body.status ?? "") as CommentStatus;
   const validStatuses: CommentStatus[] = ["pending", "published", "hidden", "deleted"];
 
-  if (!commentId) return NextResponse.json({ error: "comment_id が必要です。" }, { status: 400 });
+  if (!isUuid(commentId)) return NextResponse.json({ error: "comment_id が必要です。" }, { status: 400 });
   if (!validStatuses.includes(status)) {
     return NextResponse.json({ error: "無効なステータスです。" }, { status: 400 });
   }

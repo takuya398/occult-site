@@ -1,7 +1,9 @@
 import { type NextRequest, NextResponse } from "next/server";
-import { headers } from "next/headers";
 import { supabase } from "@/lib/supabase";
-import { hashIp } from "@/lib/experiences/rateLimit";
+import { createAdminClient } from "@/lib/supabase-admin";
+import { articleExists } from "@/lib/api/articles";
+import { isClientKey, readJsonObject } from "@/lib/api/input";
+import { clientIp, consumeRateLimit, hashIp } from "@/lib/experiences/rateLimit";
 
 export async function GET(req: NextRequest) {
   const slug = req.nextUrl.searchParams.get("slug");
@@ -11,7 +13,7 @@ export async function GET(req: NextRequest) {
 
   const { count, error } = await supabase
     .from("spot_likes")
-    .select("*", { count: "exact", head: true })
+    .select("slug", { count: "exact", head: true })
     .eq("slug", slug);
 
   if (error) {
@@ -22,33 +24,37 @@ export async function GET(req: NextRequest) {
   return NextResponse.json({ count: count ?? 0 });
 }
 
-export async function POST(req: NextRequest) {
-  const headersList = await headers();
-  const ip =
-    headersList.get("x-forwarded-for")?.split(",")[0]?.trim() ?? "unknown";
-  const ipHash = hashIp(ip);
+async function countLikes(slug: string): Promise<number | null> {
+  const { count } = await supabase
+    .from("spot_likes")
+    .select("slug", { count: "exact", head: true })
+    .eq("slug", slug);
+  return count;
+}
 
-  let body: Record<string, unknown>;
-  try {
-    body = await req.json();
-  } catch {
-    return NextResponse.json({ error: "Invalid JSON" }, { status: 400 });
-  }
+export async function POST(req: NextRequest) {
+  const body = await readJsonObject(req);
+  if (!body) return NextResponse.json({ error: "Invalid JSON" }, { status: 400 });
 
   const slug = String(body.slug ?? "").trim();
-  const guestKey = String(body.guest_key ?? "").trim() || null;
+  const guestKey = String(body.guest_key ?? "").trim();
 
   if (!slug) {
     return NextResponse.json({ error: "slug が必要です。" }, { status: 400 });
   }
-  if (!guestKey) {
-    return NextResponse.json(
-      { error: "guest_key が必要です。" },
-      { status: 400 }
-    );
+  if (!isClientKey(guestKey)) {
+    return NextResponse.json({ error: "guest_key が必要です。" }, { status: 400 });
+  }
+  if (!(await articleExists("spots", slug))) {
+    return NextResponse.json({ error: "記事が見つかりません。" }, { status: 404 });
   }
 
-  const { error: insertError } = await supabase.from("spot_likes").insert({
+  const ipHash = hashIp(clientIp(req.headers));
+  if (!(await consumeRateLimit("spot_like", ipHash, undefined, guestKey))) {
+    return NextResponse.json({ error: "短時間に多数の操作はできません。" }, { status: 429 });
+  }
+
+  const { error: insertError } = await createAdminClient().from("spot_likes").insert({
     slug,
     guest_key: guestKey,
     ip_hash: ipHash,
@@ -56,24 +62,15 @@ export async function POST(req: NextRequest) {
 
   if (insertError) {
     if (insertError.code === "23505") {
-      const { count } = await supabase
-        .from("spot_likes")
-        .select("*", { count: "exact", head: true })
-        .eq("slug", slug);
       return NextResponse.json({
         ok: false,
         duplicate: true,
-        count: count ?? 0,
+        count: (await countLikes(slug)) ?? 0,
       });
     }
     console.error("[spot-likes] insert error:", insertError.message);
     return NextResponse.json({ error: "失敗しました。" }, { status: 500 });
   }
 
-  const { count } = await supabase
-    .from("spot_likes")
-    .select("*", { count: "exact", head: true })
-    .eq("slug", slug);
-
-  return NextResponse.json({ ok: true, count: count ?? 1 });
+  return NextResponse.json({ ok: true, count: (await countLikes(slug)) ?? 1 });
 }
