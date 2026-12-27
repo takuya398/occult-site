@@ -1,0 +1,52 @@
+{
+  "enabledPlugins": {
+    "superpowers@synced": false,
+    "superpowers@claude-plugins-official": false
+  },
+  "permissions": {
+    "deny": [
+      "Read(**/.env)",
+      "Read(**/.env.*)",
+      "Bash(vercel env *)",
+      "Bash(npx vercel env *)",
+      "mcp__Supabase",
+      "mcp__claude_ai_Supabase",
+      "mcp__Vercel__buy_domain",
+      "mcp__Vercel__buy_credits",
+      "mcp__claude_ai_Vercel__buy_domain",
+      "mcp__claude_ai_Vercel__buy_credits"
+    ],
+    "ask": [
+      "Bash(git push *)",
+      "Bash(git -C * push *)",
+      "Bash(git -C * merge *)",
+      "Bash(git merge *)",
+      "Bash(gh pr merge *)",
+      "Bash(gh pr comment *)",
+      "Bash(gh api *)",
+      "Bash(vercel *)",
+      "Bash(npx vercel *)",
+      "Bash(node scripts/upload-to-cloudinary.mjs*)",
+      "mcp__Vercel__create_deployment",
+      "mcp__Vercel__request_promote",
+      "mcp__Vercel__request_rollback",
+      "mcp__Vercel__update_project",
+      "mcp__Vercel__create_project_env",
+      "mcp__Vercel__edit_project_env",
+      "mcp__Vercel__get_project_env",
+      "mcp__Vercel__filter_project_envs",
+      "mcp__claude_ai_Vercel__create_deployment",
+      "mcp__claude_ai_Vercel__request_promote",
+      "mcp__claude_ai_Vercel__request_rollback",
+      "mcp__claude_ai_Vercel__update_project",
+      "mcp__claude_ai_Vercel__create_project_env",
+      "mcp__claude_ai_Vercel__edit_project_env",
+      "mcp__claude_ai_Vercel__get_project_env",
+      "mcp__claude_ai_Vercel__filter_project_envs",
+      "mcp__Parallel_Search__web_research",
+      "mcp__Parallel_Search__web_monitor_create",
+      "mcp__claude_ai_Parallel_Search__web_research",
+      "mcp__claude_ai_Parallel_Search__web_monitor_create"
+    ]
+  }
+}
