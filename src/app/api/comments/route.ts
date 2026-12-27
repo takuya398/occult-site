@@ -16,7 +16,7 @@ export async function GET(req: NextRequest) {
   const articleType = req.nextUrl.searchParams.get("type");
   const sort = (req.nextUrl.searchParams.get("sort") ?? "newest") as SortKey;
 
-  if (!slug || !articleType) {
+  if (!slug || slug.length > 200 || !["spots", "legends", "entities"].includes(articleType ?? "")) {
     return NextResponse.json({ error: "Missing params" }, { status: 400 });
   }
 

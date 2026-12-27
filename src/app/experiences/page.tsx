@@ -1,6 +1,6 @@
 import { type Metadata } from "next";
 import Link from "next/link";
-import { createAdminClient } from "@/lib/supabase-admin";
+import { createAdminClient, isPreviewWithoutDb } from "@/lib/supabase-admin";
 import ExperienceCard from "@/components/experiences/ExperienceCard";
 import ExperienceFilters from "@/components/experiences/ExperienceFilters";
 import type { Experience } from "@/lib/experiences/types";
@@ -32,35 +32,41 @@ export default async function ExperiencesPage({ searchParams }: Props) {
   const scareFilter = sp.scare ? parseInt(sp.scare) : 0;
   const page = Math.max(1, parseInt(sp.page ?? "1") || 1);
 
-  const supabase = createAdminClient();
+  async function load() {
+    // Preview にDB接続情報がない場合は空表示
+    if (isPreviewWithoutDb()) return { data: null, count: 0 };
+    const supabase = createAdminClient();
 
-  let query = supabase
-    .from("experiences")
-    .select("*", { count: "exact" })
-    .eq("status", "published");
+    let query = supabase
+      .from("experiences")
+      .select("*", { count: "exact" })
+      .eq("status", "published");
 
-  if (prefectureFilter) {
-    query = query.eq("prefecture", prefectureFilter);
+    if (prefectureFilter) {
+      query = query.eq("prefecture", prefectureFilter);
+    }
+    if (scareFilter >= 1 && scareFilter <= 5) {
+      query = query.eq("scare_level", scareFilter);
+    }
+
+    if (sort === "old") {
+      query = query.order("created_at", { ascending: true });
+    } else if (sort === "scary") {
+      query = query.order("like_count", { ascending: false }).order("created_at", { ascending: false });
+    } else if (sort === "popular") {
+      query = query.order("comment_count", { ascending: false }).order("created_at", { ascending: false });
+    } else {
+      query = query.order("created_at", { ascending: false });
+    }
+
+    const from = (page - 1) * PAGE_SIZE;
+    const to = from + PAGE_SIZE - 1;
+    query = query.range(from, to);
+
+    return query;
   }
-  if (scareFilter >= 1 && scareFilter <= 5) {
-    query = query.eq("scare_level", scareFilter);
-  }
 
-  if (sort === "old") {
-    query = query.order("created_at", { ascending: true });
-  } else if (sort === "scary") {
-    query = query.order("like_count", { ascending: false }).order("created_at", { ascending: false });
-  } else if (sort === "popular") {
-    query = query.order("comment_count", { ascending: false }).order("created_at", { ascending: false });
-  } else {
-    query = query.order("created_at", { ascending: false });
-  }
-
-  const from = (page - 1) * PAGE_SIZE;
-  const to = from + PAGE_SIZE - 1;
-  query = query.range(from, to);
-
-  const { data, count } = await query;
+  const { data, count } = await load();
   const experiences = (data ?? []) as Experience[];
   const totalPages = Math.ceil((count ?? 0) / PAGE_SIZE);
 

@@ -3,14 +3,30 @@ import { headers } from "next/headers";
 import { supabase } from "@/lib/supabase";
 import { createAdminClient } from "@/lib/supabase-admin";
 import { validateCommentBody, validateDisplayName } from "@/lib/experiences/validate";
-import { hashIp, hashUserAgent, checkRateLimit, recordRateLimit } from "@/lib/experiences/rateLimit";
+import { isClientKey, isUuid, readJsonObject } from "@/lib/api/input";
+import { hashIp, hashUserAgent, consumeRateLimit } from "@/lib/experiences/rateLimit";
+
+async function isPublishedExperience(id: string): Promise<boolean> {
+  const { data } = await createAdminClient()
+    .from("experiences")
+    .select("id")
+    .eq("id", id)
+    .eq("status", "published")
+    .maybeSingle();
+  return Boolean(data);
+}
 
 export async function GET(req: NextRequest) {
   const experienceId = req.nextUrl.searchParams.get("experience_id");
   const sort = req.nextUrl.searchParams.get("sort") ?? "oldest";
 
-  if (!experienceId) {
+  if (!isUuid(experienceId)) {
     return NextResponse.json({ error: "Missing experience_id" }, { status: 400 });
+  }
+
+  // 非公開の体験談のコメントは返さない
+  if (!(await isPublishedExperience(experienceId))) {
+    return NextResponse.json({ error: "Not found" }, { status: 404 });
   }
 
   let query = supabase
@@ -42,20 +58,8 @@ export async function POST(req: NextRequest) {
   const ipHash = hashIp(ip);
   const uaHash = hashUserAgent(ua);
 
-  const allowed = await checkRateLimit("comment", ipHash);
-  if (!allowed) {
-    return NextResponse.json(
-      { error: "短時間に多くのコメントを投稿することはできません。" },
-      { status: 429 }
-    );
-  }
-
-  let body: Record<string, unknown>;
-  try {
-    body = await req.json();
-  } catch {
-    return NextResponse.json({ error: "Invalid JSON" }, { status: 400 });
-  }
+  const body = await readJsonObject(req);
+  if (!body) return NextResponse.json({ error: "Invalid JSON" }, { status: 400 });
 
   if (body.website) return NextResponse.json({ ok: true });
 
@@ -65,7 +69,10 @@ export async function POST(req: NextRequest) {
   const parentCommentId = String(body.parent_comment_id ?? "").trim() || null;
   const guestKey = String(body.guest_key ?? "").trim() || null;
 
-  if (!experienceId) return NextResponse.json({ error: "experience_id が必要です。" }, { status: 400 });
+  if (!isUuid(experienceId)) return NextResponse.json({ error: "experience_id が必要です。" }, { status: 400 });
+  if ((parentCommentId && !isUuid(parentCommentId)) || (guestKey && !isClientKey(guestKey))) {
+    return NextResponse.json({ error: "入力が正しくありません。" }, { status: 400 });
+  }
 
   const bodyResult = validateCommentBody(commentBody);
   if (!bodyResult.ok) return NextResponse.json({ error: bodyResult.message }, { status: 400 });
@@ -74,20 +81,33 @@ export async function POST(req: NextRequest) {
   if (!nameResult.ok) return NextResponse.json({ error: nameResult.message }, { status: 400 });
 
   // 体験談が published か確認
-  const { data: exp } = await supabase
-    .from("experiences")
-    .select("id")
-    .eq("id", experienceId)
-    .eq("status", "published")
-    .single();
-
-  if (!exp) {
+  if (!(await isPublishedExperience(experienceId))) {
     return NextResponse.json({ error: "投稿先が見つかりません。" }, { status: 404 });
+  }
+
+  const adminClient = createAdminClient();
+
+  // 返信先は同じ体験談の公開コメントに限る
+  if (parentCommentId) {
+    const { data: parent } = await adminClient
+      .from("experience_comments")
+      .select("id")
+      .eq("id", parentCommentId)
+      .eq("experience_id", experienceId)
+      .eq("status", "published")
+      .maybeSingle();
+    if (!parent) return NextResponse.json({ error: "返信先が見つかりません。" }, { status: 404 });
+  }
+
+  if (!(await consumeRateLimit("comment", ipHash, uaHash, guestKey ?? undefined))) {
+    return NextResponse.json(
+      { error: "短時間に多くのコメントを投稿することはできません。" },
+      { status: 429 }
+    );
   }
 
   const commentStatus = bodyResult.status;
 
-  const adminClient = createAdminClient();
   const { data, error } = await adminClient.rpc("create_experience_comment", {
     p_experience_id: experienceId,
     p_body: commentBody,
@@ -102,8 +122,6 @@ export async function POST(req: NextRequest) {
     console.error("[experience-comments] rpc error:", error.message);
     return NextResponse.json({ error: "コメントの投稿に失敗しました。" }, { status: 500 });
   }
-
-  await recordRateLimit("comment", ipHash, uaHash, guestKey ?? undefined);
 
   return NextResponse.json({ ok: true, comment: data });
 }

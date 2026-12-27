@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { createAdminClient } from "@/lib/supabase-admin";
+import { createAdminClient, isPreviewWithoutDb } from "@/lib/supabase-admin";
 import { formatStoryNo } from "@/lib/experiences/format";
 import { buildExperienceUrl } from "@/lib/experiences/slugify";
 import type { Experience } from "@/lib/experiences/types";
@@ -8,8 +8,7 @@ type Props = { spotSlug: string };
 
 export default async function SpotExperienceSection({ spotSlug }: Props) {
   // Preview には管理用キーを置かないので、体験談の一覧を省いてビルドできるようにする
-  const skip = process.env.VERCEL_ENV === "preview" && !process.env.SUPABASE_SERVICE_ROLE_KEY;
-  const { data } = skip
+  const { data } = isPreviewWithoutDb()
     ? { data: null }
     : await createAdminClient()
         .from("experiences")

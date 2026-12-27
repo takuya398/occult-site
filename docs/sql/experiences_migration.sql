@@ -320,9 +320,8 @@ end;
 $$;
 
 -- ── RLS（Row Level Security）設定 ───────────────────────────
--- anon ユーザーは published のみ読み取り可能
--- 書き込みは anon も可（投稿・コメント・いいね・通報）
--- 管理操作は service_role key 経由で RLS をスキップ
+-- 書き込みはすべてサーバー側(service_role)で行う。anon への書き込みポリシーは作らない。
+-- このファイルの実行後は db_rls_1_functions.sql → db_rls_2_lockdown.sql を実行すること。
 
 alter table experiences enable row level security;
 alter table experience_comments enable row level security;
@@ -330,64 +329,8 @@ alter table experience_reactions enable row level security;
 alter table experience_reports enable row level security;
 alter table rate_limits enable row level security;
 
--- experiences: published のみ読み取り可
-drop policy if exists "experiences_select_published" on experiences;
-create policy "experiences_select_published"
-on experiences for select
-to anon, authenticated
-using (status = 'published');
-
--- experiences: anon は insert のみ
-drop policy if exists "experiences_insert_anon" on experiences;
-create policy "experiences_insert_anon"
-on experiences for insert
-to anon, authenticated
-with check (true);
-
--- experience_comments: published のみ読み取り可
 drop policy if exists "comments_select_published" on experience_comments;
 create policy "comments_select_published"
 on experience_comments for select
-to anon, authenticated
+to anon
 using (status = 'published');
-
--- experience_comments: anon は insert のみ
-drop policy if exists "comments_insert_anon" on experience_comments;
-create policy "comments_insert_anon"
-on experience_comments for insert
-to anon, authenticated
-with check (true);
-
--- experience_reactions: 全件 select（いいね数表示用）
-drop policy if exists "reactions_select_all" on experience_reactions;
-create policy "reactions_select_all"
-on experience_reactions for select
-to anon, authenticated
-using (true);
-
--- experience_reactions: insert のみ
-drop policy if exists "reactions_insert_anon" on experience_reactions;
-create policy "reactions_insert_anon"
-on experience_reactions for insert
-to anon, authenticated
-with check (true);
-
--- experience_reports: anon は insert のみ
-drop policy if exists "reports_insert_anon" on experience_reports;
-create policy "reports_insert_anon"
-on experience_reports for insert
-to anon, authenticated
-with check (true);
-
--- rate_limits: anon は select + insert
-drop policy if exists "rate_limits_select" on rate_limits;
-create policy "rate_limits_select"
-on rate_limits for select
-to anon, authenticated
-using (true);
-
-drop policy if exists "rate_limits_insert" on rate_limits;
-create policy "rate_limits_insert"
-on rate_limits for insert
-to anon, authenticated
-with check (true);
