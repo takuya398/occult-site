@@ -17,6 +17,7 @@ import ViewTracker from "@/components/ViewTracker";
 import SpotExperienceSection from "@/components/experiences/SpotExperienceSection";
 import SpotActionsWrapper from "@/components/spots/SpotActionsWrapper";
 import { JsonLd } from "@/components/JsonLd";
+import { SourceList } from "@/components/SourceList";
 
 function parseTocMarkdown(tocMd: string): { text: string; id: string }[] {
   const items: { text: string; id: string }[] = [];
@@ -150,26 +151,7 @@ export default async function SpotsDetailPage({
   ];
 
   const sourceBody = spot.source?.length ? (
-    <ul className="space-y-2">
-      {spot.source.map((item, i) => (
-        <li key={`${item.title}-${i}`}>
-          {item.url ? (
-            <a
-              href={item.url}
-              className="text-sm text-zinc-700 underline decoration-zinc-300 underline-offset-4 dark:text-zinc-300"
-              target="_blank"
-              rel="noreferrer"
-            >
-              {item.title}
-            </a>
-          ) : (
-            <span className="text-sm text-zinc-600 dark:text-zinc-300">
-              {item.title}
-            </span>
-          )}
-        </li>
-      ))}
-    </ul>
+    <SourceList items={spot.source} />
   ) : (
     "準備中"
   );

@@ -37,6 +37,12 @@ export type BaseEntry = {
 export type SourceItem = {
   title: string;
   url?: string;
+  /** 内容を確認した日 (YYYY-MM-DD) */
+  checkedAt?: string;
+  /** 情報源の種類。確実性ではない */
+  category?: string;
+  /** この出典が裏付ける内容 */
+  supports?: string;
 };
 
 export type FaqItem = {
