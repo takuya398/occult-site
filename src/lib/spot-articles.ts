@@ -2,6 +2,7 @@ import { promises as fs } from "fs";
 import { execSync } from "child_process";
 import path from "path";
 import type { SpotEntry, FaqItem } from "@/types";
+import { loadSources } from "./sources";
 
 type Frontmatter = Record<string, unknown>;
 
@@ -252,37 +253,9 @@ const isSpotCategory = (value: string) =>
   value === "" || value === "心霊スポット" || value === "心霊・噂" || value === "spots";
 
 const readSources = async (slug: string): Promise<SpotEntry["source"]> => {
-  const sourcesPath = path.join(ARTICLES_DIR, slug, "sources.md");
-  let raw = "";
-  try {
-    raw = await fs.readFile(sourcesPath, "utf8");
-  } catch {
-    return undefined;
-  }
-  const items: NonNullable<SpotEntry["source"]> = [];
-  for (const line of raw.split(/\r?\n/)) {
-    const stripped = line.replace(/^[-*]\s*/, "").trim();
-    if (!stripped) continue;
-    // Markdown link: [title](url)
-    const mdLink = stripped.match(/^\[([^\]]+)\]\(([^)]+)\)$/);
-    if (mdLink) {
-      items.push({ title: mdLink[1], url: mdLink[2] });
-      continue;
-    }
-    // Plain URL
-    if (/^https?:\/\//.test(stripped)) {
-      try {
-        const { hostname } = new URL(stripped);
-        items.push({ title: hostname, url: stripped });
-      } catch {
-        items.push({ title: stripped, url: stripped });
-      }
-      continue;
-    }
-    // Plain text (no URL)
-    if (stripped && !stripped.startsWith("#")) {
-      items.push({ title: stripped });
-    }
+  const { status, items } = await loadSources(path.join(ARTICLES_DIR, slug, "sources.md"));
+  if (status === "error" || status === "unparsable") {
+    console.warn(`[sources] ${slug}: ${status}`);
   }
   return items.length ? items : undefined;
 };
