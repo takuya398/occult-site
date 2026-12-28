@@ -5,6 +5,8 @@ const nextConfig: NextConfig = {
     turbopackUseSystemTlsCerts: true,
   },
   images: {
+    // Vercel の変換の種類を抑える。既定から 2048 と 3840 だけを外した(新しい変換を増やさない組み合わせ)。
+    deviceSizes: [640, 750, 828, 1080, 1200, 1920],
     // 外部画像を使う場合はここにドメインを追加してください
     remotePatterns: [
       { protocol: "https", hostname: "placehold.co" },
