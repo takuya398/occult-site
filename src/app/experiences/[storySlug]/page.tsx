@@ -1,3 +1,4 @@
+import { JsonLd } from "@/components/JsonLd";
 import { DEFAULT_OG_IMAGE } from "@/lib/seo";
 import { type Metadata } from "next";
 import { notFound, redirect } from "next/navigation";
@@ -99,7 +100,7 @@ export default async function ExperienceDetailPage({ params }: Props) {
 
   return (
     <div className="min-h-screen bg-zinc-950 text-zinc-100">
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
+      <JsonLd data={jsonLd} />
       <div className="mx-auto max-w-2xl px-4 py-12">
         {/* パンくず */}
         <nav className="mb-6 text-xs text-zinc-500">

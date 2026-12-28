@@ -1,3 +1,4 @@
+import { JsonLd } from "@/components/JsonLd";
 import { DEFAULT_OG_IMAGE, summarize } from "@/lib/seo";
 import { type Metadata } from "next";
 import Image from "@/components/SiteImage";
@@ -126,8 +127,27 @@ export default async function MysteryDetailPage({
     "準備中"
   );
 
+  const articleJsonLd = {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    headline: mystery.title,
+    description: summarize(mystery.summary, 160),
+    image: [mystery.coverImage?.src ?? `https://occultpedia.jp${DEFAULT_OG_IMAGE.url}`],
+    datePublished: mystery.publishedAt,
+    dateModified: mystery.updatedAt ?? mystery.publishedAt,
+    author: { "@type": "Organization", name: "オカルトペディア", url: "https://occultpedia.jp" },
+    publisher: {
+      "@type": "Organization",
+      name: "オカルトペディア",
+      url: "https://occultpedia.jp",
+      logo: { "@type": "ImageObject", url: "https://occultpedia.jp/logo.png" },
+    },
+    mainEntityOfPage: { "@type": "WebPage", "@id": `https://occultpedia.jp/mysteries/${slug}` },
+  };
+
   return (
     <div className="min-h-screen bg-zinc-50 text-zinc-900 dark:bg-zinc-950 dark:text-zinc-100">
+      <JsonLd data={articleJsonLd} />
       <ViewTracker slug={mystery.slug} articleType="mysteries" />
       <div className="mx-auto w-full max-w-5xl px-6 py-12">
         <div className="mb-6">
