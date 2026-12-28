@@ -259,9 +259,13 @@ export default function SpotsClient({ initialSpots, commentCounts }: SpotsClient
     sortKey,
   ]);
 
-  useEffect(() => {
+  // 絞り込みや並び順が変わったら表示件数を戻す
+  const filterKey = JSON.stringify([query, prefFilter, typeFilter, selectedTags, dangerFilter, credibilityFilter, sortKey]);
+  const [shownKey, setShownKey] = useState(filterKey);
+  if (shownKey !== filterKey) {
+    setShownKey(filterKey);
     setVisibleCount(12);
-  }, [filteredSpots]);
+  }
 
   const handleToggleTag = (tag: string) => {
     setSelectedTags((prev) =>

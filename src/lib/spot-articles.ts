@@ -1,3 +1,4 @@
+import { hasTimeAndZone } from "@/lib/dates";
 import { promises as fs } from "fs";
 import { execSync } from "child_process";
 import path from "path";
@@ -126,20 +127,11 @@ const normalizeDate = (value: unknown): string | undefined => {
   return undefined;
 };
 
-// publishedAt専用: 時刻付き文字列はISO形式のまま保持してソート精度を上げる
+// タイムゾーン付きの日時は時刻を保持する。それ以外は日付だけにする(時刻を推測しない)。
 const normalizeDatetime = (value: unknown): string | undefined => {
-  if (typeof value === "string" && value.trim()) {
-    const v = value.trim();
-    const parsed = Date.parse(v);
-    if (!Number.isNaN(parsed)) {
-      // 時刻成分がある場合（T または 日付部分10文字超）はISOで保持
-      if (v.length > 10) {
-        return new Date(parsed).toISOString();
-      }
-      return formatDate(new Date(parsed));
-    }
-  }
-  return undefined;
+  const v = typeof value === "string" ? value.trim() : "";
+  if (hasTimeAndZone(v)) return new Date(v).toISOString();
+  return normalizeDate(value);
 };
 
 const extractTitleFromContent = (content: string) => {
@@ -302,13 +294,11 @@ const buildSpotEntry = async (slug: string): Promise<SpotEntry | null> => {
   const gitAddedDate = getGitAddedDate(slug);
   const publishedAt =
     normalizeDatetime(frontmatter.publishedAt) ||
-    normalizeDate(frontmatter.date) ||
+    normalizeDatetime(frontmatter.date) ||
     (gitAddedDate ? formatDate(gitAddedDate) : null) ||
     (stats ? formatDate(stats.mtime) : "1970-01-01");
-  const updatedAt =
-    normalizeDate(frontmatter.updatedAt) ||
-    (gitAddedDate ? formatDate(gitAddedDate) : null) ||
-    (stats ? formatDate(stats.mtime) : undefined);
+  // 原稿に書かれた日時だけを使う。Git やファイル時刻で補うと、ビルド日が更新日になる。
+  const updatedAt = normalizeDatetime(frontmatter.updatedAt);
 
   const contentWithVideo = ensureVideoToken(contentWithoutTitle, youtube || undefined);
   const contentWithLinks = linkifySourcesPath(contentWithVideo);

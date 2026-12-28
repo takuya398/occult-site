@@ -1,3 +1,4 @@
+import { toJstIso } from "@/lib/dates";
 import { JsonLd } from "@/components/JsonLd";
 import { DEFAULT_OG_IMAGE } from "@/lib/seo";
 import type { Metadata } from "next";
@@ -181,8 +182,8 @@ export default async function LegendsDetailPage({
     image: legendImageMap[slug]?.cover ?? `https://occultpedia.jp${DEFAULT_OG_IMAGE.url}`,
     author: { "@type": "Organization", name: "オカルトペディア" },
     publisher: { "@type": "Organization", name: "オカルトペディア" },
-    datePublished: item.publishedAt,
-    dateModified: item.updatedAt ?? item.publishedAt,
+    datePublished: toJstIso(item.publishedAt),
+    dateModified: toJstIso(item.updatedAt ?? item.publishedAt),
     mainEntityOfPage: { "@type": "WebPage", "@id": `https://occultpedia.jp/legends/${slug}` },
     articleSection: "怪談・都市伝説",
   };

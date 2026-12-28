@@ -39,6 +39,7 @@ export default function Related({ items, heading = "関連記事" }: RelatedProp
                 year: "numeric",
                 month: "2-digit",
                 day: "2-digit",
+                timeZone: "Asia/Tokyo",
               })
             : null;
 

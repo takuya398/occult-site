@@ -196,9 +196,13 @@ export default function LegendsClient({ commentCounts }: { commentCounts: Record
     });
   }, [query, typeFilter, dangerFilter, credibilityFilter, sortKey, selectedTags, today]);
 
-  useEffect(() => {
+  // 絞り込みや並び順が変わったら表示件数を戻す
+  const filterKey = JSON.stringify([query, typeFilter, dangerFilter, credibilityFilter, sortKey, selectedTags]);
+  const [shownKey, setShownKey] = useState(filterKey);
+  if (shownKey !== filterKey) {
+    setShownKey(filterKey);
     setVisibleCount(12);
-  }, [filteredLegends]);
+  }
 
   const handleToggleTag = (tag: string) => {
     setSelectedTags((prev) =>

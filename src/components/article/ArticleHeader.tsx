@@ -1,3 +1,4 @@
+import { formatDateJst } from "@/lib/dates";
 import { Badge, TagChip } from "@/components/ui";
 
 export type MetaBadge = {
@@ -31,8 +32,8 @@ export default function ArticleHeader({
     <header className="space-y-4">
       <div className="flex flex-wrap items-center gap-3 text-xs text-zinc-500 dark:text-zinc-400">
         <TagChip>{categoryLabel}</TagChip>
-        <span>公開日: {publishedAt}</span>
-        {updatedAt && <span>更新日: {updatedAt}</span>}
+        <span>公開日: {formatDateJst(publishedAt)}</span>
+        {updatedAt && <span>更新日: {formatDateJst(updatedAt)}</span>}
       </div>
       <h1 className="text-3xl font-semibold tracking-tight sm:text-4xl">
         {ruby ? <ruby>{title}<rt className="text-sm font-normal tracking-widest">{ruby}</rt></ruby> : title}
