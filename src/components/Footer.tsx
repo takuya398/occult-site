@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { prefetchFor } from "@/lib/list-prefetch";
 import Image from "next/image";
 
 const mainLinks = [
@@ -58,6 +59,7 @@ export default function Footer() {
                 <li key={label}>
                   <Link
                     href={href}
+                    prefetch={prefetchFor(href)}
                     className="group inline-flex items-center text-sm text-[#d1d5db] transition-colors duration-200 hover:text-white"
                   >
                     <span className="transition-transform duration-200 group-hover:-translate-x-0.5">
@@ -79,6 +81,7 @@ export default function Footer() {
                 <li key={label}>
                   <Link
                     href={href}
+                    prefetch={prefetchFor(href)}
                     className="group inline-flex items-center text-sm text-[#d1d5db] transition-colors duration-200 hover:text-white"
                   >
                     <span className="transition-transform duration-200 group-hover:-translate-x-0.5">

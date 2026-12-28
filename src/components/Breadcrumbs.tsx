@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { prefetchFor } from "@/lib/list-prefetch";
 
 type BreadcrumbItem = {
   label: string;
@@ -23,6 +24,7 @@ export default function Breadcrumbs({ items }: BreadcrumbsProps) {
             {item.href ? (
               <Link
                 href={item.href}
+                prefetch={prefetchFor(item.href)}
                 className="transition-colors hover:text-zinc-900 dark:hover:text-zinc-100"
               >
                 {item.label}

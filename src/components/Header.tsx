@@ -2,14 +2,12 @@
 
 import Image from "next/image";
 import Link from "next/link";
+import { prefetchFor } from "@/lib/list-prefetch";
 import { useEffect, useMemo, useRef, useState } from "react";
 import type { CSSProperties } from "react";
 import { usePathname, useRouter, useSearchParams } from "next/navigation";
 
 type NavVariant = "spot" | "story" | "uma" | "mystery" | "ranking" | "experience";
-
-// 心霊スポット一覧はデータが大きいので、クリックされるまで読み込まない。
-const prefetchFor = (href: string) => (href === "/spots" ? false : undefined);
 
 const navLinks: { href: string; label: string; variant: NavVariant }[] = [
   { href: "/spots", label: "心霊スポット", variant: "spot" },
