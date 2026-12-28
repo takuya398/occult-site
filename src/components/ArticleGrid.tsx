@@ -31,7 +31,7 @@ export default function ArticleGrid({ articles }: Props) {
           新着記事
         </h2>
         <div className="flex gap-3 text-xs text-zinc-500">
-          <Link href="/spots" className="hover:text-red-400 transition-colors">
+          <Link href="/spots" prefetch={false} className="hover:text-red-400 transition-colors">
             心霊 →
           </Link>
           <Link href="/legends" className="hover:text-red-400 transition-colors">
