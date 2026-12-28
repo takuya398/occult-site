@@ -1,11 +1,12 @@
+import { pageMetadata } from "@/lib/seo";
 import type { Metadata } from "next";
 import Link from "next/link";
 
-export const metadata: Metadata = {
-  alternates: { canonical: "/privacy-policy" },
+export const metadata: Metadata = pageMetadata({
+  path: "/privacy-policy",
   title: "プライバシーポリシー",
-  description: "オカルト図鑑のプライバシーポリシーです。個人情報の取り扱いについてご確認ください。",
-};
+  description: "オカルトペディアのプライバシーポリシーです。個人情報の取り扱いについてご確認ください。",
+});
 
 export default function PrivacyPolicyPage() {
   return (
@@ -26,7 +27,7 @@ export default function PrivacyPolicyPage() {
 
         <div className="space-y-8 text-sm leading-relaxed text-zinc-700 dark:text-zinc-300">
           <p>
-            オカルト図鑑（以下、「当サイト」）では、利用者のプライバシーを尊重し、個人情報の保護に努めます。
+            オカルトペディア（以下、「当サイト」）では、利用者のプライバシーを尊重し、個人情報の保護に努めます。
             本プライバシーポリシーでは、当サイトにおける個人情報の取り扱いについて説明します。
           </p>
 
@@ -143,7 +144,7 @@ export default function PrivacyPolicyPage() {
 
           <div className="border-t border-zinc-200 pt-6 text-xs text-zinc-400 dark:border-zinc-800 dark:text-zinc-500">
             <p>制定日：2026年5月10日</p>
-            <p>サイト名：オカルト図鑑</p>
+            <p>サイト名：オカルトペディア</p>
             <p>URL：https://occultpedia.jp/</p>
           </div>
         </div>

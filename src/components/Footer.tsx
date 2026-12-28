@@ -13,7 +13,6 @@ const genreLinks = [
   { label: "UMA・異形", href: "/entities" },
   { label: "都市伝説", href: "/legends" },
   { label: "怪談", href: "/legends" },
-  { label: "禁足地", href: "/restricted-areas" },
   { label: "心霊体験談", href: "/experiences" },
 ];
 
@@ -35,17 +34,17 @@ export default function Footer() {
             <div className="mb-3 flex items-center gap-2">
               <Image
                 src="/logo.png"
-                alt="オカルト図鑑"
+                alt="オカルトペディア"
                 width={40}
                 height={40}
                 className="rounded-full"
               />
               <span className="text-base font-semibold text-[#f9fafb]">
-                オカルト図鑑
+                オカルトペディア
               </span>
             </div>
             <p className="text-xs leading-relaxed text-[#9ca3af]">
-              心霊スポット、UMA、都市伝説、怪談、禁足地などを記録するオカルト専門メディア。
+              心霊スポット、UMA、都市伝説、怪談などを記録するオカルト専門メディア。
             </p>
           </div>
 
@@ -98,7 +97,7 @@ export default function Footer() {
           style={{ borderTop: "1px solid rgba(255,255,255,0.06)" }}
         >
           <p className="text-xs text-[#6b7280]">
-            © 2026 オカルト図鑑. All rights reserved.
+            © 2026 オカルトペディア. All rights reserved.
           </p>
           <p className="text-xs leading-relaxed text-[#4b5563]">
             掲載内容には噂・伝承・体験談が含まれます。危険区域・私有地への無断立入はお控えください。

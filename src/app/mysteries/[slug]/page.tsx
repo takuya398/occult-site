@@ -1,3 +1,4 @@
+import { DEFAULT_OG_IMAGE, summarize } from "@/lib/seo";
 import { type Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
@@ -42,10 +43,10 @@ export async function generateMetadata({
     };
   }
 
-  const description = mystery.summary.slice(0, 120);
+  const description = summarize(mystery.summary);
   const ogImage = mystery.coverImage?.src
     ? [{ url: mystery.coverImage.src, width: 1200, height: 630, alt: mystery.title }]
-    : undefined;
+    : [DEFAULT_OG_IMAGE];
 
   return {
     title: mystery.title,
@@ -62,7 +63,7 @@ export async function generateMetadata({
       card: "summary_large_image",
       title: mystery.title,
       description,
-      images: mystery.coverImage?.src ? [mystery.coverImage.src] : undefined,
+      images: [mystery.coverImage?.src ?? DEFAULT_OG_IMAGE.url],
     },
   };
 }

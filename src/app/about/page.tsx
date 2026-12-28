@@ -1,12 +1,13 @@
+import { pageMetadata } from "@/lib/seo";
 import type { Metadata } from "next";
 import Link from "next/link";
 import Image from "next/image";
 
-export const metadata: Metadata = {
-  alternates: { canonical: "/about" },
+export const metadata: Metadata = pageMetadata({
+  path: "/about",
   title: "サイトについて",
-  description: "オカルト図鑑は、心霊スポット・怪談・都市伝説・UMAを体系的にまとめた日本最大級のオカルト情報サイトです。",
-};
+  description: "オカルトペディアは、心霊スポット・怪談・都市伝説・UMAを体系的にまとめた日本最大級のオカルト情報サイトです。",
+});
 
 export default function AboutPage() {
   return (
@@ -22,15 +23,15 @@ export default function AboutPage() {
         </div>
 
         <header className="mb-10 flex items-center gap-4">
-          <Image src="/logo.png" alt="オカルト図鑑" width={48} height={48} className="rounded-full" />
+          <Image src="/logo.png" alt="オカルトペディア" width={48} height={48} className="rounded-full" />
           <h1 className="text-3xl font-semibold tracking-tight">サイトについて</h1>
         </header>
 
         <div className="space-y-8 text-sm leading-relaxed text-zinc-700 dark:text-zinc-300">
           <section>
-            <h2 className="mb-3 text-base font-semibold text-zinc-900 dark:text-zinc-100">オカルト図鑑とは</h2>
+            <h2 className="mb-3 text-base font-semibold text-zinc-900 dark:text-zinc-100">オカルトペディアとは</h2>
             <p className="mb-3">
-              オカルト図鑑（Occult Encyclopedia）は、心霊スポット・怪談・都市伝説・UMA・怪事件など、
+              オカルトペディアは、心霊スポット・怪談・都市伝説・UMA・怪事件など、
               オカルト・未解明現象に関する情報を体系的にまとめた情報サイトです。
             </p>
             <p>

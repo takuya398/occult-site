@@ -1,3 +1,4 @@
+import { pageMetadata, summarize } from "@/lib/seo";
 import type { Metadata } from "next";
 import Link from "next/link";
 import Image from "next/image";
@@ -20,11 +21,14 @@ export async function generateMetadata({
 }): Promise<Metadata> {
   const { prefecture } = await params;
   const pref = decodeURIComponent(prefecture);
-  return {
-    alternates: { canonical: `/prefectures/${pref}` },
-    title: `${pref}の心霊スポット一覧｜オカルト図鑑`,
-    description: `${pref}にある心霊スポットをまとめた一覧ページです。危険度・信憑性つきで紹介しています。`,
-  };
+  const names = (await getSpotEntriesFromArticles()).filter((s) => s.pref === pref).map((s) => s.title);
+  return pageMetadata({
+    path: `/prefectures/${pref}`,
+    title: `${pref}の心霊スポット一覧`,
+    description: summarize(
+      `${pref}の心霊スポット${names.length}件を危険度・信憑性つきで紹介する一覧ページです。${names.slice(0, 3).join("、")}などの噂や注意点を記事でまとめています。`,
+    ),
+  });
 }
 
 export default async function PrefecturePage({

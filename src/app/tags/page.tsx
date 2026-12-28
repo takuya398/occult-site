@@ -1,14 +1,15 @@
+import { pageMetadata } from "@/lib/seo";
 import Link from "next/link";
 import type { Metadata } from "next";
 import { entities } from "@/loaders";
 import { UMA_TAG_CATEGORIES } from "@/data/uma-tags";
 import { TAG_SLUG_MAP } from "@/data/uma-tag-slugs";
 
-export const metadata: Metadata = {
-  alternates: { canonical: "/tags" },
-  title: "タグ一覧 | UMA図鑑",
+export const metadata: Metadata = pageMetadata({
+  path: "/tags",
+  title: "UMAタグ一覧",
   description: "UMAをタグ別に探せる一覧ページ。生息環境・形態・特徴・由来・証拠のカテゴリで絞り込めます。",
-};
+});
 
 export default function TagsPage() {
   // タグ別UMA件数を集計
@@ -24,7 +25,7 @@ export default function TagsPage() {
       <div className="mx-auto w-full max-w-5xl px-6 py-12">
         <div className="mb-6">
           <Link
-            href="/uma"
+            href="/entities"
             className="text-sm font-medium text-zinc-600 transition-colors hover:text-zinc-900 dark:text-zinc-300 dark:hover:text-zinc-100"
           >
             ← UMA一覧へ

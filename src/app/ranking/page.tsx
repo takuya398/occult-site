@@ -1,3 +1,4 @@
+import { pageMetadata } from "@/lib/seo";
 import type { Metadata } from "next";
 import { getRankingItems, type Period, type RankingCategory } from "@/lib/ranking/getRankingItems";
 import RankingTabs from "@/components/ranking/RankingTabs";
@@ -46,16 +47,11 @@ export async function generateMetadata({ searchParams }: Props): Promise<Metadat
   const cLabel = CATEGORY_LABEL[category];
   const title =
     category === "all"
-      ? `${pLabel}人気ランキング | オカルト図鑑`
-      : `${pLabel}人気${cLabel}ランキング | オカルト図鑑`;
+      ? `${pLabel}人気ランキング`
+      : `${pLabel}人気${cLabel}ランキング`;
   const description = `${pLabel}よく読まれている${cLabel === "総合" ? "" : cLabel + "の"}心霊スポット・都市伝説・UMAをランキング形式でご紹介。`;
 
-  return {
-    title,
-    description,
-    alternates: { canonical: "/ranking" },
-    openGraph: { title, description, type: "website" },
-  };
+  return pageMetadata({ path: "/ranking", title, description });
 }
 
 export default async function RankingPage({ searchParams }: Props) {

@@ -1,3 +1,4 @@
+import { DEFAULT_OG_IMAGE, HOME_TITLE, SITE_NAME } from "@/lib/seo";
 import type { Metadata } from "next";
 import localFont from "next/font/local";
 import { Suspense } from "react";
@@ -59,23 +60,23 @@ const cinzel = localFont({
 export const metadata: Metadata = {
   metadataBase: new URL("https://occultpedia.jp"),
   title: {
-    default: "Occult Encyclopedia | オカルト図鑑",
-    template: "%s | オカルト図鑑",
+    default: HOME_TITLE,
+    template: `%s | ${SITE_NAME}`,
   },
   description: "心霊スポット・怪談・都市伝説・UMAを集めた禁断の図鑑",
   openGraph: {
     type: "website",
     locale: "ja_JP",
-    siteName: "Occult Encyclopedia | オカルト図鑑",
-    title: "Occult Encyclopedia | オカルト図鑑",
+    siteName: SITE_NAME,
+    title: HOME_TITLE,
     description: "心霊スポット・怪談・都市伝説・UMAを集めた禁断の図鑑",
-    images: [{ url: "/og-image.jpg", width: 1200, height: 630, alt: "Occult Encyclopedia" }],
+    images: [DEFAULT_OG_IMAGE],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Occult Encyclopedia | オカルト図鑑",
+    title: HOME_TITLE,
     description: "心霊スポット・怪談・都市伝説・UMAを集めた禁断の図鑑",
-    images: ["/og-image.jpg"],
+    images: [DEFAULT_OG_IMAGE.url],
   },
   icons: {
     icon: "/icon.png",
@@ -92,7 +93,7 @@ const jsonLd = {
     {
       "@type": "WebSite",
       "@id": "https://occultpedia.jp/#website",
-      name: "Occult Encyclopedia | オカルト図鑑",
+      name: SITE_NAME,
       url: "https://occultpedia.jp",
       description: "心霊スポット・怪談・都市伝説・UMAを集めた禁断の図鑑",
       inLanguage: "ja",

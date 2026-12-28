@@ -36,12 +36,12 @@ export default function Hero({ article, children }: Props) {
         {/* コンテンツ */}
         <div className="relative space-y-6">
           <p className="gothic-eyebrow text-xs font-semibold uppercase">
-            Occult Encyclopedia
+            Occultpedia
           </p>
           <h1
             className={`${styles.heroTitle} gothic-title text-4xl font-bold tracking-tight text-[#e8ddd0] sm:text-5xl`}
           >
-            オカルト図鑑
+            オカルトペディア
           </h1>
           <div className="gothic-divider">✦</div>
           <p className={`${styles.heroSubtitle} text-sm sm:text-base text-zinc-300`}>

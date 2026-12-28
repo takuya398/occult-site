@@ -1,3 +1,4 @@
+import { DEFAULT_OG_IMAGE } from "@/lib/seo";
 import { type Metadata } from "next";
 import { notFound, redirect } from "next/navigation";
 import Link from "next/link";
@@ -44,13 +45,13 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     openGraph: {
       title: `${exp.title}｜${exp.prefecture}の心霊体験談｜オカルトペディア`,
       description,
-      images: [{ url: "/og/experience-default.jpg", width: 1200, height: 630 }],
+      images: [DEFAULT_OG_IMAGE],
     },
     twitter: {
       card: "summary_large_image",
       title: `${exp.title}｜${exp.prefecture}の心霊体験談｜オカルトペディア`,
       description,
-      images: ["/og/experience-default.jpg"],
+      images: [DEFAULT_OG_IMAGE.url],
     },
   };
 }
