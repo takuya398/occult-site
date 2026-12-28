@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { Geist, Geist_Mono, Cinzel } from "next/font/google";
+import localFont from "next/font/local";
 import { Suspense } from "react";
 import Script from "next/script";
 import "./globals.css";
@@ -7,20 +7,53 @@ import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import ThemeProvider from "@/components/ThemeProvider";
 
-const geistSans = Geist({
+// フォントは src/fonts/ に置き、ビルド時に外部から取得しない
+// (Fontsource の latin 可変フォント。ライセンスは同じ場所の OFL-*.txt)
+// next/font の指定は定数にまとめられないため、各定義に直接書く
+
+// 本文は globals.css で Arial を指定しているため、先読みしない
+const geistSans = localFont({
+  src: "../fonts/geist-latin-wght-normal.woff2",
+  weight: "100 900",
   variable: "--font-geist-sans",
-  subsets: ["latin"],
+  declarations: [
+    {
+      prop: "unicode-range",
+      value:
+        "U+20-7E, U+A0-AC, U+AE-FF, U+131, U+152-153, U+2BC, U+2C6, U+2DA, U+2DC, U+300-304, U+308-309, U+323, U+1EA0-1EA1, U+1EA4-1EAD, U+1EB8-1EB9, U+1EBE-1EC7, U+1ECC-1ECD, U+1ED0-1ED9, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212",
+    },
+  ],
+  preload: false,
 });
 
-const geistMono = Geist_Mono({
+const geistMono = localFont({
+  src: "../fonts/geist-mono-latin-wght-normal.woff2",
+  weight: "100 900",
   variable: "--font-geist-mono",
-  subsets: ["latin"],
+  declarations: [
+    {
+      prop: "unicode-range",
+      value:
+        "U+20-7E, U+A0-AC, U+AE-FF, U+131, U+152-153, U+2BC, U+2C6, U+2DA, U+2DC, U+300-304, U+308-309, U+323, U+1EA0-1EA1, U+1EA4-1EAD, U+1EB8-1EB9, U+1EBE-1EC7, U+1ECC-1ECD, U+1ED0-1ED9, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212",
+    },
+  ],
 });
 
-const cinzel = Cinzel({
+// 400 と 700 を分けて定義し、600 の指定は従来どおり 700 で表示する
+const cinzel = localFont({
+  src: [
+    { path: "../fonts/cinzel-latin-wght-normal.woff2", weight: "400", style: "normal" },
+    { path: "../fonts/cinzel-latin-wght-normal.woff2", weight: "700", style: "normal" },
+  ],
   variable: "--font-gothic",
-  subsets: ["latin"],
-  weight: ["400", "700"],
+  adjustFontFallback: "Times New Roman",
+  declarations: [
+    {
+      prop: "unicode-range",
+      value:
+        "U+20-7E, U+A0-FF, U+131, U+152-153, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2039-203A, U+2044, U+20AC, U+2122, U+2212, U+2215",
+    },
+  ],
 });
 
 export const metadata: Metadata = {
