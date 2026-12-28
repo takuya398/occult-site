@@ -33,7 +33,15 @@ export type Page = {
   h1: number;
   links: string[];
   jsonLd: string[];
+  images: string[];
+  frames: string[];
 };
+
+/** next/image の URL は、元の画像の参照に戻す */
+function imageSource(src: string) {
+  if (!src.startsWith("/_next/image")) return src;
+  return new URL(src, "http://x").searchParams.get("url") ?? "";
+}
 
 export function parsePage(html: string): Page {
   const jsonLd = [...html.matchAll(/<script[^>]*type="application\/ld\+json"[^>]*>([\s\S]*?)<\/script>/g)].map((m) => m[1]);
@@ -50,6 +58,8 @@ export function parsePage(html: string): Page {
     h1: (body.match(/<h1[\s>]/g) ?? []).length,
     links: (body.match(/<a\b[^>]*>/g) ?? []).map((t) => attr(t, "href")).filter((h): h is string => !!h),
     jsonLd,
+    images: (body.match(/<img\b[^>]*>/g) ?? []).map((t) => imageSource(attr(t, "src") ?? "")).filter(Boolean),
+    frames: (body.match(/<iframe\b[^>]*>/g) ?? []).map((t) => attr(t, "src") ?? "").filter(Boolean),
   };
 }
 
@@ -156,19 +166,85 @@ export function dependencyFindings(audit: Audit, production: boolean): Finding[]
   });
 }
 
-export type StateEntry = Finding & { firstSeen: string };
-export type State = { findings: StateEntry[] };
+export type StateEntry = Finding & { firstSeen: string; ignored?: { reason: string; expires: string }; notified?: boolean };
+export type LinkRecord = { fails: number; since: string; counted: string; kind: "gone" | "unsure" | "unsafe"; detail: string; page: string };
+export type State = { findings: StateEntry[]; links?: Record<string, LinkRecord> };
+export type Ignore = { id: string; reason: string; expires: string };
 
-/** 今回実行した検査だけを前回と比べる。実行していない検査の指摘は残す */
-export function compare(previous: State, current: Finding[], ran: string[], today: string) {
+/** 試験運用中の検査。期限までは P0 以外を通知しない */
+export const TRIAL: Record<string, string> = { "image.": "2027-01-25", "extlink.": "2027-03-01" };
+
+export function isNotifiable(entry: StateEntry, today: string) {
+  if (entry.ignored || (entry.severity !== "P0" && entry.severity !== "P1")) return false;
+  return entry.severity === "P0" || !Object.entries(TRIAL).some(([prefix, until]) => entry.check.startsWith(prefix) && today <= until);
+}
+
+/**
+ * 今回実行した検査だけを前回と比べる。実行していない検査の指摘は残す。
+ * 通知は「まだ通知していないもの」が対象なので、除外や試験運用が終わった指摘も一度だけ通知される。
+ */
+export function compare(previous: State, current: Finding[], ran: string[], today: string, ignore: Ignore[] = []) {
   const inScope = (check: string) => ran.some((prefix) => check.startsWith(prefix));
   const before = new Map(previous.findings.map((f) => [f.id, f]));
   const unique = [...new Map(current.map((f) => [f.id, f])).values()];
   const now = new Set(unique.map((f) => f.id));
-  const active: StateEntry[] = unique.map((f) => ({ ...f, firstSeen: before.get(f.id)?.firstSeen ?? today }));
-  const added = active.filter((f) => !before.has(f.id));
-  const resolved = previous.findings.filter((f) => inScope(f.check) && !now.has(f.id));
   const kept = previous.findings.filter((f) => !inScope(f.check) && !now.has(f.id));
-  const state: State = { findings: [...active, ...kept].sort((a, b) => a.severity.localeCompare(b.severity) || a.id.localeCompare(b.id)) };
-  return { state, added, resolved };
+  const active: StateEntry[] = unique.map((f) => ({ ...f, firstSeen: before.get(f.id)?.firstSeen ?? today, notified: before.get(f.id)?.notified }));
+  const all = [...active, ...kept].map((entry) => {
+    const rule = ignore.find((i) => i.id === entry.id && today <= i.expires);
+    return { ...entry, ignored: rule ? { reason: rule.reason, expires: rule.expires } : undefined };
+  });
+  const notify = all.filter((f) => !f.notified && isNotifiable(f, today));
+  for (const entry of notify) entry.notified = true;
+  const added = all.filter((f) => !before.has(f.id) && !f.ignored);
+  const resolved = previous.findings.filter((f) => inScope(f.check) && !now.has(f.id));
+  const state: State = { findings: all.sort((a, b) => a.severity.localeCompare(b.severity) || a.id.localeCompare(b.id)) };
+  return { state, added, resolved, notify };
+}
+
+export function imageFindings(images: Map<string, string>, exists: (path: string) => boolean): Finding[] {
+  return [...images]
+    .filter(([src]) => src.startsWith("/") && !src.startsWith("//") && !src.startsWith("/_next/"))
+    .filter(([src]) => !exists(src.split(/[?#]/)[0]))
+    .map(([src, page]) => finding("image.missing", "P1", src, `画像がありません(表示ページ ${page})`, "画像を追加するか、参照を直す"));
+}
+
+const DAY = 86_400_000;
+
+/** 外部リンクの失敗を記録する。3日以上あけて2回続いたものだけを指摘する */
+export function updateLinks(
+  previous: Record<string, LinkRecord>,
+  results: Map<string, { kind: string; detail: string }>,
+  pages: Map<string, string>,
+  today: string,
+  prune: boolean,
+) {
+  const links: Record<string, LinkRecord> = {};
+  for (const [key, record] of Object.entries(previous)) if (!prune || pages.has(key)) links[key] = record;
+  for (const [key, result] of results) {
+    if (result.kind === "ok") {
+      delete links[key];
+      continue;
+    }
+    const old = links[key];
+    const kind = result.kind as LinkRecord["kind"];
+    const counts = !old || Date.parse(today) - Date.parse(old.counted) >= 3 * DAY;
+    links[key] = {
+      fails: (old?.fails ?? 0) + (counts ? 1 : 0),
+      since: old?.since ?? today,
+      counted: counts ? today : old!.counted,
+      kind,
+      detail: result.detail,
+      page: pages.get(key) ?? old?.page ?? "",
+    };
+  }
+  const findings: Finding[] = [];
+  for (const [key, r] of Object.entries(links)) {
+    const evidence = `${r.detail}、${r.since} から(表示ページ ${r.page})`;
+    if (r.kind === "unsafe") findings.push(finding("extlink.unsafe", "P2", key, evidence, "内部向けなどの URL です。リンクを確認する"));
+    else if (r.fails < 2) continue;
+    else if (r.kind === "gone") findings.push(finding("extlink.broken", "P2", key, evidence, "リンクを差し替えるか削除する"));
+    else findings.push(finding("extlink.check", "P3", key, evidence, "ブラウザで開いて確認する"));
+  }
+  return { links, findings };
 }
