@@ -1,3 +1,4 @@
+import { DEFAULT_OG_IMAGE, summarize } from "@/lib/seo";
 import { type Metadata } from "next";
 import Image from "next/image";
 import ReactMarkdown, { type Components } from "react-markdown";
@@ -59,6 +60,12 @@ const markdownComponents: Components = {
       </div>
     </figure>
   ),
+  // ページの h1 はタイトルだけにする(本文の # 見出しは h2 で出す)
+  h1: ({ id, children }) => (
+    <h2 id={id} className="mb-4 mt-10 text-2xl font-bold">
+      {children}
+    </h2>
+  ),
   h2: ({ node, ...props }) => (
     <h2
       className="mb-4 mt-10 scroll-mt-24 rounded-md border-l-4 border-violet-500 bg-violet-100/70 px-4 py-2 text-2xl font-bold text-violet-900 dark:border-violet-400 dark:bg-violet-500/10 dark:text-violet-200"
@@ -94,10 +101,10 @@ export async function generateMetadata({
     };
   }
 
-  const description = spot.summary.slice(0, 120);
+  const description = summarize(spot.summary);
   const ogImage = spot.coverImage?.src
     ? [{ url: spot.coverImage.src, width: 1200, height: 630, alt: spot.title }]
-    : undefined;
+    : [DEFAULT_OG_IMAGE];
 
   return {
     title: spot.title,
@@ -114,7 +121,7 @@ export async function generateMetadata({
       card: "summary_large_image",
       title: spot.title,
       description,
-      images: spot.coverImage?.src ? [spot.coverImage.src] : undefined,
+      images: [spot.coverImage?.src ?? DEFAULT_OG_IMAGE.url],
     },
   };
 }
@@ -220,7 +227,7 @@ export default async function SpotsDetailPage({
     "@context": "https://schema.org",
     "@type": "Article",
     headline: spot.title,
-    description: spot.summary.slice(0, 160),
+    description: summarize(spot.summary, 160),
     image: spot.coverImage?.src
       ? [spot.coverImage.src]
       : ["https://occultpedia.jp/og-image.jpg"],
@@ -228,12 +235,12 @@ export default async function SpotsDetailPage({
     dateModified: spot.updatedAt ?? spot.publishedAt,
     author: {
       "@type": "Organization",
-      name: "オカルト図鑑",
+      name: "オカルトペディア",
       url: "https://occultpedia.jp",
     },
     publisher: {
       "@type": "Organization",
-      name: "オカルト図鑑",
+      name: "オカルトペディア",
       url: "https://occultpedia.jp",
       logo: {
         "@type": "ImageObject",

@@ -3,8 +3,8 @@ import Link from "next/link";
 const links = [
   { href: "/", label: "トップへ戻る" },
   { href: "/spots", label: "心霊スポット一覧へ" },
-  { href: "/stories", label: "怪談・都市伝説一覧へ" },
-  { href: "/uma", label: "UMA一覧へ" },
+  { href: "/legends", label: "怪談・都市伝説一覧へ" },
+  { href: "/entities", label: "UMA一覧へ" },
 ];
 
 export default function NotFound() {

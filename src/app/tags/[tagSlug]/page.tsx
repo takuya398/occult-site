@@ -1,7 +1,7 @@
 import { notFound } from "next/navigation";
 import type { Metadata } from "next";
 import { entities } from "@/loaders";
-import { isIndexableTag } from "@/lib/seo";
+import { isIndexableTag, pageMetadata, summarize } from "@/lib/seo";
 import { TAG_SLUG_MAP, TAG_SLUG_REVERSE } from "@/data/uma-tag-slugs";
 import TagDetailClient from "./TagDetailClient";
 
@@ -17,12 +17,17 @@ export async function generateMetadata({
   const { tagSlug } = await params;
   const tagName = TAG_SLUG_REVERSE[tagSlug];
   if (!tagName) return {};
-  const totalCount = entities.filter((u) => u.tags.includes(tagName)).length;
+  const matched = entities.filter((u) => u.tags.includes(tagName));
+  const names = matched.slice(0, 3).map((u) => u.title).join("、");
   return {
-    alternates: { canonical: `/tags/${tagSlug}` },
-    robots: isIndexableTag(totalCount) ? undefined : { index: false, follow: true },
-    title: `${tagName}のUMA一覧 | UMA図鑑`,
-    description: `${tagName}タグのUMAを実在度・証拠強度・危険度で一覧化。該当${totalCount}体。`,
+    ...pageMetadata({
+      path: `/tags/${tagSlug}`,
+      title: `${tagName}のUMA一覧`,
+      description: summarize(
+        `「${tagName}」のタグが付いたUMA・未確認生物${matched.length}体の一覧ページです。${names ? `${names}などを、` : ""}実在度・証拠強度・危険度を手がかりに比べられます。`,
+      ),
+    }),
+    robots: isIndexableTag(matched.length) ? undefined : { index: false, follow: true },
   };
 }
 

@@ -140,8 +140,8 @@ export default function Header() {
         <div className="mx-auto flex w-full max-w-5xl items-center justify-between px-4 py-3 sm:px-6">
           {/* サイト名 */}
           <Link href="/" className="flex shrink-0 items-center gap-2 whitespace-nowrap text-sm font-semibold tracking-tight sm:text-base">
-            <Image src="/logo.png" alt="Occult Encyclopedia" width={28} height={28} className="rounded-full" priority />
-            Occult Encyclopedia
+            <Image src="/logo.png" alt="オカルトペディア" width={28} height={28} className="rounded-full" priority />
+            オカルトペディア
           </Link>
 
           {/* PC: ナビ + 検索 */}

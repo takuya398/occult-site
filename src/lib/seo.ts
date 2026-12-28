@@ -31,3 +31,47 @@ export function explicitDate(...values: unknown[]): string | undefined {
   }
   return undefined;
 }
+
+export const SITE_NAME = "オカルトペディア";
+export const HOME_TITLE = `${SITE_NAME} | 心霊スポット・都市伝説・UMA・怪事件`;
+export const DEFAULT_OG_IMAGE = { url: "/og-image.jpg", width: 1200, height: 630, alt: SITE_NAME };
+
+/** 説明文を max 字以内にする。文の区切りで切り、区切れない場合は読点+「…」 */
+export function summarize(text: string, max = 120): string {
+  const value = text.replace(/\s+/g, " ").trim();
+  if (value.length <= max) return value;
+  const sentence = value.slice(0, max).lastIndexOf("。");
+  if (sentence >= 39) return value.slice(0, sentence + 1);
+  const head = value.slice(0, max - 1);
+  const comma = head.lastIndexOf("、");
+  return `${comma >= 39 ? head.slice(0, comma) : head}…`;
+}
+
+/** 固定ページ用のメタ情報。OGP と Twitter も同じ内容にそろえる */
+export function pageMetadata({ path, title, description, absolute = false }: {
+  path: string;
+  title: string;
+  description: string;
+  absolute?: boolean;
+}) {
+  const fullTitle = absolute ? title : `${title} | ${SITE_NAME}`;
+  return {
+    title: absolute ? { absolute: title } : title,
+    description,
+    alternates: { canonical: path },
+    openGraph: {
+      type: "website" as const,
+      locale: "ja_JP",
+      siteName: SITE_NAME,
+      title: fullTitle,
+      description,
+      images: [DEFAULT_OG_IMAGE],
+    },
+    twitter: {
+      card: "summary_large_image" as const,
+      title: fullTitle,
+      description,
+      images: [DEFAULT_OG_IMAGE.url],
+    },
+  };
+}

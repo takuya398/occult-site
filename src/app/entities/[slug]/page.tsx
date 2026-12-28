@@ -1,3 +1,4 @@
+import { DEFAULT_OG_IMAGE, summarize } from "@/lib/seo";
 import { type Metadata } from "next";
 import { notFound } from "next/navigation";
 import { entities } from "@/loaders";
@@ -35,10 +36,10 @@ export async function generateMetadata({
     };
   }
 
-  const description = uma.summary.slice(0, 120);
+  const description = summarize(uma.summary);
   const ogImage = uma.coverImage?.src
     ? [{ url: uma.coverImage.src, width: 1200, height: 630, alt: uma.title }]
-    : undefined;
+    : [DEFAULT_OG_IMAGE];
 
   return {
     title: uma.title,
@@ -55,7 +56,7 @@ export async function generateMetadata({
       card: "summary_large_image",
       title: uma.title,
       description,
-      images: uma.coverImage?.src ? [uma.coverImage.src] : undefined,
+      images: [uma.coverImage?.src ?? DEFAULT_OG_IMAGE.url],
     },
   };
 }
@@ -160,7 +161,7 @@ export default async function EntityDetailPage({
     "@context": "https://schema.org",
     "@type": "Article",
     headline: uma.title,
-    description: uma.summary.slice(0, 160),
+    description: summarize(uma.summary, 160),
     image: uma.coverImage?.src
       ? [uma.coverImage.src]
       : ["https://occultpedia.jp/og-image.jpg"],
@@ -168,12 +169,12 @@ export default async function EntityDetailPage({
     dateModified: uma.updatedAt ?? uma.publishedAt,
     author: {
       "@type": "Organization",
-      name: "オカルト図鑑",
+      name: "オカルトペディア",
       url: "https://occultpedia.jp",
     },
     publisher: {
       "@type": "Organization",
-      name: "オカルト図鑑",
+      name: "オカルトペディア",
       url: "https://occultpedia.jp",
       logo: {
         "@type": "ImageObject",

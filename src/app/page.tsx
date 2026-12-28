@@ -1,3 +1,4 @@
+import { HOME_TITLE, pageMetadata } from "@/lib/seo";
 import Hero from "@/components/Hero";
 import NoticeBoard from "@/components/NoticeBoard";
 import RankingList from "@/components/RankingList";
@@ -10,7 +11,12 @@ import { getAllLatest, getLatestGrouped, getDailyHeroArticle, type LatestItem } 
 import { getRankingItems } from "@/lib/ranking/getRankingItems";
 import type { Metadata } from "next";
 
-export const metadata: Metadata = { alternates: { canonical: "/" } };
+export const metadata: Metadata = pageMetadata({
+  path: "/",
+  title: HOME_TITLE,
+  absolute: true,
+  description: "心霊スポット、怪談・都市伝説、UMA、未解決事件を集めたオカルト情報サイト。各地の噂や伝承、事件の経緯を記事ごとに整理し、都道府県やタグ、人気ランキングから気になる話を探して読み比べることができます。",
+});
 
 export const revalidate = 86400;
 

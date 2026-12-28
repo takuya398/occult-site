@@ -1,3 +1,4 @@
+import { DEFAULT_OG_IMAGE } from "@/lib/seo";
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { legends } from "@/loaders";
@@ -35,12 +36,12 @@ export async function generateMetadata({
   const item = legends.find((l) => l.slug === slug);
   if (!item) return {};
 
-  const title = (item as { seoTitle?: string }).seoTitle ?? `${item.title}｜怪談・都市伝説図鑑`;
+  const title = (item as { seoTitle?: string }).seoTitle ?? `${item.title}｜怪談・都市伝説`;
   const description =
     (item as { seoDescription?: string }).seoDescription ??
     item.excerpt ??
     item.summary;
-  const ogImage = legendImageMap[slug]?.cover ?? "";
+  const ogImage = legendImageMap[slug]?.cover || DEFAULT_OG_IMAGE.url;
   const keywords = (item as { seoKeywords?: string[] }).seoKeywords ?? item.tags;
 
   return {
@@ -178,8 +179,8 @@ export default async function LegendsDetailPage({
     headline: item.title,
     description: item.excerpt ?? item.summary,
     image: legendImageMap[slug]?.cover ?? "",
-    author: { "@type": "Organization", name: "オカルト図鑑" },
-    publisher: { "@type": "Organization", name: "オカルト図鑑" },
+    author: { "@type": "Organization", name: "オカルトペディア" },
+    publisher: { "@type": "Organization", name: "オカルトペディア" },
     datePublished: item.publishedAt,
     articleSection: "怪談・都市伝説",
   };
