@@ -6,11 +6,11 @@ import { useMemo, useState, useEffect } from "react";
 import { useRouter, useSearchParams } from "next/navigation";
 import { Badge, Card, CardLink, TagChip } from "@/components/ui";
 import FilterDrawer from "@/components/FilterDrawer";
-import type { SpotEntry } from "@/types";
+import type { SpotListItem } from "@/lib/spot-list";
 import { PREFECTURE_ORDER } from "@/constants/prefectures";
 
 type SpotsClientProps = {
-  initialSpots: SpotEntry[];
+  initialSpots: SpotListItem[];
   commentCounts: Record<string, number>;
 };
 

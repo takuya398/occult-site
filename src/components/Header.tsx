@@ -8,6 +8,9 @@ import { usePathname, useRouter, useSearchParams } from "next/navigation";
 
 type NavVariant = "spot" | "story" | "uma" | "mystery" | "ranking" | "experience";
 
+// 心霊スポット一覧はデータが大きいので、クリックされるまで読み込まない。
+const prefetchFor = (href: string) => (href === "/spots" ? false : undefined);
+
 const navLinks: { href: string; label: string; variant: NavVariant }[] = [
   { href: "/spots", label: "心霊スポット", variant: "spot" },
   { href: "/mysteries", label: "怪事件・ミステリー", variant: "mystery" },
@@ -154,6 +157,7 @@ export default function Header() {
                   <Link
                     key={link.href}
                     href={link.href}
+                    prefetch={prefetchFor(link.href)}
                     className={`${className} ${isActive ? "text-slate-900" : ""}`}
                     style={style}
                   >
@@ -194,6 +198,7 @@ export default function Header() {
                 <Link
                   key={link.href}
                   href={link.href}
+                  prefetch={prefetchFor(link.href)}
                   className={`${className} ${isActive ? "text-slate-900" : ""}`}
                   style={style}
                 >
@@ -265,6 +270,7 @@ export default function Header() {
               <Link
                 key={link.href}
                 href={link.href}
+                prefetch={prefetchFor(link.href)}
                 onClick={() => setMenuOpen(false)}
                 className={`rounded-lg px-4 py-3 text-sm font-medium text-zinc-700 transition-colors hover:bg-zinc-50 ${
                   isActive ? "bg-zinc-100 text-zinc-900" : ""

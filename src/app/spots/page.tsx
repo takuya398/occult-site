@@ -3,6 +3,7 @@ import { pageMetadata } from "@/lib/seo";
 import { PREFECTURE_ORDER } from "@/constants/prefectures";
 import { Suspense } from "react";
 import SpotsClient from "./SpotsClient";
+import { toSpotListItem } from "@/lib/spot-list";
 import { getSpotEntriesFromArticles } from "@/lib/spot-articles";
 import { getCommentCounts } from "@/lib/comments/getCommentCounts";
 import type { Metadata } from "next";
@@ -38,7 +39,7 @@ export default async function SpotsPage() {
           </div>
         }
       >
-        <SpotsClient initialSpots={spots} commentCounts={commentCounts} />
+        <SpotsClient initialSpots={spots.map(toSpotListItem)} commentCounts={commentCounts} />
       </Suspense>
       <ArticleIndex groups={groups} />
     </>

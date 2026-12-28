@@ -23,6 +23,7 @@ export default function FeatureList({ articles }: Props) {
         </h2>
         <Link
           href="/spots"
+          prefetch={false}
           className="text-xs text-zinc-500 hover:text-red-400 transition-colors"
         >
           もっと見る →
