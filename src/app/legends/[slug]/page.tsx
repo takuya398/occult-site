@@ -1,3 +1,4 @@
+import { JsonLd } from "@/components/JsonLd";
 import { DEFAULT_OG_IMAGE } from "@/lib/seo";
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
@@ -178,20 +179,19 @@ export default async function LegendsDetailPage({
     "@type": "Article",
     headline: item.title,
     description: item.excerpt ?? item.summary,
-    image: legendImageMap[slug]?.cover ?? "",
+    image: legendImageMap[slug]?.cover ?? `https://occultpedia.jp${DEFAULT_OG_IMAGE.url}`,
     author: { "@type": "Organization", name: "オカルトペディア" },
     publisher: { "@type": "Organization", name: "オカルトペディア" },
     datePublished: item.publishedAt,
+    dateModified: item.updatedAt ?? item.publishedAt,
+    mainEntityOfPage: { "@type": "WebPage", "@id": `https://occultpedia.jp/legends/${slug}` },
     articleSection: "怪談・都市伝説",
   };
 
   return (
     <LegendArticleShell>
       <ViewTracker slug={item.slug} articleType="legends" />
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
-      />
+      <JsonLd data={jsonLd} />
       <Breadcrumbs
           items={[
             { label: "トップ", href: "/" },

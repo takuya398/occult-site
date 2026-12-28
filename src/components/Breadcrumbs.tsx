@@ -1,5 +1,7 @@
+import { JsonLd } from "@/components/JsonLd";
 import Link from "next/link";
 import { prefetchFor } from "@/lib/list-prefetch";
+import { breadcrumbJsonLd } from "@/lib/jsonld";
 
 type BreadcrumbItem = {
   label: string;
@@ -13,6 +15,7 @@ type BreadcrumbsProps = {
 export default function Breadcrumbs({ items }: BreadcrumbsProps) {
   return (
     <nav aria-label="パンくずリスト" className="mb-6">
+      <JsonLd data={breadcrumbJsonLd(items)} />
       <ol className="flex flex-wrap items-center gap-1 text-sm text-zinc-500 dark:text-zinc-400">
         {items.map((item, index) => (
           <li key={index} className="flex items-center gap-1">
