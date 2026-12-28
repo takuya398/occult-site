@@ -3,6 +3,7 @@ import Link from "next/link";
 import Image from "next/image";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/about" },
   title: "サイトについて",
   description: "オカルト図鑑は、心霊スポット・怪談・都市伝説・UMAを体系的にまとめた日本最大級のオカルト情報サイトです。",
 };

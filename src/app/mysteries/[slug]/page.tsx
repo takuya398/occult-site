@@ -50,6 +50,7 @@ export async function generateMetadata({
   return {
     title: mystery.title,
     description,
+    alternates: { canonical: `/mysteries/${slug}` },
     openGraph: {
       title: mystery.title,
       description,

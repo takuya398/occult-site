@@ -102,6 +102,7 @@ export async function generateMetadata({
   return {
     title: spot.title,
     description,
+    alternates: { canonical: `/spots/${slug}` },
     openGraph: {
       title: spot.title,
       description,

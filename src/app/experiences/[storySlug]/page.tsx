@@ -40,6 +40,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     title: `${exp.title}｜${exp.prefecture}の心霊体験談`,
     description,
     robots: { index: true, follow: true },
+    alternates: { canonical: buildExperienceUrl(exp.story_no, exp.slug) },
     openGraph: {
       title: `${exp.title}｜${exp.prefecture}の心霊体験談｜オカルトペディア`,
       description,

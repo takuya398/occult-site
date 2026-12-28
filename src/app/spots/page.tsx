@@ -2,6 +2,9 @@ import { Suspense } from "react";
 import SpotsClient from "./SpotsClient";
 import { getSpotEntriesFromArticles } from "@/lib/spot-articles";
 import { getCommentCounts } from "@/lib/comments/getCommentCounts";
+import type { Metadata } from "next";
+
+export const metadata: Metadata = { alternates: { canonical: "/spots" } };
 
 export default async function SpotsPage() {
   const [spots, commentCounts] = await Promise.all([

@@ -66,7 +66,6 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     locale: "ja_JP",
-    url: "https://occultpedia.jp",
     siteName: "Occult Encyclopedia | オカルト図鑑",
     title: "Occult Encyclopedia | オカルト図鑑",
     description: "心霊スポット・怪談・都市伝説・UMAを集めた禁断の図鑑",

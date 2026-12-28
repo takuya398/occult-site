@@ -15,6 +15,13 @@ const nextConfig: NextConfig = {
   },
   async redirects() {
     return [
+      // 本番の vercel.app は独自ドメインへ寄せる(Preview のホスト名は対象外)
+      {
+        source: "/:path*",
+        has: [{ type: "host", value: "occult-site.vercel.app" }],
+        destination: "https://occultpedia.jp/:path*",
+        permanent: true,
+      },
       {
         source: "/uma",
         destination: "/entities",

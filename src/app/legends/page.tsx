@@ -1,6 +1,9 @@
 import { Suspense } from "react";
 import LegendsClient from "./LegendsClient";
 import { getCommentCounts } from "@/lib/comments/getCommentCounts";
+import type { Metadata } from "next";
+
+export const metadata: Metadata = { alternates: { canonical: "/legends" } };
 
 export default async function LegendsPage() {
   const commentCounts = await getCommentCounts("legends");

@@ -5,6 +5,7 @@ import { UMA_TAG_CATEGORIES } from "@/data/uma-tags";
 import { TAG_SLUG_MAP } from "@/data/uma-tag-slugs";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/tags" },
   title: "タグ一覧 | UMA図鑑",
   description: "UMAをタグ別に探せる一覧ページ。生息環境・形態・特徴・由来・証拠のカテゴリで絞り込めます。",
 };
