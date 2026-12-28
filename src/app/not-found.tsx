@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { prefetchFor } from "@/lib/list-prefetch";
 
 const links = [
   { href: "/", label: "トップへ戻る" },
@@ -24,6 +25,7 @@ export default function NotFound() {
               <Link
                 key={link.href}
                 href={link.href}
+                prefetch={prefetchFor(link.href)}
                 className="rounded-xl border border-zinc-200 bg-white px-4 py-3 text-sm font-medium text-zinc-700 transition-colors hover:border-zinc-300 hover:bg-zinc-50"
               >
                 {link.label}

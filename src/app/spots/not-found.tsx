@@ -15,6 +15,7 @@ export default function SpotsNotFound() {
           <div className="mt-6 flex flex-wrap gap-3">
             <Link
               href="/spots"
+              prefetch={false}
               className="rounded-xl border border-zinc-200 bg-white px-4 py-3 text-sm font-medium text-zinc-700 transition-colors hover:border-zinc-300 hover:bg-zinc-50"
             >
               心霊スポット一覧へ
