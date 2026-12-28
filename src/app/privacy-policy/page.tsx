@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/privacy-policy" },
   title: "プライバシーポリシー",
   description: "オカルト図鑑のプライバシーポリシーです。個人情報の取り扱いについてご確認ください。",
 };

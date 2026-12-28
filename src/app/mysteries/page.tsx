@@ -1,5 +1,8 @@
 import { Suspense } from "react";
 import MysteriesClient from "./MysteriesClient";
+import type { Metadata } from "next";
+
+export const metadata: Metadata = { alternates: { canonical: "/mysteries" } };
 
 export default function MysteriesPage() {
   return (

@@ -47,6 +47,7 @@ export async function generateMetadata({
     title,
     description,
     keywords,
+    alternates: { canonical: `/legends/${slug}` },
     openGraph: {
       type: "article",
       title,

@@ -53,6 +53,7 @@ export async function generateMetadata({ searchParams }: Props): Promise<Metadat
   return {
     title,
     description,
+    alternates: { canonical: "/ranking" },
     openGraph: { title, description, type: "website" },
   };
 }

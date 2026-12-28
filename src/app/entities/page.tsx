@@ -1,6 +1,9 @@
 import { Suspense } from "react";
 import EntitiesClient from "./EntitiesClient";
 import { getCommentCounts } from "@/lib/comments/getCommentCounts";
+import type { Metadata } from "next";
+
+export const metadata: Metadata = { alternates: { canonical: "/entities" } };
 
 export default async function EntitiesPage() {
   const commentCounts = await getCommentCounts("entities");

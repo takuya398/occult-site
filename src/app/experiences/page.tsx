@@ -1,3 +1,4 @@
+import { experiencesCanonical } from "@/lib/seo";
 import { type Metadata } from "next";
 import Link from "next/link";
 import { createAdminClient, isPreviewWithoutDb } from "@/lib/supabase-admin";
@@ -7,11 +8,14 @@ import type { Experience } from "@/lib/experiences/types";
 
 export const dynamic = "force-dynamic";
 
-export const metadata: Metadata = {
-  title: "心霊体験談一覧",
-  description: "読者から寄せられた実際の不思議な体験談を掲載しています。",
-  robots: { index: true, follow: true },
-};
+export async function generateMetadata({ searchParams }: Props): Promise<Metadata> {
+  return {
+    title: "心霊体験談一覧",
+    description: "読者から寄せられた実際の不思議な体験談を掲載しています。",
+    robots: { index: true, follow: true },
+    alternates: { canonical: experiencesCanonical(await searchParams) },
+  };
+}
 
 const PAGE_SIZE = 20;
 const SORT_OPTIONS = [

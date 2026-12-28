@@ -21,6 +21,7 @@ export async function generateMetadata({
   const { prefecture } = await params;
   const pref = decodeURIComponent(prefecture);
   return {
+    alternates: { canonical: `/prefectures/${pref}` },
     title: `${pref}の心霊スポット一覧｜オカルト図鑑`,
     description: `${pref}にある心霊スポットをまとめた一覧ページです。危険度・信憑性つきで紹介しています。`,
   };

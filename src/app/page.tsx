@@ -8,6 +8,9 @@ import PopularTags from "@/components/PopularTags";
 import SidebarRankingWidget from "@/components/SidebarRankingWidget";
 import { getAllLatest, getLatestGrouped, getDailyHeroArticle, type LatestItem } from "@/lib/server-loaders";
 import { getRankingItems } from "@/lib/ranking/getRankingItems";
+import type { Metadata } from "next";
+
+export const metadata: Metadata = { alternates: { canonical: "/" } };
 
 export const revalidate = 86400;
 
