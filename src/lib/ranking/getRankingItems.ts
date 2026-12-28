@@ -1,7 +1,7 @@
 /**
  * Server-only: ranking data loader.
  * Combines static article data with Supabase comment stats.
- * Swap the scoring formula here when view_count data becomes available.
+ * 閲覧数は記録していない(PR-E6)。必要になったらテーブルと制限を用意してから足す。
  */
 import { createAdminClient, isPreviewWithoutDb } from "@/lib/supabase-admin";
 import { getSpotEntriesFromArticles } from "@/lib/spot-articles";
@@ -25,7 +25,7 @@ export type RankingItem = {
   credibility?: string;
   existenceRank?: string;
   publishedAt: string;
-  /** Composite popularity score (replace internals when view_count is available) */
+  /** Composite popularity score */
   score: number;
   commentCount: number;
   totalGoodCount: number;
@@ -119,24 +119,17 @@ async function loadAllArticles(): Promise<ArticleMeta[]> {
 }
 
 function fetchStats(since: string) {
-  const supabase = createAdminClient();
-  return Promise.all([
-    supabase
-      .from("comments")
-      .select("slug, article_type, good_count")
-      .eq("is_approved", true)
-      .gte("created_at", since),
-    supabase
-      .from("article_views")
-      .select("article_slug, article_type")
-      .gte("viewed_at", since),
-  ]);
+  return createAdminClient()
+    .from("comments")
+    .select("slug, article_type, good_count")
+    .eq("is_approved", true)
+    .gte("created_at", since);
 }
 
 /**
  * Returns top `limit` ranked articles for the given period and category.
  *
- * Scoring formula (temporary — replace when view_count data is available):
+ * Scoring formula (閲覧数は記録していない):
  *   score = commentCount * 3 + totalGoodCount * 1
  *
  * Articles with the same score are sorted by publishedAt desc.
@@ -154,8 +147,8 @@ export async function getRankingItems(
   const periodStart = new Date();
   periodStart.setDate(periodStart.getDate() - PERIOD_DAYS[period]);
 
-  const [{ data: comments }, { data: views }] = isPreviewWithoutDb()
-    ? [{ data: null }, { data: null }]
+  const { data: comments } = isPreviewWithoutDb()
+    ? { data: null }
     : await fetchStats(periodStart.toISOString());
 
   // Aggregate comments per article
@@ -169,20 +162,12 @@ export async function getRankingItems(
     });
   }
 
-  // Aggregate view counts per article
-  const viewMap = new Map<string, number>();
-  for (const row of views ?? []) {
-    const key = `${row.article_type}:${row.article_slug}`;
-    viewMap.set(key, (viewMap.get(key) ?? 0) + 1);
-  }
-
   // Score, sort, slice
   return filtered
     .map((article) => {
       const key = `${article.articleType}:${article.slug}`;
       const stats = statsMap.get(key) ?? { commentCount: 0, totalGoodCount: 0 };
-      const viewCount = viewMap.get(key) ?? 0;
-      const score = viewCount + stats.commentCount * 3 + stats.totalGoodCount;
+      const score = stats.commentCount * 3 + stats.totalGoodCount;
       return { ...article, score, ...stats };
     })
     .sort((a, b) => {
