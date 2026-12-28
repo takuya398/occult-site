@@ -1,12 +1,14 @@
-// 使い方: tsx scripts/audit/run.ts --mode light|full [--base URL] [--state 前回のstate.json] [--out 出力先]
+// 使い方: tsx scripts/audit/run.ts --mode light|full|external [--base URL] [--state 前回のstate.json] [--out 出力先]
 // サイトは読み取るだけ。HTML と sitemap だけを取得し、画像・スクリプトは読み込まない(アクセス解析に混ざらない)。
 import { execFileSync } from "node:child_process";
-import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
+import { existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
+import { join, resolve, sep } from "node:path";
 import { parseArgs } from "node:util";
 import {
   compare, dependencyFindings, duplicateFindings, finding, internalPath, parsePage,
-  seoFindings, structuredDataFindings, type Finding, type State,
+  imageFindings, seoFindings, structuredDataFindings, updateLinks, type Finding, type Ignore, type State,
 } from "./checks";
+import { checkAll, isCheckable, linkKey } from "./external";
 import { renderNotice, renderReport } from "./report";
 
 const SITE = "https://occultpedia.jp";
@@ -22,7 +24,7 @@ const { values } = parseArgs({
     out: { type: "string", default: "audit-out" },
   },
 });
-const mode = values.mode === "full" ? "full" : "light";
+const mode = values.mode === "full" || values.mode === "external" ? values.mode : "light";
 const base = new URL(values.base!).origin;
 const sleep = (ms: number) => new Promise((r) => setTimeout(r, ms));
 
@@ -55,7 +57,30 @@ async function get(path: string): Promise<Res> {
   }
 }
 
+const publicDir = resolve("public");
+function exists(src: string) {
+  let path = src;
+  try {
+    path = decodeURIComponent(src);
+  } catch {}
+  const file = join(publicDir, path);
+  return file.startsWith(publicDir + sep) && existsSync(file);
+}
+
 async function main() {
+  const previous: State = (() => {
+    try {
+      return JSON.parse(readFileSync(values.state!, "utf8"));
+    } catch (error) {
+      if (values.state && (error as NodeJS.ErrnoException).code !== "ENOENT") throw error;
+      return { findings: [] };
+    }
+  })();
+  const ignore: Ignore[] = JSON.parse(readFileSync(new URL("./ignore.json", import.meta.url), "utf8"));
+  const date = new Date(Date.now() + 9 * 3600_000).toISOString().slice(0, 19) + "+09:00";
+  const today = date.slice(0, 10);
+  let links = previous.links ?? {};
+  let note = "";
   const findings: Finding[] = [];
   const ran = ["health.", "deps."];
   let checkedPages = 0;
@@ -118,7 +143,10 @@ async function main() {
   }
 
   // 全ページ
-  if (mode === "full" && paths.length) {
+  if (mode !== "light" && paths.length) {
+    const images = new Map<string, string>(); // 参照 → 最初に見つけたページ
+    const external = new Map<string, string>();
+    let failedPages = 0;
     ran.push("link.", "seo.", "jsonld.");
     const queue = [...new Set(paths)];
     const linkedFrom = new Map<string, string>();
@@ -136,6 +164,7 @@ async function main() {
         continue;
       }
       if (res.status !== 200) {
+        failedPages++;
         const where = from ? `(リンク元 ${from})` : "(sitemap)";
         findings.push(finding("link.broken", "P1", path, `${res.status ? `HTTP ${res.status}` : "応答なし"} ${where}`, "リンクを直すか、ページを戻す"));
         continue;
@@ -148,6 +177,12 @@ async function main() {
           linkedFrom.set(next, path);
         }
       }
+      for (const src of page.images) if (!images.has(src)) images.set(src, path);
+      for (const href of [...page.links, ...page.frames]) {
+        if (!/^https?:\/\//.test(href) || !isCheckable(href)) continue;
+        const key = linkKey(href);
+        if (!external.has(key)) external.set(key, path);
+      }
       findings.push(...structuredDataFindings(path, page.jsonLd));
       if (inSitemap.has(path)) {
         findings.push(...seoFindings(SITE + (path === "/" ? "" : path), page).map((f) => ({ ...f, url: path, id: `${f.check}|${path}` })));
@@ -155,6 +190,27 @@ async function main() {
       }
     }
     findings.push(...duplicateFindings(summaries));
+
+    // 取得できないページがある回は、画像やリンクが消えたと判断しない
+    const complete = failedPages === 0 && blocked === 0 && queue.length <= MAX_PAGES;
+    if (complete) ran.push("image.");
+    findings.push(...imageFindings(images, exists));
+
+    // external は全件、full は前回失敗したものだけを確かめ直す
+    const targets = [...external.keys()].filter((key) => mode === "external" || key in links);
+    const results = await checkAll(targets);
+    const failed = [...results.values()].filter((r) => r.kind === "gone" || r.kind === "unsure").length;
+    const counts = [...results.values()].reduce((c, r) => ({ ...c, [r.kind]: (c[r.kind] ?? 0) + 1 }), {} as Record<string, number>);
+    note = `外部リンク: 表示 ${external.size}件、今回の確認 ${results.size}/${targets.length}件、内訳 ${JSON.stringify(counts)}`;
+    if (mode === "external" && results.size >= 20 && failed > results.size * 0.2) {
+      note += "。失敗が2割を超えたため、今回の外部リンクの結果は使いません。";
+    } else {
+      const updated = updateLinks(links, results, external, today, complete);
+      links = updated.links;
+      findings.push(...updated.findings);
+      ran.push("extlink.");
+    }
+    note += `。再確認待ち ${Object.values(links).filter((l) => l.fails < 2 && l.kind !== "unsafe").length}件。`;
   }
 
   // 監査が遮断されたときは、ページの指摘を信用せず、1件にまとめる
@@ -168,23 +224,16 @@ async function main() {
     scope = ["deps.", "data.", "health.blocked"];
   }
 
-  const previous: State = (() => {
-    try {
-      return JSON.parse(readFileSync(values.state!, "utf8"));
-    } catch (error) {
-      if (values.state && (error as NodeJS.ErrnoException).code !== "ENOENT") throw error;
-      return { findings: [] };
-    }
-  })();
-  const date = new Date(Date.now() + 9 * 3600_000).toISOString().slice(0, 19) + "+09:00";
-  const { state, added, resolved } = compare(previous, results, scope, date.slice(0, 10));
+  const { state, added, resolved, notify } = compare(previous, results, scope, today, ignore);
+  state.links = links;
   mkdirSync(values.out!, { recursive: true });
   const write = (name: string, body: string) => writeFileSync(`${values.out}/${name}`, body);
   write("state.json", JSON.stringify(state, null, 1));
-  write("run.json", JSON.stringify({ date, mode, checkedPages, added, resolved }, null, 1));
-  write("latest.md", renderReport({ date, mode, checkedPages }, state, added, resolved));
-  write("notice.md", renderNotice(date.slice(0, 10), added));
-  console.log(`mode=${mode} pages=${checkedPages} findings=${state.findings.length} new=${added.length} resolved=${resolved.length}`);
+  write("run.json", JSON.stringify({ date, mode, checkedPages, note, added, resolved }, null, 1));
+  write("latest.md", renderReport({ date, mode, checkedPages, note }, state, added, resolved));
+  write("notice.md", renderNotice(today, notify));
+  console.log(`mode=${mode} pages=${checkedPages} findings=${state.findings.length} new=${added.length} resolved=${resolved.length} notify=${notify.length}`);
+  if (note) console.log(note);
 }
 
 main().catch((error) => {
