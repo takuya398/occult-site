@@ -1,3 +1,4 @@
+import { JsonLd } from "@/components/JsonLd";
 import { DEFAULT_OG_IMAGE, HOME_TITLE, SITE_NAME } from "@/lib/seo";
 import type { Metadata } from "next";
 import localFont from "next/font/local";
@@ -110,11 +111,11 @@ const jsonLd = {
       "@type": "ItemList",
       name: "カテゴリ一覧",
       itemListElement: [
-        { "@type": "SiteLinksSearchBox", position: 1, url: "https://occultpedia.jp/spots", name: "心霊スポット" },
-        { "@type": "SiteLinksSearchBox", position: 2, url: "https://occultpedia.jp/legends", name: "怪談・都市伝説" },
-        { "@type": "SiteLinksSearchBox", position: 3, url: "https://occultpedia.jp/entities", name: "UMA・異形" },
-        { "@type": "SiteLinksSearchBox", position: 4, url: "https://occultpedia.jp/mysteries", name: "怪事件・ミステリー" },
-        { "@type": "SiteLinksSearchBox", position: 5, url: "https://occultpedia.jp/ranking", name: "ランキング" },
+        { "@type": "ListItem", position: 1, url: "https://occultpedia.jp/spots", name: "心霊スポット" },
+        { "@type": "ListItem", position: 2, url: "https://occultpedia.jp/legends", name: "怪談・都市伝説" },
+        { "@type": "ListItem", position: 3, url: "https://occultpedia.jp/entities", name: "UMA・異形" },
+        { "@type": "ListItem", position: 4, url: "https://occultpedia.jp/mysteries", name: "怪事件・ミステリー" },
+        { "@type": "ListItem", position: 5, url: "https://occultpedia.jp/ranking", name: "ランキング" },
       ],
     },
   ],
@@ -128,10 +129,7 @@ export default function RootLayout({
   return (
     <html lang="ja" suppressHydrationWarning>
       <head>
-        <script
-          type="application/ld+json"
-          dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
-        />
+        <JsonLd data={jsonLd} />
         <Script
           src="https://www.googletagmanager.com/gtag/js?id=G-V3Q11XNP3L"
           strategy="afterInteractive"

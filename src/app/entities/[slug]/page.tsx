@@ -1,3 +1,4 @@
+import { JsonLd } from "@/components/JsonLd";
 import { DEFAULT_OG_IMAGE, summarize } from "@/lib/seo";
 import { type Metadata } from "next";
 import { notFound } from "next/navigation";
@@ -206,15 +207,9 @@ export default async function EntityDetailPage({
   return (
     <>
       <ViewTracker slug={uma.slug} articleType="entities" />
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(articleJsonLd) }}
-      />
+      <JsonLd data={articleJsonLd} />
       {faqJsonLd && (
-        <script
-          type="application/ld+json"
-          dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }}
-        />
+        <JsonLd data={faqJsonLd} />
       )}
       <div className="min-h-screen bg-zinc-50 text-zinc-900 dark:bg-zinc-950 dark:text-zinc-100">
       <div className="mx-auto w-full max-w-5xl px-6 py-12">
