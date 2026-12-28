@@ -1,3 +1,4 @@
+import { toJstIso } from "@/lib/dates";
 import { JsonLd } from "@/components/JsonLd";
 import { DEFAULT_OG_IMAGE, summarize } from "@/lib/seo";
 import { type Metadata } from "next";
@@ -132,8 +133,8 @@ export default async function MysteryDetailPage({
     headline: mystery.title,
     description: summarize(mystery.summary, 160),
     image: [mystery.coverImage?.src ?? `https://occultpedia.jp${DEFAULT_OG_IMAGE.url}`],
-    datePublished: mystery.publishedAt,
-    dateModified: mystery.updatedAt ?? mystery.publishedAt,
+    datePublished: toJstIso(mystery.publishedAt),
+    dateModified: toJstIso(mystery.updatedAt ?? mystery.publishedAt),
     author: { "@type": "Organization", name: "オカルトペディア", url: "https://occultpedia.jp" },
     publisher: {
       "@type": "Organization",

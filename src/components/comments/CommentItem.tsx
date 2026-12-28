@@ -1,5 +1,6 @@
 "use client";
 
+import { formatMinuteJst } from "@/lib/dates";
 import { useState, useEffect } from "react";
 import type { CommentItem as CommentItemType } from "@/app/api/comments/route";
 import { getUserKey, isCommentLiked, setCommentLiked } from "@/lib/userKey";
@@ -7,17 +8,6 @@ import { getUserKey, isCommentLiked, setCommentLiked } from "@/lib/userKey";
 type Props = {
   comment: CommentItemType;
 };
-
-function formatDate(iso: string): string {
-  return new Date(iso).toLocaleString("ja-JP", {
-    timeZone: "Asia/Tokyo",
-    year: "numeric",
-    month: "2-digit",
-    day: "2-digit",
-    hour: "2-digit",
-    minute: "2-digit",
-  });
-}
 
 export default function CommentItem({ comment }: Props) {
   const [goodCount, setGoodCount] = useState(comment.good_count);
@@ -78,7 +68,7 @@ export default function CommentItem({ comment }: Props) {
           dateTime={comment.created_at}
           className="text-xs text-zinc-400 dark:text-zinc-500"
         >
-          {formatDate(comment.created_at)}
+          {formatMinuteJst(comment.created_at)}
         </time>
       </div>
       <p className="whitespace-pre-wrap text-sm text-zinc-700 dark:text-zinc-300">

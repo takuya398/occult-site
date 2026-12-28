@@ -1,5 +1,6 @@
 "use client";
 
+import { formatDateTimeJst } from "@/lib/dates";
 import { useState } from "react";
 import Link from "next/link";
 import { formatStoryNo } from "@/lib/experiences/format";
@@ -31,8 +32,6 @@ const ACTIONS: { status: CommentStatus; label: string; color: string }[] = [
 ];
 
 // サーバーとブラウザで表示がずれないように日本時間に固定する
-const formatDate = (iso: string) =>
-  new Date(iso).toLocaleString("ja-JP", { timeZone: "Asia/Tokyo" });
 
 export default function AdminExperienceCommentsClient({ comments }: { comments: AdminExperienceComment[] }) {
   const [items, setItems] = useState(comments);
@@ -84,7 +83,7 @@ export default function AdminExperienceCommentsClient({ comments }: { comments: 
               <span className={`rounded-full px-2 py-0.5 ${STATUS[c.status].color}`}>{STATUS[c.status].label}</span>
               <span>No.{c.comment_no}</span>
               <span className="text-green-400">{c.display_name}</span>
-              <span>{formatDate(c.created_at)}</span>
+              <span>{formatDateTimeJst(c.created_at)}</span>
               {c.report_count > 0 && <span className="font-bold text-red-400">通報 {c.report_count}件</span>}
             </p>
             {c.experiences && (

@@ -1,3 +1,4 @@
+import { toJstIso } from "@/lib/dates";
 import { JsonLd } from "@/components/JsonLd";
 import { DEFAULT_OG_IMAGE, summarize } from "@/lib/seo";
 import { type Metadata } from "next";
@@ -165,8 +166,8 @@ export default async function EntityDetailPage({
     image: uma.coverImage?.src
       ? [uma.coverImage.src]
       : ["https://occultpedia.jp/og-image.jpg"],
-    datePublished: uma.publishedAt,
-    dateModified: uma.updatedAt ?? uma.publishedAt,
+    datePublished: toJstIso(uma.publishedAt),
+    dateModified: toJstIso(uma.updatedAt ?? uma.publishedAt),
     author: {
       "@type": "Organization",
       name: "オカルトペディア",

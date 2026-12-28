@@ -1,3 +1,4 @@
+import { formatDateJst } from "@/lib/dates";
 import Link from "next/link";
 import type { ReactNode } from "react";
 import { Badge, TagChip, SectionBox } from "@/components/ui";
@@ -48,7 +49,7 @@ export default function EntryLayout({
           </p>
           {updatedAt && (
             <p className="text-xs text-zinc-500 dark:text-zinc-400">
-              最終更新: {updatedAt}
+              最終更新: {formatDateJst(updatedAt)}
             </p>
           )}
         </header>

@@ -42,10 +42,14 @@ const CDN = "https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto";
 // Category sort priority: legends/UMA before mtime-based spots on same date
 const CATEGORY_ORDER: Record<Category, number> = { uma: 0, entities: 0, legends: 1, stories: 1, spots: 2, mysteries: 3 };
 
+// 公開日と更新日の新しい方(日付のみと日時が混ざるので数値で比べる)
+const latestTime = (item: LatestItem): number =>
+  Math.max(0, ...[item.publishedAt, item.updatedAt].map((v) => (v ? Date.parse(v) : 0)));
+
 const sortByDate = (a: LatestItem, b: LatestItem): number => {
-  const dateA = [a.publishedAt, a.updatedAt].filter(Boolean).sort().pop() || "1970-01-01";
-  const dateB = [b.publishedAt, b.updatedAt].filter(Boolean).sort().pop() || "1970-01-01";
-  const diff = Date.parse(dateB) - Date.parse(dateA);
+  const dateA = latestTime(a);
+  const dateB = latestTime(b);
+  const diff = dateB - dateA;
   if (diff !== 0) return diff;
   const catDiff = CATEGORY_ORDER[a.category] - CATEGORY_ORDER[b.category];
   if (catDiff !== 0) return catDiff;
