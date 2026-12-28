@@ -1,7 +1,7 @@
 import { pageMetadata } from "@/lib/seo";
 import type { Metadata } from "next";
 import Link from "next/link";
-import Image from "next/image";
+import Image from "@/components/SiteImage";
 
 export const metadata: Metadata = pageMetadata({
   path: "/about",

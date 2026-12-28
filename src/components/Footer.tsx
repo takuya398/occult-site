@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { prefetchFor } from "@/lib/list-prefetch";
-import Image from "next/image";
+import Image from "@/components/SiteImage";
 
 const mainLinks = [
   { label: "ホーム", href: "/" },

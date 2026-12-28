@@ -1,7 +1,7 @@
 import { pageMetadata, summarize } from "@/lib/seo";
 import type { Metadata } from "next";
 import Link from "next/link";
-import Image from "next/image";
+import Image from "@/components/SiteImage";
 import { getSpotEntriesFromArticles } from "@/lib/spot-articles";
 import { PREFECTURE_ORDER } from "@/constants/prefectures";
 import Breadcrumbs from "@/components/Breadcrumbs";
