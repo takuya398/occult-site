@@ -7,7 +7,7 @@ import { TAGS } from "./data/tags";
 import { UMA_TAG_CATEGORIES } from "./data/uma-tags";
 import { MYSTERY_TAGS } from "./data/mystery-tags";
 import { normalizeMedia } from "./lib/media";
-import { getSpotEntriesFromArticles } from "./lib/spot-articles";
+import { getSpotEntriesFromArticles, getSpotEvaluationIssues } from "./lib/spot-articles";
 import type { BaseEntry, EmbedMedia, ImageMedia } from "./types";
 
 const tagSet = new Set<string>(TAGS as readonly string[]);
@@ -269,6 +269,7 @@ const validateDataset = (
 
 const run = async () => {
   const spotsData = await getSpotEntriesFromArticles();
+  errors.push(...(await getSpotEvaluationIssues()));
 
   // spots・stories・mysteries は全体で slug 重複チェック（同一slugSet）
   validateDataset(spotsData as BaseEntry[], "spots", "spots");

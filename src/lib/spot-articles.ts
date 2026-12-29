@@ -4,6 +4,7 @@ import { execSync } from "child_process";
 import path from "path";
 import type { SpotEntry, FaqItem } from "@/types";
 import { loadSources } from "./sources";
+import { parseSpotEvaluation } from "./spot-evaluation";
 
 type Frontmatter = Record<string, unknown>;
 
@@ -314,6 +315,7 @@ const buildSpotEntry = async (slug: string): Promise<SpotEntry | null> => {
   const tags = normalizeTags(frontmatter.tags);
   const source = await readSources(slug);
   const faq = parseFaqSection(contentWithoutTitle);
+  const { evaluation } = parseSpotEvaluation(frontmatter, source ?? []);
   const coverImage = cover
     ? {
         type: "image" as const,
@@ -335,6 +337,7 @@ const buildSpotEntry = async (slug: string): Promise<SpotEntry | null> => {
     pref: pref || undefined,
     type: type || undefined,
     credibility,
+    ...(evaluation ? { evaluation } : {}),
     danger,
     status: "published",
     category: "spots",
@@ -372,4 +375,25 @@ export const getSpotEntriesFromArticles = async (): Promise<SpotEntry[]> => {
 export const getSpotEntryBySlug = async (slug: string) => {
   const entry = await buildSpotEntry(slug);
   return entry ?? null;
+};
+
+/** 2軸評価の検証エラー(記事ごと)。評価項目のない記事は対象外。 */
+export const getSpotEvaluationIssues = async (): Promise<string[]> => {
+  const entries = await fs.readdir(ARTICLES_DIR, { withFileTypes: true });
+  const issues: string[] = [];
+  for (const entry of entries) {
+    if (!entry.isDirectory()) continue;
+    let raw = "";
+    try {
+      raw = await fs.readFile(path.join(ARTICLES_DIR, entry.name, "index.md"), "utf8");
+    } catch {
+      continue;
+    }
+    const { frontmatter } = parseFrontmatter(raw);
+    const source = await readSources(entry.name);
+    for (const error of parseSpotEvaluation(frontmatter, source ?? []).errors) {
+      issues.push(`spots(${entry.name}) ${error}`);
+    }
+  }
+  return issues;
 };
