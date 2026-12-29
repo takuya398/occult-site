@@ -1,8 +1,8 @@
 - [怪異資料館「話し声が聞こえてくる群馬県の心霊スポット 赤城少年自然の家」](https://kaii-shiryoukan.com/4460/)
-- [ウワサの心霊話「赤城少年自然の家」](https://sinreikousatu.jp/akagi-youth-nature-center-rumored-ghost-stories/)
 - [全国心霊スポット調査「国立赤城青少年交流の家」](https://shin-kichi.com/akagiseishonenkoryunoie/)
 - [日本の心霊スポット大全集「赤城少年自然の家の心霊体験」](https://shinrei-spot.info/?p=1974)
 - [心霊スポット畏怖「赤城少年自然の家」](https://haunted-place.info/11168.html)
 - [ARC404「赤城少年自然の家『まゆみの部屋』の真実！」](https://arc404.tokyo/akagi-nature-house-mayumi/)
-- [じゃらんnet「国立赤城青少年交流の家アクセス情報」](https://www.jalan.net/kankou/spt_10303cc3360049351/)
-- [国立赤城青少年交流の家公式アクセスページ](https://akagi.niye.go.jp/access/)
+- [前橋市「赤城少年自然の家」](https://www.city.maebashi.gunma.jp/soshiki/kyoiku/shogaigakushu/gyomu/7/40224.html) | 確認日: 2026-12-29 | 区分: 公的資料 | 裏付け: 所在地、建物の階数、収容人数、部屋構成、バス停
+- [前橋市赤城少年自然の家（指定管理者サイト）](http://gunma-nsp.com/akagi/) | 確認日: 2026-12-29 | 区分: Web資料 | 裏付け: 林間学校などで利用される宿泊施設であること
+- [国立赤城青少年交流の家について](https://akagi.niye.go.jp/about/about) | 確認日: 2026-12-29 | 区分: 公的資料 | 裏付け: 国立の別施設であることと所在地
