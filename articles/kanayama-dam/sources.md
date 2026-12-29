@@ -1,0 +1,1 @@
+- [千葉県安房農業事務所「今までの基盤整備事業」](https://www.pref.chiba.lg.jp/ap-awa/kibanseibibu/konntenntu/nougyou-nouson-seibi.html) | 確認日: 2026-12-29 | 区分: 公的資料 | 裏付け: 昭和41年度の建設、農業用ダム、有効貯水量
