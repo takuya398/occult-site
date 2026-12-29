@@ -2,6 +2,10 @@
 title: "【神奈川県の心霊スポット】小坪トンネル｜川端康成「無言」にも幽霊の噂が出てくるトンネル"
 slug: "kozukura-tunnel"
 date: "2026-06-09"
+factLevel: "secondary"
+factBasis: "紹介サイト2件で、川端康成「無言」の言及と噂の内容を確認した。原典は直接確認していない。"
+phenomenonTags: ["rumor"]
+evaluatedAt: "2026-12-29"
 updatedAt: "2026-12-29T15:55:00+09:00"
 prefecture: "神奈川県"
 category: "心霊スポット"

@@ -2,6 +2,10 @@
 title: "【神奈川県の心霊スポット】山神トンネル（山神隧道）｜厚木・七沢の旧道トンネルと語られる噂"
 slug: "yamagami-tunnel"
 date: "2026-06-09"
+factLevel: "secondary"
+factBasis: "霊視検証サイトの記述で所在地と噂の内容を確認した。事件や事故の公的記録・報道は確認できていない。"
+phenomenonTags: ["rumor"]
+evaluatedAt: "2026-12-29"
 updatedAt: "2026-12-29T17:08:00+09:00"
 prefecture: "神奈川県"
 category: "心霊スポット"

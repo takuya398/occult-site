@@ -2,6 +2,10 @@
 title: "【心霊】雄別炭鉱｜1970年の閉山で住民が離れた北海道の炭鉱町"
 slug: "yubetsu-coal-mine"
 date: "2026-03-29"
+factLevel: "reported"
+factBasis: "北海道新聞(冒頭公開部分)と神奈川新聞で、閉山と会社の解散を確認した。"
+phenomenonTags: ["rumor"]
+evaluatedAt: "2026-12-29"
 updatedAt: "2026-12-29T17:36:00+09:00"
 prefecture: "北海道"
 category: "心霊スポット"
