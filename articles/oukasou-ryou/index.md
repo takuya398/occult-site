@@ -1,12 +1,12 @@
 ---
-title: "【心霊】鶯花荘寮｜廃温泉旅館の寮で繰り返す不審火と消えた従業員の真相"
+title: "【三重県の心霊スポット】鶯花荘寮｜事故の噂が語られる旧温泉旅館の従業員寮と2022年の火災"
 slug: "oukasou-ryou"
 date: "2026-04-12"
 updatedAt: "2026-12-29T15:10:00+09:00"
 prefecture: "三重県"
 category: "心霊スポット"
 danger: 3
-credibility: "B"
+credibility: "C"
 tags: ["三重","廃屋","火災","心霊スポット"]
 cover: "https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/oukasou-ryou/cover.jpg"
 youtube: "https://m.youtube.com/watch?v=jRCBJzZDXyg&pp=ygUM6bav6Iqx6I2Y5a-u"
@@ -57,7 +57,7 @@ mapQuery: "鶯花荘寮 三重県"
 | 所在地 | 三重県三重郡菰野町菰野8492-4 |
 | ジャンル | 廃墟（元温泉旅館従業員寮） |
 | 危険度 | 3 |
-| 信憑性 | B |
+| 信憑性 | C |
 | タグ | #三重 #廃屋 #火災 |
 
 ---
@@ -84,7 +84,7 @@ mapQuery: "鶯花荘寮 三重県"
 
 **「全国心霊スポット1位」選出とテレビ報道**
 
-インターネット上のランキングで「全国1位」に選出されたことが近隣旅館の取締役によってテレビで語られ（東海テレビ報道）、侵入者がさらに増加した。
+近隣旅館の取締役は東海テレビの取材に、火災の前々日ごろにインターネット上の心霊スポットで全国1番になったらしいと語っている。ランキングそのものは確認していない。
 
 **2022年の火災**
 
