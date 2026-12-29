@@ -4,3 +4,4 @@
 - [幽現地「宅部池（たっちゃん池）」](https://yugenchi.com/ghost-spot/tokyo/takube-pond/)
 - [東京都心霊スポット「たっちゃん池の由来」](https://0ccult.online/ap_27940939/)
 - [旅案内たびあん「宅部池（たっちゃん池）」](https://www.tabiinfo.net/spot/detail?id=63632)
+- [東京都建設局掲載資料「かいぼりで守り、取り戻す！溜め池の生物多様性」](https://www.kensetsu.metro.tokyo.lg.jp/content/000040095.pdf) | 確認日: 2026-12-29 | 区分: 公的資料 | 裏付け: 池の面積、江戸時代からの存在、保全の取り組み

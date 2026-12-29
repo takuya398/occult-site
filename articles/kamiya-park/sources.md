@@ -1,4 +1,4 @@
 - [全国心霊スポット調査「北区立神谷公園」](https://shin-kichi.com/kitakuritsukamiyakouen/)
 - [心霊スポット畏怖「北区立神谷公園」](https://haunted-place.info/2464.html)
-- [帝都を歩く「慰霊の公園 北区立神谷公園を歩く」](https://teitowalk.blog.jp/archives/61894742.html)
-- [心霊スポットスレまとめ「北区の怖い話」](https://psychic-spot.chobi.net/Kanto/town_Tokyo/Kita.html)
+- [総務省「北区における戦災の状況（東京都）」](https://www.soumu.go.jp/main_sosiki/daijinkanbou/sensai/situation/state/kanto_16.html) | 確認日: 2026-12-29 | 区分: 公的資料 | 裏付け: 北区域の空襲の回数と死者数
+- [帝都を歩く「慰霊の公園 北区立神谷公園を歩く」](https://teitowalk.blog.jp/archives/61894742.html) | 確認日: 2026-12-29 | 区分: Web資料 | 裏付け: 慰霊碑の名称と仮埋葬の紹介（訪問記）
