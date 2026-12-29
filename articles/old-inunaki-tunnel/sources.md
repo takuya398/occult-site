@@ -1,4 +1,5 @@
-- [よろず〜ニュース「日本最恐の心霊スポット旧犬鳴トンネルでの不思議体験、探検家が証言」](https://yorozoonews.jp/article/15376590)
 - [FBS福岡放送「噂の心霊スポット！犬鳴峠の旧犬鳴トンネルにカメラが潜入」](https://arne.media/column/6582/)
 - [BANGER!!!「日本一怖い心霊スポット旧犬鳴トンネルのリアル恐怖体験」](https://www.banger.jp/movie/27211/)
 - [心霊スポット怖い話「犬鳴トンネルの怖い話『手毬の少年』」](https://kowamushi-lily.com/kowai/shinrei-spot/inunaki_tunnel/)
+- [宮若市「旧犬鳴トンネルについて（映画『犬鳴村』）」](https://www.city.miyawaka.lg.jp/kiji003447582/index.html) | 確認日: 2026-12-29 | 区分: 公的資料 | 裏付け: 封鎖と立入禁止、映画がフィクションであること
+- [よろず〜ニュース「日本最恐の心霊スポット旧犬鳴トンネルでの不思議体験、探検家が証言」](https://yorozoonews.jp/article/15376590) | 確認日: 2026-12-29 | 区分: 報道資料 | 裏付け: 1988年の事件の報道
