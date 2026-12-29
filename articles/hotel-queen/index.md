@@ -9,8 +9,8 @@ credibility: "C"
 tags: ["心霊スポット","廃墟","ホテル","廃ホテル","女性の霊","武蔵村山","多摩湖"]
 cover: "https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/hotel-queen/cover"
 youtube: "https://www.youtube.com/watch?v=kR99dc3cBW8"
-summary: "東京都武蔵村山市の多摩湖通り沿いに佇む廃ラブホテル。かつて全室レーザーカラオケを謳った施設は今や廃墟と化し、誰もいないはずの建物から呼吸音や物音が聞こえるという心霊スポットとして知られる。"
-updatedAt: "2026-12-29T19:23:33+09:00"
+summary: "東京都武蔵村山市の廃ラブホテル。かつて全室レーザーカラオケを謳った施設は今や廃墟と化し、誰もいないはずの建物から呼吸音や物音が聞こえるという心霊スポットとして知られる。"
+updatedAt: "2026-12-29T19:30:16+09:00"
 ---
 
 誰もいないはずの廃墟から、呼吸音が聞こえた。

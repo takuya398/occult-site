@@ -9,8 +9,8 @@ credibility: "B"
 tags: ["トンネル", "事故"]
 cover: "https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/ikoma-tunnel/cover.jpg"
 youtube: "https://www.youtube.com/watch?v=hv0t92G_b4s"
-summary: "大阪府東大阪市の石切駅近く、生駒山に残る1914年開通の廃トンネル。工事中の落盤事故、車両火災、1948年の列車追突事故が起きた場所として知られる。最終列車がトンネル内だけ満員になるという噂が語られている。"
-updatedAt: "2026-12-29T19:23:33+09:00"
+summary: "大阪府東大阪市に残る1914年開通の廃トンネル。工事中の落盤事故、車両火災、1948年の列車追突事故が起きた場所として知られる。最終列車がトンネル内だけ満員になるという噂が語られている。"
+updatedAt: "2026-12-29T19:30:16+09:00"
 ---
 
 大阪府東大阪市・石切駅の近く。封鎖されたトンネルの入口がある。

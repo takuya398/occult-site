@@ -8,8 +8,8 @@ danger: 5
 credibility: "C"
 tags: ["事件"]
 cover: "https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/osen-korogashi/cover.jpg"
-summary: "千葉県勝浦市大沢の海沿いに続く断崖。娘おせんの伝説が残り、1951年には付近で母子が被害に遭う事件が起きた。泣き声や人影の噂があるが、公的に確認されたものではない。"
-updatedAt: "2026-12-29T19:23:33+09:00"
+summary: "千葉県勝浦市の断崖。娘おせんの伝説が残り、1951年には付近で母子が被害に遭う事件が起きた。泣き声や人影の噂があるが、公的に確認されたものではない。"
+updatedAt: "2026-12-29T19:30:16+09:00"
 ---
 
 千葉県勝浦市大沢。外房の海沿いに、切り立った崖が続いている。
