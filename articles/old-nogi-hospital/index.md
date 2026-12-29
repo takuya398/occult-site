@@ -1,6 +1,8 @@
 ---
 title: "【心霊】旧野木病院｜廃精神科病院で目撃される白装束の集団と消えた侵入者の記録"
 slug: "old-nogi-hospital"
+unpublishedAt: "2026-12-29"
+unpublishedReason: "現在も掲載されている医療機関との混同と風評被害を防ぐため一時非公開。再公開は別途承認。"
 date: "2026-03-23"
 prefecture: "栃木県"
 category: "心霊スポット"
