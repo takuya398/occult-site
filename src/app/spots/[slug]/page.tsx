@@ -1,7 +1,7 @@
 import { toJstIso } from "@/lib/dates";
 import { DEFAULT_OG_IMAGE, summarize } from "@/lib/seo";
 import { type Metadata } from "next";
-import Image from "next/image";
+import Image from "@/components/SiteImage";
 import ReactMarkdown, { type Components } from "react-markdown";
 import remarkGfm from "remark-gfm";
 import rehypeSlug from "rehype-slug";

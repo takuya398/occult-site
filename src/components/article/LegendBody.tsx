@@ -1,4 +1,4 @@
-import Image from "next/image";
+import Image from "@/components/SiteImage";
 import React from "react";
 import { slugify } from "@/lib/slugify";
 import { legendImageMap } from "@/lib/legends/imageMap";
@@ -163,6 +163,7 @@ export function LegendBody({ slug, body }: Props) {
                 height={720}
                 className="w-full rounded-xl"
                 priority={token === "cover"}
+                widths={token === "cover" ? [640, 1280] : [960]}
               />
             </figure>
           );

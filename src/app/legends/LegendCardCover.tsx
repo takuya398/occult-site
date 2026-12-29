@@ -1,4 +1,4 @@
-import Image from "next/image";
+import Image from "@/components/SiteImage";
 import { legendImageMap } from "@/lib/legends/imageMap";
 
 type Props = {

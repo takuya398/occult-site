@@ -1,4 +1,4 @@
-import Image from "next/image";
+import Image from "@/components/SiteImage";
 import { CardLink, TagChip } from "@/components/ui";
 import type { GlowVariant } from "@/components/ui/glow";
 
