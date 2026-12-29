@@ -318,8 +318,8 @@ const buildSpotEntry = async (slug: string): Promise<SpotEntry | null> => {
     ? {
         type: "image" as const,
         src: cover,
-        alt: `${title}の外観`,
-        credit: "User Provided",
+        alt: `${title}のイメージ画像`,
+        credit: "イメージ画像",
       }
     : undefined;
 
