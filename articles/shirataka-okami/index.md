@@ -10,7 +10,11 @@ tags: ["神社","心霊スポット"]
 cover: "https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/shirataka-okami/cover.jpg"
 youtube: "https://www.youtube.com/watch?v=5ypV97vL5eE"
 summary: "奈良市にある白高大神は、女性巫者・中井シゲノが率いた玉姫教会の行場。荒れた時期の噂から心霊スポットと呼ばれたが、現在も管理されているという記録がある。信仰の場であり、肝試しの訪問はしないこと。"
-updatedAt: "2026-12-29T18:50:40+09:00"
+updatedAt: "2026-12-29T19:50:00+09:00"
+factLevel: "secondary"
+factBasis: "Web連載の記事で、女性巫者・中井シゲノが率いた教会の行場であることを確認した。怪異の裏付けではない。"
+phenomenonTags: ["rumor"]
+evaluatedAt: "2026-12-29"
 ---
 
 奈良市の白高大神（しらたかおおかみ）は、心霊スポットとして知られるようになった稲荷信仰の行場だ。もともとは、女性巫者の中井シゲノと信者たちが祈りを重ねた場所である。

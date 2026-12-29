@@ -58,10 +58,10 @@ test("証言は1件で該当し、転載は1件と数える", () => {
   assert.equal(countIndependentTestimonies([{ ...t, origin: "x" }, { ...t, origin: "y" }]), 2);
 });
 
-test("評価データは第2段階の10記事だけで、問題なく読める", async () => {
+test("評価データは照合済みの30記事にあり、問題なく読める", async () => {
   const spots = await getSpotEntriesFromArticles();
   assert.ok(spots.length >= 140);
-  assert.equal(spots.filter((s) => s.evaluation).length, 10);
+  assert.equal(spots.filter((s) => s.evaluation).length, 30);
   assert.deepEqual(await getSpotEvaluationIssues(), []);
 });
 

@@ -2,7 +2,6 @@
 title: "【東京都】硫黄島｜約2万1,900人が亡くなった激戦地と、今も続く遺骨収集"
 slug: "ioto-tokyo"
 date: "2026-03-23"
-updatedAt: "2026-12-29"
 prefecture: "東京都"
 category: "心霊スポット"
 danger: 5
@@ -12,6 +11,11 @@ cover: "https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/io
 youtube: "https://www.youtube.com/watch?v=RibBQw2MVQs"
 summary: "東京から約1,250km離れた硫黄島は、1945年の戦いで日本側約2万1,900人が亡くなった場所。今も1万柱を超える遺骨が収容されていない。兵士の声などの怪談が語られるが、裏付けは確認していない。史実と噂を分けて紹介する。"
 mapQuery: "硫黄島 東京都"
+updatedAt: "2026-12-29T19:50:00+09:00"
+factLevel: "official"
+factBasis: "厚生労働省の資料で、硫黄島の戦没者概数と未収容の遺骨が多いことを確認した。怪異の裏付けではない。"
+phenomenonTags: ["rumor"]
+evaluatedAt: "2026-12-29"
 ---
 
 硫黄島は、多くの戦没者が眠る慰霊の地です。怪談として語られることもありますが、まず史実を確認します。

@@ -2,7 +2,6 @@
 title: "【大阪府の心霊スポット】千日デパート火災跡｜1972年の火災の記録と、跡地に語られる噂"
 slug: "sennichi-department-fire"
 date: "2026-03-28"
-updatedAt: "2026-12-29T17:08:00+09:00"
 prefecture: "大阪府"
 category: "心霊スポット"
 danger: 2
@@ -11,6 +10,11 @@ tags: ["心霊スポット","事件","火災","商業施設","大阪"]
 cover: "https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/sennichi-department-fire/cover.jpg"
 summary: "1972年5月13日、大阪・千日前の千日デパートで火災が起き、118人が亡くなった。跡地には放送や人影の噂があるが、火災の事実とは別で、確認されたものではない。"
 mapQuery: "千日デパート火災跡 大阪府"
+updatedAt: "2026-12-29T19:50:00+09:00"
+factLevel: "secondary"
+factBasis: "百科事典の記事で、1972年の火災の発生日と死者数を確認した。怪異の裏付けではない。"
+phenomenonTags: ["rumor"]
+evaluatedAt: "2026-12-29"
 ---
 
 1972年5月13日、大阪市千日前の千日デパートで火災が起き、多くの命が失われた。

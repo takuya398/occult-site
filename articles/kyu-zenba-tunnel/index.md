@@ -2,7 +2,6 @@
 title: "【神奈川県の心霊スポット】旧善波トンネル｜事故の記憶と「飛び込む人影」の噂が残る旧道"
 slug: "kyu-zenba-tunnel"
 date: "2026-04-02"
-updatedAt: "2026-12-29T15:55:00+09:00"
 prefecture: "神奈川県"
 category: "心霊スポット"
 danger: 3
@@ -12,6 +11,11 @@ cover: "https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/ky
 youtube: "https://www.youtube.com/watch?v=jvO1nATYAqk"
 summary: "伊勢原市と秦野市の境の善波峠にある1928年供用の現役トンネル。付近で少年が亡くなる交通事故があった後、心霊スポットと呼ばれた時期があると報じられている。"
 mapQuery: "旧善波トンネル 神奈川県"
+updatedAt: "2026-12-29T19:50:00+09:00"
+factLevel: "reported"
+factBasis: "新聞社の記事で、1928年供用であることと付近で少年が亡くなる事故があったことを確認した。怪異の裏付けではない。"
+phenomenonTags: ["rumor"]
+evaluatedAt: "2026-12-29"
 ---
 
 善波峠には、二つのトンネルがある。
