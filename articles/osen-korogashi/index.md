@@ -2,7 +2,6 @@
 title: "【千葉県の心霊スポット】おせんころがし｜外房の断崖に残る「おせん」の伝説と語られる噂"
 slug: "osen-korogashi"
 date: "2026-05-20"
-updatedAt: "2026-12-29T17:08:00+09:00"
 prefecture: "千葉県"
 category: "心霊スポット"
 danger: 5
@@ -10,6 +9,7 @@ credibility: "C"
 tags: ["事件"]
 cover: "https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/osen-korogashi/cover.jpg"
 summary: "千葉県勝浦市大沢の海沿いに続く断崖。娘おせんの伝説が残り、1951年には付近で母子が被害に遭う事件が起きた。泣き声や人影の噂があるが、公的に確認されたものではない。"
+updatedAt: "2026-12-29T19:23:33+09:00"
 ---
 
 千葉県勝浦市大沢。外房の海沿いに、切り立った崖が続いている。

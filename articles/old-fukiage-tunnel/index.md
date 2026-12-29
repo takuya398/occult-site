@@ -10,11 +10,11 @@ tags: ["心霊スポット","トンネル","事件","東京"]
 cover: "https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/old-fukiage-tunnel/0a9521ba-63d7-4a55-b126-cf209ab7e3f2.png"
 youtube: "https://www.youtube.com/watch?v=M86SZaq14lo"
 summary: "東京都青梅市の吹上峠に残る旧トンネル。白い和服の女の霊などの噂が語られる。過去に付近の建物で強盗殺人事件があったという地元住民の証言が報じられているが、その住民は「おばけは出ない」とも話している。"
-updatedAt: "2026-12-29T19:50:00+09:00"
 factLevel: "reported"
 factBasis: "報道記事で、建設年代の異なる複数のトンネルがあることを確認した。怪異の裏付けではない。"
 phenomenonTags: ["rumor", "denied"]
 evaluatedAt: "2026-12-29"
+updatedAt: "2026-12-29T19:23:33+09:00"
 ---
 
 東京都青梅市の吹上峠には、3世代のトンネルがある。

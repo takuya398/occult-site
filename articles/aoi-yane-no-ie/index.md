@@ -2,7 +2,6 @@
 title: "【心霊】青い屋根の家｜入居者が居つかない岩見沢の空き家と噂の正体"
 slug: "aoi-yane-no-ie"
 date: "2026-03-23"
-updatedAt: "2026-12-29T15:10:00+09:00"
 prefecture: "北海道"
 category: "心霊スポット"
 danger: 4
@@ -11,6 +10,7 @@ tags: ["心霊スポット","廃墟","北海道","青い家","住居"]
 cover: "https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/aoi-yane-no-ie/cover.jpg"
 youtube: "https://www.youtube.com/watch?v=ljOJoxtkcME"
 summary: "北海道岩見沢市・緑ヶ丘霊園の正面に建つ2階建ての空き家「青い屋根の家」。入居者が居つかず除霊も実らなかったと噂される北海道の有名心霊スポット。窓の人影などの怪異が語り継がれる一方、現地を調べた廃墟資料サイトは「事実無根」と切り捨てている。噂とその実像を両論から検証する。"
+updatedAt: "2026-12-29T19:23:33+09:00"
 ---
 
 北海道岩見沢市・緑ヶ丘霊園の正面に建つ2階建ての空き家「青い屋根の家」。入居者が居つかず、除霊も実らなかったと噂される北海道の有名心霊スポット。噂とその実像を両論から検証する。

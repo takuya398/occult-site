@@ -2,7 +2,6 @@
 title: "【千葉県の心霊スポット】達磨神社（白幡神社）｜呪術のダルマが噂される船橋の神社"
 slug: "daruma-shrine"
 date: "2026-05-20"
-updatedAt: "2026-12-29T15:10:00+09:00"
 prefecture: "千葉県"
 category: "心霊スポット"
 danger: 2
@@ -11,6 +10,7 @@ tags: ["神社"]
 cover: "https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/daruma-shrine/cover.jpg"
 youtube: "https://www.youtube.com/watch?v=5O4rvAkRgbs"
 summary: "千葉県船橋市大神保町の船橋県民の森北側に鎮座する白幡神社の通称。オカルト研究家・山口敏太郎氏が「呪術用のダルマが祀られていた」と紹介したことで知られるようになり、「行きはよいよい帰りはこわい」という噂が語られている。噂であり、事実として確認されたものではない。"
+updatedAt: "2026-12-29T19:23:33+09:00"
 ---
 
 千葉県船橋市大神保町。船橋県民の森の北側、雑木林の中に細い参道がある。

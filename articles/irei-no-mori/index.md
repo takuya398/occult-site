@@ -6,7 +6,6 @@ factLevel: "official"
 factBasis: "雫石町の公表で、1971年の航空事故と公園への改称を確認した。怪異の裏付けではない。"
 phenomenonTags: ["rumor"]
 evaluatedAt: "2026-12-29"
-updatedAt: "2026-12-29T17:36:00+09:00"
 prefecture: "岩手県"
 category: "心霊スポット"
 danger: 5
@@ -15,6 +14,7 @@ tags: ["慰霊", "事故", "岩手", "森"]
 cover: "https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/irei-no-mori/cover.jpg"
 youtube: "https://www.youtube.com/watch?v=xI-fRsOYc1w"
 summary: "岩手県雫石町の「森のしずく公園」（旧・慰霊の森）は、1971年の全日空機と自衛隊機の衝突事故で亡くなった162人を追悼し、空の安全を祈る場所。心霊の噂も語られるが、確認されたものではない。"
+updatedAt: "2026-12-29T19:23:33+09:00"
 ---
 
 1971年7月30日、岩手県雫石町の上空で、全日本空輸の旅客機と航空自衛隊の戦闘機が衝突しました。旅客機の乗客と乗員162人全員が亡くなっています。

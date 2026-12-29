@@ -2,7 +2,6 @@
 title: "【心霊】海風洋館プルーメリア｜整形手術の失敗で死亡した女性の霊が出ると言われる廃ホテルの記録"
 slug: "purumeria"
 date: "2026-04-25"
-updatedAt: "2026-12-29T15:10:00+09:00"
 prefecture: "愛知県"
 category: "心霊スポット"
 danger: 3
@@ -11,6 +10,7 @@ tags: ["廃屋","ホテル","心霊スポット"]
 cover: "https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/purumeria/cover.jpg"
 youtube: "https://www.youtube.com/watch?v=7g4bxhREkmQ"
 summary: "愛知県南知多町・内海地区。海沿いの道沿いに、南欧風の廃墟がある。かつて「海風洋館プルーメリア」という名のリゾートホテルだった。スペイン製の家具で統一され、整形クリニックを併設するという珍しいホテルだった。廃墟になった。「整形手術に失敗して自殺した女性の霊が出る」という噂が広まった。前の道を通るだけで、雰囲気の違いに寒気がする。地元の人間はそう言っている。"
+updatedAt: "2026-12-29T19:23:33+09:00"
 ---
 
 愛知県南知多町・内海地区。海沿いの道沿いに、南欧風の廃墟がある。

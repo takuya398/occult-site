@@ -2,7 +2,6 @@
 title: "【山梨県の心霊スポット】花魁淵（おいらんぶち）｜黒川金山の口封じで55人の遊女が沈められたという伝承──関東最恐と謳われる滝と淵の怪"
 slug: "oiran-buchi"
 date: "2026-06-10"
-updatedAt: "2026-12-29T15:10:00+09:00"
 prefecture: "山梨県"
 category: "心霊スポット"
 danger: 4
@@ -11,6 +10,7 @@ tags: ["岸", "自然", "事件"]
 cover: "https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/oiran-buchi/cover.jpg"
 youtube: "https://www.youtube.com/watch?v=Knk_CuwJDSU"
 summary: "山梨県甲州市塩山一之瀬高橋、青梅街道旧道沿いの柳沢川にある淵。地元では「銚子滝」とも呼ばれる。武田家の黒川金山が閉鎖される際、口封じのため55人の遊女が宴台ごと谷底に沈められたという伝承が残る。史実としては確認されていない。車体を叩かれる、心霊写真が撮れるといった噂から「関東最恐の心霊スポット」と呼ばれている。旧道は通行止めで、立ち入りはできない。"
+updatedAt: "2026-12-29T19:23:33+09:00"
 ---
 
 山梨県甲州市塩山一之瀬高橋。青梅街道の旧道沿い、柳沢川のほとりに深い淵がある。

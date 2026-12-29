@@ -2,7 +2,6 @@
 title: "【心霊】神居古潭トンネル｜渓谷の旧線跡と語られる噂"
 slug: "kamuikotan-tunnel"
 date: "2026-04-02"
-updatedAt: "2026-12-29T19:35:00+09:00"
 prefecture: "北海道"
 category: "心霊スポット"
 danger: 3
@@ -11,6 +10,7 @@ tags: ["北海道","トンネル","廃線","心霊スポット","伝承"]
 cover: "https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/kamuikotan-tunnel/cover.jpg"
 youtube: "https://www.youtube.com/watch?v=bEsqzOimWJo"
 summary: "北海道旭川市の景勝地・神居古潭。アイヌ語で「神が住む場所」を意味し、アイヌの聖地として知られる。鉄道は1969年に別線へ付け替えられた。トンネルの怪異は噂の範囲。"
+updatedAt: "2026-12-29T19:23:33+09:00"
 ---
 
 石狩川の急流が岩を削る神居古潭。かつて鉄道が通ったこの渓谷には、トンネルにまつわる噂が語られています。

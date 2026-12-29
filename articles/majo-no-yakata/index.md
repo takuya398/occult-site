@@ -10,6 +10,7 @@ tags: ["廃屋"]
 cover: "https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/majo-no-yakata/cover.jpg"
 youtube: "https://www.youtube.com/watch?v=0LKE155VeCg"
 summary: "広島県呉市・野呂山の山中に佇む廃墟。ドイツのドラッヘンブルク城をモデルにした西洋風建築は1974年のオイルショックで廃墟となり「魔女の館」と呼ばれるようになった。2階にあった豪華なロッキングチェアに「座ると悪霊に取り憑かれる」という怪談が有名。現在は土砂崩れで道路が崩壊しアクセス不能状態にある。"
+updatedAt: "2026-12-29T19:23:33+09:00"
 ---
 
 広島県呉市・野呂山の山中。山道を登った先の別荘地に、西洋の城のような廃墟がある。

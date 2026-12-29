@@ -2,7 +2,6 @@
 title: "【心霊】ビジネスホテルトロピカル｜「出るから泊まれ」と言われ廃業した新横浜の廃ホテルの真相"
 slug: "business-hotel-tropical"
 date: "2026-04-10"
-updatedAt: "2026-12-29T15:10:00+09:00"
 prefecture: "神奈川県"
 category: "心霊スポット"
 danger: 3
@@ -11,6 +10,7 @@ tags: ["神奈川","廃屋","ホテル","心霊スポット"]
 cover: "https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/business-hotel-tropical/cover.jpg"
 youtube: "https://m.youtube.com/watch?v=S0bvWL6AKso"
 summary: "新横浜の高速道路ジャンクションのすぐそば。崎陽軒の工場の脇。蔦に覆われた廃ホテルが立っている。警察が公式Instagramで「立ち入らないでください」と動画を出した。三和タクシーが心霊スポット巡りのツアーコースに組み込んだ。かつてここに泊まったことがある人物が言う。「ここは本物です」と。"
+updatedAt: "2026-12-29T19:23:33+09:00"
 ---
 
 新横浜の高速道路ジャンクションのすぐそば。崎陽軒の工場の脇。

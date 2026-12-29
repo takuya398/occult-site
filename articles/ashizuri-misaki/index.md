@@ -3,7 +3,6 @@ title: "【高知県の心霊スポット】足摺岬｜四国最南端の岬で
 ruby: "あしずりみさき"
 slug: "ashizuri-misaki"
 date: "2026-03-25"
-updatedAt: "2026-12-29T19:35:00+09:00"
 prefecture: "高知県"
 category: "心霊スポット"
 danger: 4
@@ -13,6 +12,7 @@ cover: "https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/as
 youtube: "https://www.youtube.com/watch?v=AYc5oHIjbYg"
 summary: "高知県土佐清水市にある四国最南端の岬。補陀落渡海の出発地の一つとされる。白い服の女性の霊や、崖の上で足を引っ張られるという噂が語られているが、事実として確認されたものではない。"
 mapQuery: "足摺岬 高知県"
+updatedAt: "2026-12-29T19:23:33+09:00"
 ---
 
 灯台の近く、断崖の縁で足元を掴まれる、という噂がある。

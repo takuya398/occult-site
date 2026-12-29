@@ -2,7 +2,6 @@
 title: "【北海道の心霊スポット】平和の滝｜札幌の自然の名所に伝わる「動かない人影」の噂"
 slug: "heiwa-no-taki"
 date: "2026-04-05"
-updatedAt: "2026-12-29T19:35:00+09:00"
 prefecture: "北海道"
 category: "心霊スポット"
 danger: 4
@@ -12,6 +11,7 @@ cover: "https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/he
 youtube: "https://www.youtube.com/watch?v=SgSAPXv0pEI"
 summary: "札幌市西区にある滝。日中は自然を楽しむ人が訪れる一方、滝を見つめる人影や声の噂が語られている。"
 mapQuery: "平和の滝 北海道"
+updatedAt: "2026-12-29T19:23:33+09:00"
 ---
 
 札幌の西の端に、平和の滝がある。

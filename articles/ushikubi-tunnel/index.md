@@ -11,7 +11,7 @@ cover: "https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/us
 youtube: "https://www.youtube.com/watch?v=dbSkwP7Tsag"
 summary: "富山県と石川県の県境にある1928年竣工の宮島隧道。牛首トンネルの通称で怪談が語られる。冬期は閉鎖される区間にある。"
 mapQuery: "牛首トンネル 石川県"
-updatedAt: "2026-12-29T19:20:43+09:00"
+updatedAt: "2026-12-29T19:23:33+09:00"
 ---
 
 牛首トンネルは通称で、名称は宮島隧道という。富山県と石川県の県境を通る県道のトンネルだ。

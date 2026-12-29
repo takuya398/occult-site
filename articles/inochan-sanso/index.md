@@ -10,7 +10,7 @@ tags: ["廃屋", "旅館"]
 cover: "https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/inochan-sanso/cover.jpg"
 youtube: "https://www.youtube.com/watch?v=hm7AL1zsg-w"
 summary: "佐賀県神埼市の廃墟。一家が殺害されたという怪談が広まっているが、該当する事件は確認できないとする調査がある。元は飲食や宿泊の施設だったとみられる。"
-updatedAt: "2026-12-29T19:20:43+09:00"
+updatedAt: "2026-12-29T19:23:33+09:00"
 ---
 
 **私有・管理地であり、立ち入れない。** 所在地の詳細は掲載しない。

@@ -6,7 +6,6 @@ factLevel: "secondary"
 factBasis: "霊視検証サイトの記述で所在地と噂の内容を確認した。事件や事故の公的記録・報道は確認できていない。"
 phenomenonTags: ["rumor"]
 evaluatedAt: "2026-12-29"
-updatedAt: "2026-12-29T17:08:00+09:00"
 prefecture: "神奈川県"
 category: "心霊スポット"
 danger: 3
@@ -14,6 +13,7 @@ credibility: "C"
 tags: ["トンネル", "山"]
 cover: "https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/yamagami-tunnel/cover.jpg"
 summary: "神奈川県厚木市七沢の山あいにある旧道のトンネル。失踪や白い服の少女などの噂が紹介されているが、裏付けは確認できていない。山間部のため安全への注意が必要。"
+updatedAt: "2026-12-29T19:23:33+09:00"
 ---
 
 神奈川県厚木市の七沢の山あいに、「山神トンネル」と呼ばれる古いトンネルがある。

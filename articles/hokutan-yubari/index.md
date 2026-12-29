@@ -2,7 +2,6 @@
 title: "【北海道】北炭夕張新炭鉱｜93人が亡くなった1981年のガス突出事故と慰霊の場"
 slug: "hokutan-yubari"
 date: "2026-06-16"
-updatedAt: "2026-12-29T15:45:00+09:00"
 prefecture: "北海道"
 category: "心霊スポット"
 danger: 4
@@ -11,6 +10,7 @@ tags: ["廃屋", "事故"]
 cover: "https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/hokutan-yubari/cover.jpg"
 youtube: "https://www.youtube.com/watch?v=EbNjG6Szmmg"
 summary: "北海道夕張市清水沢清陵町。1981年10月16日のガス突出事故で93人が亡くなった北炭夕張新炭鉱の跡地。現在は通洞口と慰霊碑が残る。実際の大事故の現場であり、敬意をもって接したい場所。"
+updatedAt: "2026-12-29T19:23:33+09:00"
 ---
 
 北海道夕張市清水沢清陵町に、鉄格子で閉ざされた坑口が残っている。

@@ -11,6 +11,7 @@ cover: "https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/ts
 youtube: "https://www.youtube.com/watch?v=-sOnYJ3YIxY"
 summary: "長崎県西海市大瀬戸町、長崎百景のひとつに選ばれた滝がある。落差20メートル。滝つぼがない。水は岩の上にそのまま落ちる。この地域は「オバケ川」とも呼ばれる。かつてここでキリシタン狩りが行われた。無念にも命を落とした者たちの霊が今もさまよっていると言われている。"
 mapQuery: "つがね落しの滝 長崎県"
+updatedAt: "2026-12-29T19:23:33+09:00"
 ---
 
 長崎県西海市大瀬戸町、長崎百景のひとつに選ばれた滝がある。

@@ -11,6 +11,7 @@ cover: "https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/mi
 youtube: "https://www.youtube.com/watch?v=v8F_z9YCX6k"
 summary: "東京都葛飾区の東京23区最大の都立公園。「首なしライダー」「幽霊電話ボックス」「呪いの10番トイレ」という三大怪談で知られる。フィッシャーズの訪問動画で全国的知名度が拡大。霊視検証では「小合溜から来る大量の水の波動が浮遊霊や地縛霊を活性化させている」と指摘されており、霊感の強い人が夜間に訪れるべき場所ではないとされる。"
 mapQuery: "東京都葛飾区南水元4丁目23-5 水元公園"
+updatedAt: "2026-12-29T19:23:33+09:00"
 ---
 
 東京都葛飾区。水元公園。

@@ -2,7 +2,6 @@
 title: "【大阪府の心霊スポット】枚岡神社｜首洗い井戸・姥が池・老婆の霊──2600年の歴史を持つ河内国一之宮に、肩を叩かれたら3年で死ぬという噂がある"
 slug: "hiraoka-shrine"
 date: "2026-05-19"
-updatedAt: "2026-12-29T19:35:00+09:00"
 prefecture: "大阪府"
 category: "心霊スポット"
 danger: 2
@@ -12,6 +11,7 @@ cover: "https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/hi
 youtube: "https://www.youtube.com/watch?v=oi2_0hv--B0"
 summary: "大阪府東大阪市出雲井町・生駒山西麓に鎮座する河内国一之宮。創建2600年以上の古社で、境内には南朝武将・楠木正行の首が洗われたとされる「首洗い井戸」と、約600年前に老婆が身を投げた「姥が池」がある。雨の夜に老婆の霊に肩を叩かれると3年で衰弱死するという噂が語られ、心霊YouTubeチャンネル「ゾゾゾ」が取り上げたことで全国的な知名度を持つ。"
 mapQuery: "大阪府東大阪市出雲井町 枚岡神社"
+updatedAt: "2026-12-29T19:23:33+09:00"
 ---
 
 大阪府東大阪市出雲井町。生駒山の麓に、古い神社がある。

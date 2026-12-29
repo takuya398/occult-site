@@ -2,7 +2,6 @@
 title: "【東京都の心霊スポット】鈴ヶ森刑場跡｜1651年に置かれた江戸の処刑場と首洗いの井戸"
 slug: "suzugamori-keijo"
 date: "2026-05-27"
-updatedAt: "2026-12-29T17:36:00+09:00"
 prefecture: "東京都"
 category: "心霊スポット"
 danger: 2
@@ -12,6 +11,7 @@ cover: "https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/su
 youtube: "https://www.youtube.com/watch?v=FjPdR8w3RT0"
 summary: "東京都品川区南大井にある江戸時代の刑場の跡。1651年に設置され、1871年に廃止された。処刑された人数は正確には分かっていない。現在は大経寺の境内となっている。"
 mapQuery: "東京都品川区南大井2丁目 鈴ヶ森刑場跡"
+updatedAt: "2026-12-29T19:23:33+09:00"
 ---
 
 東京都品川区南大井。車の行き交う第一京浜の脇に、江戸時代の刑場の跡があります。

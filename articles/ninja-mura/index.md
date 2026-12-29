@@ -2,7 +2,6 @@
 title: "【心霊】忍者村｜理由なく突然廃業した福岡のテーマパーク跡で目撃される影と声の記録"
 slug: "ninja-mura"
 date: "2026-04-20"
-updatedAt: "2026-12-29T15:10:00+09:00"
 prefecture: "福岡県"
 category: "心霊スポット"
 danger: 1
@@ -11,6 +10,7 @@ tags: ["廃屋","心霊スポット"]
 cover: "https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/ninja-mura/cover.jpg"
 youtube: "https://www.youtube.com/watch?v=BCsN_mX401s&t=2s"
 summary: "福岡市西区徳永に、かつて「福岡歴史の町 忍者村」というテーマパークがあった。江戸時代の街並みを再現し、からくり忍者屋敷があり、子供たちが家族連れで訪れた。2005年頃に閉園し、廃墟になった。廃墟になってから落ち武者の霊が出ると言われるようになった。現在は更地だ。"
+updatedAt: "2026-12-29T19:23:33+09:00"
 ---
 
 福岡市西区徳永に、かつて「福岡歴史の町 忍者村」というテーマパークがあった。

@@ -11,7 +11,7 @@ cover: "https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/ka
 youtube: "https://www.youtube.com/watch?v=jXuwy_fOirc"
 summary: "開聞岳の麓にある御倉本1号・2号トンネル。照明がなく天井に採光窓が並ぶ現役の道路で、女性の霊の噂がある。"
 mapQuery: "開聞トンネル 鹿児島県"
-updatedAt: "2026-12-29T19:20:43+09:00"
+updatedAt: "2026-12-29T19:23:33+09:00"
 ---
 
 開聞トンネルは**現在も車が通る道路**だ。歩いて探索する場所ではない。

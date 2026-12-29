@@ -6,7 +6,6 @@ factLevel: "reported"
 factBasis: "朝日新聞の記事が、1912年の着工、タコ部屋労働、1970年の人骨発見を伝えている。犠牲者の人数は確定していない。"
 phenomenonTags: ["rumor"]
 evaluatedAt: "2026-12-29"
-updatedAt: "2026-12-29T17:45:00+09:00"
 prefecture: "北海道"
 category: "心霊スポット"
 danger: 5
@@ -15,6 +14,7 @@ tags: ["北海道","トンネル","事件","心霊スポット"]
 cover: "https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/jomon-tunnel/cover.jpg"
 youtube: "https://www.youtube.com/watch?v=n_T2ZgQS-kw"
 summary: "北海道の石北本線にある常紋トンネルは、1912年に着工し1914年に開通した現役の鉄道トンネル。過酷なタコ部屋労働の歴史と、1970年の人骨発見、追悼の歩みを紹介し、怪談は伝承として区別する。"
+updatedAt: "2026-12-29T19:23:33+09:00"
 ---
 
 北海道の常紋峠を抜ける常紋トンネル。いまも列車が通る鉄道トンネルです。

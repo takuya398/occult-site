@@ -2,7 +2,6 @@
 title: "【東京都の心霊スポット】ありがた山｜約4000体の石仏が密集する稲城市の斜面"
 slug: "arigata-yama"
 date: "2026-05-28"
-updatedAt: "2026-12-29T15:10:00+09:00"
 prefecture: "東京都"
 category: "心霊スポット"
 danger: 2
@@ -11,6 +10,7 @@ tags: ["山"]
 cover: "https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/arigata-yama/cover.jpg"
 youtube: "https://www.youtube.com/watch?v=QOHtZIV6W9M"
 summary: "東京都稲城市矢野口の多摩川近くに広がる、約4000体の石仏・墓石・石像が密集する斜面。心霊写真が撮れるという噂があるが、具体的な事件・事故の記録は確認していない。"
+updatedAt: "2026-12-29T19:23:33+09:00"
 ---
 
 東京都稲城市矢野口。多摩川の近く、緑に囲まれた斜面に、無数の石仏が並んでいる。

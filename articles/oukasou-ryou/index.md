@@ -2,7 +2,6 @@
 title: "【三重県の心霊スポット】鶯花荘寮｜事故の噂が語られる旧温泉旅館の従業員寮と2022年の火災"
 slug: "oukasou-ryou"
 date: "2026-04-12"
-updatedAt: "2026-12-29T15:10:00+09:00"
 prefecture: "三重県"
 category: "心霊スポット"
 danger: 3
@@ -11,6 +10,7 @@ tags: ["三重","廃屋","火災","心霊スポット"]
 cover: "https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/oukasou-ryou/cover.jpg"
 youtube: "https://m.youtube.com/watch?v=jRCBJzZDXyg&pp=ygUM6bav6Iqx6I2Y5a-u"
 summary: "三重県菰野町・湯の山温泉の入口に立つ、元温泉旅館「鶯花荘」の従業員寮の廃墟。1998年に身元不明の遺体が見つかったという話や、侵入した人が交通事故に遭うという噂が語られている。いずれも公的な裏付けは確認していない。"
+updatedAt: "2026-12-29T19:23:33+09:00"
 ---
 
 三重県菰野町・湯の山温泉の入口に、廃墟が立っている。

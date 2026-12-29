@@ -10,7 +10,7 @@ tags: ["トンネル", "山"]
 cover: "https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/hata-tunnel/cover.jpg"
 youtube: "https://www.youtube.com/watch?v=diAizu_iJw8"
 summary: "埼玉県飯能市にある1910年竣工のレンガ巻きトンネル。老朽化のため2021年10月に完全封鎖されたと記録されている。笑う染みや老婆の怪談と、確認できることを分けて紹介する。"
-updatedAt: "2026-12-29T19:20:43+09:00"
+updatedAt: "2026-12-29T19:23:33+09:00"
 ---
 
 **このトンネルは封鎖されており、立ち入れない。** 現地へ向かうことは勧めない。

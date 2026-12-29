@@ -1,7 +1,7 @@
 ---
 title: "【東京都の心霊スポット】旧相武病院｜工事作業員が次々と首を絞められた──取り壊された今も語り継がれる、八王子の廃精神病院の怪"
 slug: "kyu-sobu-hospital"
-unpublishedAt: "2026-12-29"
+unpublishedAt: "2026-12-29T19:23:33+09:00"
 unpublishedReason: "現在も掲載されている同名の医療機関との混同と風評被害を防ぐため一時非公開。再公開は別途承認。"
 date: "2026-05-26"
 prefecture: "東京都"
@@ -13,6 +13,7 @@ cover: "https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/ky
 youtube: "https://www.youtube.com/watch?v=W6HgWRwqU3s"
 summary: "東京都八王子市戸吹町にかつて存在した廃精神病院（通称・サマーランド裏病院）。1970年代開業の総合病院が精神病院に変わり廃業・廃墟化。改装工事の作業員が後ろから首を絞められる体験をしたという証言が複数残る。怪異資料館は「心霊スポットとしての噂は事実無根」と明記。建物は現在取り壊し済みだが今もなお検索・語り継がれている。"
 mapQuery: "東京都八王子市戸吹町1050"
+updatedAt: "2026-12-29T19:23:33+09:00"
 ---
 
 東京都八王子市戸吹町。サマーランドの裏手に、廃病院があった。

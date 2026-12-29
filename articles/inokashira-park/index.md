@@ -10,11 +10,11 @@ tags: ["心霊スポット","公園","事件","東京"]
 cover: "https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/inokashira-park/cover.jpg"
 summary: "東京都武蔵野市・三鷹市の都立公園。池のボートにカップルで乗ると別れるという言い伝えと、白い服の幽霊の噂が語られている。1994年には未解決の殺人事件が起きた場所でもある。噂は事実として確認されたものではない。"
 mapQuery: "井の頭公園 東京都"
-updatedAt: "2026-12-29T19:50:00+09:00"
 factLevel: "reported"
 factBasis: "出版社の記事で、1994年に発覚した殺人事件が2009年に時効を迎えたことを確認した。怪異の裏付けではない。"
 phenomenonTags: ["rumor"]
 evaluatedAt: "2026-12-29"
+updatedAt: "2026-12-29T19:23:33+09:00"
 ---
 
 井の頭公園は、花見やボートでにぎわう都立公園だ。

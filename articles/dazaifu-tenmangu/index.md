@@ -2,7 +2,6 @@
 title: "【福岡県の心霊スポット】太宰府天満宮｜日本三大怨霊の一柱を祀る神社──太鼓橋の言い伝えと、夜の参道に語られる白い影"
 slug: "dazaifu-tenmangu"
 date: "2026-05-20"
-updatedAt: "2026-12-29T14:55:00+09:00"
 prefecture: "福岡県"
 category: "心霊スポット"
 danger: 1
@@ -12,6 +11,7 @@ cover: "https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/da
 youtube: "https://www.youtube.com/watch?v=9hrOjtya2vo&t=1005s"
 summary: "福岡県太宰府市に鎮座する全国天満宮の総本社。年間約800万人が参拝する有名観光地だが、その本質は日本三大怨霊の一柱・菅原道真の怒りを鎮めるために建立された怨霊鎮魂の神社。恋人と太鼓橋を渡ると別れるという伝説、夜の参道に白い影が現れるという目撃談が語り継がれている。"
 mapQuery: "福岡県太宰府市宰府 太宰府天満宮"
+updatedAt: "2026-12-29T19:23:33+09:00"
 ---
 
 福岡県太宰府市。菅原道真を祀る全国天満宮の総本社に、年間約800万人が訪れる。

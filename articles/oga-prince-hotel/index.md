@@ -2,7 +2,6 @@
 title: "【心霊】男鹿プリンスホテル｜日本海の廃ホテルで撮れる心霊写真の真相"
 slug: "oga-prince-hotel"
 date: "2026-04-07"
-updatedAt: "2026-12-29T15:10:00+09:00"
 prefecture: "秋田県"
 category: "心霊スポット"
 danger: 3
@@ -11,6 +10,7 @@ tags: ["秋田","廃屋","ホテル","心霊スポット"]
 cover: "https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/oga-prince-hotel/cover.jpg"
 youtube: "https://www.youtube.com/watch?v=jY52d21uZUo"
 summary: "男鹿半島の日本海を見下ろす高台に、6階建ての廃ホテルが立っている。通称「オガプリ」。1969年に開業し、1981年に閉業した。廃業後、3階の窓から女が手を振るという目撃談が絶えない。霊能者・宜保愛子はこのホテルへの入館を拒否したとされている。"
+updatedAt: "2026-12-29T19:23:33+09:00"
 ---
 
 男鹿半島の日本海を見下ろす高台に、6階建ての廃ホテルが立っている。

@@ -2,7 +2,6 @@
 title: "【埼玉県の心霊スポット】七里殺人の森｜稲荷の祠がある雑木林と、都市伝説の「事件」"
 slug: "nanasato-satsujin-no-mori"
 date: "2026-03-23"
-updatedAt: "2026-12-29T17:08:00+09:00"
 prefecture: "埼玉県"
 category: "心霊スポット"
 danger: 2
@@ -10,6 +9,7 @@ credibility: "D"
 tags: ["心霊スポット", "森", "神社", "埼玉"]
 cover: "https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/nanasato-satsujin-no-mori/cover.jpg"
 summary: "さいたま市見沼区の雑木林の通称。親子の事件があったという噂が名前の由来とされるが、公的な記録は確認できず、紹介サイトも都市伝説の可能性が高いとしている。"
+updatedAt: "2026-12-29T19:23:33+09:00"
 ---
 
 「七里殺人の森」は、さいたま市見沼区の雑木林につけられた通称だ。

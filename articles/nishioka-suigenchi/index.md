@@ -11,7 +11,7 @@ cover: "https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/ni
 youtube: "https://www.youtube.com/watch?v=GSGO4HI8p3Q"
 summary: "札幌市の西岡公園にある水源池。取水塔は1909年の軍用水道の施設で、国の登録有形文化財。水辺にまつわる怪談と、確認できる歴史を分けて紹介する。"
 mapQuery: "西岡水源池 北海道"
-updatedAt: "2026-12-29T19:20:43+09:00"
+updatedAt: "2026-12-29T19:23:33+09:00"
 ---
 
 西岡水源池は、札幌市の西岡公園にある池だ。夜の怪談で語られる一方、札幌の水道の歴史を伝える場所でもある。

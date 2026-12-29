@@ -10,7 +10,7 @@ tags: ["心霊スポット","廃墟","高知"]
 cover: "https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/skyrest-new-muroto/cover.jpg"
 youtube: "https://www.youtube.com/watch?v=jRCtIDm33lM"
 summary: "室戸岬の高台に残る展望レストランの廃墟。1978年ごろに閉業したとされる。自殺や心中の話は映像作品などで広まったが、裏付けは確認できない。"
-updatedAt: "2026-12-29T19:20:43+09:00"
+updatedAt: "2026-12-29T19:23:33+09:00"
 ---
 
 **建物は老朽化が著しく、立ち入りは危険だ。** 無断で敷地や建物に入ってはいけない。

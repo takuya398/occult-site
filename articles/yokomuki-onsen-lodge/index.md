@@ -2,7 +2,6 @@
 title: "【福島県の心霊スポット】横向温泉ロッジ｜廃ホテルの噂と、否定されている「火災死」の話"
 slug: "yokomuki-onsen-lodge"
 date: "2026-04-09"
-updatedAt: "2026-12-29T15:55:00+09:00"
 prefecture: "福島県"
 category: "心霊スポット"
 danger: 3
@@ -11,6 +10,7 @@ tags: ["福島","廃屋","ホテル","心霊スポット"]
 cover: "https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/yokomuki-onsen-lodge/cover.jpg"
 youtube: "https://www.youtube.com/watch?v=Z3gbkRWDKNw"
 summary: "福島県猪苗代町の山中に残る廃ホテル。子どもの霊などの噂があるが、火災で客が亡くなったという話は事実ではないとする探索記録がある。立ち入りはできない。"
+updatedAt: "2026-12-29T19:23:33+09:00"
 ---
 
 福島県猪苗代町の山あいに、廃ホテルが残っている。

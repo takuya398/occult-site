@@ -11,6 +11,7 @@ cover: "https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/ya
 youtube: "https://www.youtube.com/watch?v=s1Ns4sta1NE"
 summary: "京都府京都市東山区・祇園に鎮座する縁切り縁結びで知られる神社。主祭神は日本三大怨霊の一柱・崇徳天皇。無数の形代が貼り付けられた「縁切り縁結び碑」の前で頭痛・吐き気に見舞われる体験談が絶えず、他人の不幸を願った者には不幸が返ってくる「不幸返し」の怪談が広く語られる。鳥居をくぐっただけで息が詰まる、深夜に女性の幽霊が出るという噂も残る。"
 mapQuery: "京都府京都市東山区下弁天町70 安井金比羅宮"
+updatedAt: "2026-12-29T19:23:33+09:00"
 ---
 
 京都府京都市東山区・祇園の中心部。

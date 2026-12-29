@@ -2,7 +2,6 @@
 title: "【心霊】千歳楼｜白骨死体が発見された廃旅館と繰り返す不審火の真相"
 slug: "chitose-ro"
 date: "2026-04-25"
-updatedAt: "2026-12-29T15:10:00+09:00"
 prefecture: "愛知県"
 category: "心霊スポット"
 danger: 4
@@ -11,6 +10,7 @@ tags: ["廃屋","旅館","心霊スポット"]
 cover: "https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/chitose-ro/cover.jpg"
 youtube: "https://www.youtube.com/watch?v=kThGzuc_ids"
 summary: "愛知県春日井市。定光寺駅のすぐそばに、巨大な廃墟がある。かつては「名古屋の奥座敷」と呼ばれた高級旅館だった。最盛期の年商は10億円近かった。著名な政府系金融機関の総裁、事業家、文人が訪れた。2003年、6億円の負債を抱えて倒産した。その後、8度以上の不審火が起きた。2012年8月、廃墟の1階から身元不明の白骨化死体が見つかった。フロントに残された黒電話が、深夜に鳴り響く、と言われている。電気は通じていない。"
+updatedAt: "2026-12-29T19:23:33+09:00"
 ---
 
 愛知県春日井市。定光寺駅のすぐそばに、巨大な廃墟がある。

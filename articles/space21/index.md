@@ -2,7 +2,6 @@
 title: "【青森県の心霊スポット】スペース21｜岩木山麓の廃ホテルと語られる噂"
 slug: "space21"
 date: "2026-05-17"
-updatedAt: "2026-12-29T17:36:00+09:00"
 prefecture: "青森県"
 category: "心霊スポット"
 danger: 3
@@ -11,6 +10,7 @@ tags: ["廃屋", "ホテル", "旅館"]
 cover: "https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/space21/cover.jpg"
 youtube: "https://www.youtube.com/watch?v=WEHL2tW1Y2w"
 summary: "青森県弘前市百沢の岩木山麓にある廃ホテル。旧温泉施設だったと紹介されている。怪異の話は噂の範囲で、施設の沿革や現在の状況を示す公的資料は確認できていない。"
+updatedAt: "2026-12-29T19:23:33+09:00"
 ---
 
 青森県弘前市百沢。岩木山の麓に、廃ホテルとして紹介される建物がある。

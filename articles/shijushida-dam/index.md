@@ -2,7 +2,6 @@
 title: "【岩手県の心霊スポット】四十四田ダム｜1968年完成の北上川のダムと語られる噂"
 slug: "shijushida-dam"
 date: "2026-04-08"
-updatedAt: "2026-12-29T19:35:00+09:00"
 prefecture: "岩手県"
 category: "心霊スポット"
 danger: 4
@@ -12,6 +11,7 @@ cover: "https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/sh
 youtube: "https://www.youtube.com/watch?v=9Q9f9NE-TjA"
 summary: "盛岡市の北上川にある四十四田ダムは、1968年に完成した国のダム。周辺は桜や紅葉の名所として親しまれる一方、水面の顔や手などの噂も語られている。"
 mapQuery: "四十四田ダム 岩手県"
+updatedAt: "2026-12-29T19:23:33+09:00"
 ---
 
 盛岡市の北にある四十四田ダムは、北上川の本流をせき止めるダムだ。

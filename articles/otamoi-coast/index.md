@@ -2,7 +2,6 @@
 title: "【北海道の心霊スポット】オタモイ海岸｜断崖の遊園地跡と立入禁止の遊歩道"
 slug: "otamoi-coast"
 date: "2026-04-01"
-updatedAt: "2026-12-29T19:35:00+09:00"
 prefecture: "北海道"
 category: "心霊スポット"
 danger: 4
@@ -11,6 +10,7 @@ tags: ["北海道", "海辺", "廃遊園地", "心霊スポット"]
 cover: "https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/otamoi-coast/cover.jpg"
 youtube: "https://www.youtube.com/watch?v=FwE9g7miy6Y"
 summary: "小樽市の断崖の海岸。昭和初期にはオタモイ遊園地と料亭「龍宮閣」があった。海岸への遊歩道は2006年の土砂崩れ以降、立入禁止。海の手などの噂があるが確認されていない。"
+updatedAt: "2026-12-29T19:23:33+09:00"
 ---
 
 小樽市のオタモイ海岸には、かつて断崖に張り出す「龍宮閣」が建っていた。

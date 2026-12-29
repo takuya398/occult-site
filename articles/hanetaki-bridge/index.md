@@ -2,7 +2,6 @@
 title: "【群馬県の心霊スポット】はねたき橋｜高津戸峡の白いアーチ橋に残る姫の伝説と噂"
 slug: "hanetaki-bridge"
 date: "2026-04-12"
-updatedAt: "2026-12-29T19:35:00+09:00"
 prefecture: "群馬県"
 category: "心霊スポット"
 danger: 3
@@ -12,6 +11,7 @@ cover: "https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/ha
 youtube: "https://www.youtube.com/watch?v=JA8tv4obrlc"
 summary: "みどり市の高津戸峡に架かる歩行者専用の橋。紅葉の景勝地として知られる一方、近くの城の姫にまつわる伝説などと結びつけた噂が語られている。"
 mapQuery: "はねたき橋 群馬県"
+updatedAt: "2026-12-29T19:23:33+09:00"
 ---
 
 群馬県みどり市の高津戸峡に、白いアーチの橋がある。

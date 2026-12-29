@@ -2,7 +2,6 @@
 title: "【心霊】バンバ穴｜老婆が子を捨てたとされる富士山麓の縦穴の正体"
 slug: "banba-ana"
 date: "2026-03-24"
-updatedAt: "2026-12-29T14:55:00+09:00"
 prefecture: "静岡県"
 category: "心霊スポット"
 danger: 4
@@ -11,6 +10,7 @@ tags: ["心霊スポット","洞窟","森","静岡","伝承"]
 cover: "https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/banba-ana/cover.jpg"
 youtube: "https://www.youtube.com/watch?v=Q_Rs82CPwbk"
 summary: "静岡県富士宮市の富士山西麓にある深さ約20メートルの縦穴。かつて飢饉の際に老婆が口減らしのために捨てられたとされる姥捨て伝承地。穴の底から人骨が発見されたとも語られ、覗き込むと底から手が伸びてくる・老婆の霊が「家に帰りたい」と訴えるという怪異が伝わる。川口浩探検隊でも紹介された。"
+updatedAt: "2026-12-29T19:23:33+09:00"
 ---
 
 深さ20メートルの縦穴が、富士宮市の森の中にある。

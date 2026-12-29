@@ -10,7 +10,7 @@ tags: ["心霊スポット","廃村","集落","青森","都市伝説"]
 cover: "https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/sugisawa-mura/cover.jpg"
 youtube: "https://www.youtube.com/watch?v=Hw7FhukfwXI"
 summary: "青森県にあったとされる村で村人が皆殺しになったという都市伝説。事件が起きた記録はなく、ネットとテレビで広まった経緯を紹介する。"
-updatedAt: "2026-12-29T19:20:43+09:00"
+updatedAt: "2026-12-29T19:23:33+09:00"
 ---
 
 **杉沢村は都市伝説である。** 伝説の場所とされる土地を探して立ち入ることは勧めない。

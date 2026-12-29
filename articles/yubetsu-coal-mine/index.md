@@ -6,7 +6,6 @@ factLevel: "reported"
 factBasis: "北海道新聞(冒頭公開部分)と神奈川新聞で、閉山と会社の解散を確認した。"
 phenomenonTags: ["rumor"]
 evaluatedAt: "2026-12-29"
-updatedAt: "2026-12-29T17:36:00+09:00"
 prefecture: "北海道"
 category: "心霊スポット"
 danger: 5
@@ -15,6 +14,7 @@ tags: ["心霊スポット","廃病院","廃墟","北海道"]
 cover: "https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/yubetsu-coal-mine/cover.jpg"
 youtube: "https://www.youtube.com/watch?v=QBKe7c2mSYk&t=198s"
 summary: "北海道釧路市阿寒町の雄別炭鉱跡。石炭産業の衰退で1970年に閉山し、会社も解散して住民が町を離れた。心霊の噂や写真の話はあるが、確認されたものではない。"
+updatedAt: "2026-12-29T19:23:33+09:00"
 ---
 
 北海道釧路市阿寒町の山あいに、かつて雄別炭鉱を中心とする町がありました。

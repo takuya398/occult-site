@@ -6,7 +6,6 @@ factLevel: "official"
 factBasis: "宮若市の公表で、旧トンネルの封鎖と立入禁止、映画がフィクションであることを確認した。"
 phenomenonTags: ["rumor", "fiction"]
 evaluatedAt: "2026-12-29"
-updatedAt: "2026-12-29T17:08:00+09:00"
 prefecture: "福岡県"
 category: "心霊スポット"
 danger: 5
@@ -15,6 +14,7 @@ tags: ["心霊スポット","トンネル","福岡","事件","峠"]
 cover: "https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/old-inunaki-tunnel/cover.jpg"
 youtube: "https://www.youtube.com/watch?v=jwMqVpzpjA8"
 summary: "福岡県宮若市と久山町にまたがる旧トンネル。旧道を含めて封鎖され立ち入りは禁止されている。1988年の事件や映画で知られるが、映画は宮若市が創作と説明している。"
+updatedAt: "2026-12-29T19:23:33+09:00"
 ---
 
 福岡県の犬鳴峠に、使われなくなった旧トンネルがある。

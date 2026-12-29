@@ -2,7 +2,6 @@
 title: "【心霊】ホテルセリーヌ｜廃墟の壁に描かれた妊婦の絵と聞こえる泣き声の真相"
 slug: "hotel-celine"
 date: "2026-04-02"
-updatedAt: "2026-12-29T14:55:00+09:00"
 prefecture: "長野県"
 category: "心霊スポット"
 danger: 3
@@ -11,6 +10,7 @@ tags: ["廃屋","ホテル","心霊スポット"]
 cover: "https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/hotel-celine/cover.jpg"
 youtube: "https://www.youtube.com/watch?v=5k-MQ5j9Kqw"
 summary: "廃墟の壁に、妊婦の絵が描かれている。客室の壁に。ベッドのマットに。割れた窓ガラスに。全部で16か所。全て同じ筆致で。ナイフで腹を刺した絵もある。誰が、いつ、なぜ描いたのか──今も誰も知らない。"
+updatedAt: "2026-12-29T19:23:33+09:00"
 ---
 
 廃墟の壁に、妊婦の絵が描かれている。

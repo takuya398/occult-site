@@ -10,6 +10,7 @@ tags: ["山", "墓地"]
 cover: "https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/myouken-shiokiba/cover.jpg"
 youtube: "https://www.youtube.com/watch?v=IWa8Ask82b8"
 summary: "大阪府豊能郡能勢町・妙見山北側の山間部にある処刑場跡地。戦国時代から江戸時代にかけて斬首・磔・火あぶりが執行された場所で、一帯はかつて「生首谷」「地獄谷」と呼ばれ、近くの川は「首洗の川」として知られる。多くの霊能者がロケのNGを出し、霊能者・クロ戌仁が訪問時に体調不良に見舞われ「絶対に行ってはいけない」と念を押した、大阪最恐と呼ばれる史跡型心霊スポット。"
+updatedAt: "2026-12-29T19:23:33+09:00"
 ---
 
 大阪府豊能郡能勢町。妙見山の北側、深い山の中に、古い史跡がある。

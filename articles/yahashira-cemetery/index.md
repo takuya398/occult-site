@@ -11,6 +11,7 @@ cover: "https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/ya
 youtube: "https://www.youtube.com/watch?v=BLR3fTKaokY"
 summary: "千葉県松戸市田中新田に位置する東京都立の公営霊園。1935年開園、面積約105ヘクタールで日本最大級。「必ず霊に会える」と言われるほど目撃情報が絶えず、特に第4区と第13区に体験談が集中する。近くに火葬場・調整池・無縁仏が存在し、ノンフィクション作家・森達也の著書「オカルト」に「軍服を着た軍人の霊が梢を見上げていた」という記録が残っている。"
 mapQuery: "千葉県松戸市田中新田 八柱霊園"
+updatedAt: "2026-12-29T19:23:33+09:00"
 ---
 
 千葉県松戸市田中新田。約105ヘクタールの広大な霊園がある。

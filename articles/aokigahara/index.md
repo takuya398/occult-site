@@ -2,7 +2,6 @@
 title: "【山梨県の心霊スポット】青木ヶ原樹海｜富士山麓の原生林で語られる怪異の噂"
 slug: "aokigahara"
 date: "2026-03-23"
-updatedAt: "2026-12-29T19:35:00+09:00"
 prefecture: "山梨県"
 category: "心霊スポット"
 danger: 5
@@ -11,6 +10,7 @@ tags: ["心霊スポット","森","樹海","山梨"]
 cover: "https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/aokigahara/cover.jpg"
 summary: "富士山北西麓に広がる約3,000ヘクタールの原生林。自衛隊の訓練中に何かに触れられたという話や、「助けて」という声の話などが語られている。いずれも事実として確認されたものではない。"
 mapQuery: "青木ヶ原樹海 山梨県"
+updatedAt: "2026-12-29T19:23:33+09:00"
 ---
 
 自衛隊員が訓練中に見た、という話がある。

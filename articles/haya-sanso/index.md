@@ -2,7 +2,6 @@
 title: "【大阪府の心霊スポット】はや山荘｜生駒山中腹の元焼肉店の廃墟と、語られる女性の霊の噂"
 slug: "haya-sanso"
 date: "2026-05-17"
-updatedAt: "2026-12-29"
 prefecture: "大阪府"
 category: "心霊スポット"
 danger: 2
@@ -11,6 +10,7 @@ tags: ["廃屋", "旅館"]
 cover: "https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/haya-sanso/cover.jpg"
 youtube: "https://www.youtube.com/watch?v=LAFGQxc-7bE"
 summary: "大阪府大東市の阪奈道路沿い、生駒山の中腹にある廃墟。元は焼肉店兼宿泊施設で、2018年の土砂崩れで廃業したとされる。白い服の女性の霊の噂が語られるが、裏付けはない。私有地への立ち入りは禁止。"
+updatedAt: "2026-12-29T19:23:33+09:00"
 ---
 
 大阪府大東市の生駒山の中腹に、「はや山荘」と呼ばれる廃墟があります。

@@ -2,7 +2,6 @@
 title: "【心霊】道了堂跡｜廃寺跡で目撃される白装束の霊と死亡事故の記録"
 slug: "doryodo-ato"
 date: "2026-03-28"
-updatedAt: "2026-12-29T14:55:00+09:00"
 prefecture: "東京都"
 category: "心霊スポット"
 danger: 3
@@ -12,6 +11,7 @@ cover: "https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/do
 youtube: "https://www.youtube.com/watch?v=67KHSYOhkxo"
 summary: "東京都八王子市鑓水の大塚山公園内に位置する史跡。1874年創建の道了堂跡地で、1963年に堂守の老婆が強盗に殺され、1973年には大学助教授が女子大生を殺害し遺体を遺棄した。稲川淳二の「首なし地蔵」の怪談（地蔵に触れたADが帰宅直後に事故にあったと語られる）で全国的知名度を獲得。老婆のすすり泣く声・白い人影・女子大生の霊出没などが語られる西東京屈指の心霊スポット。"
 mapQuery: "道了堂跡 東京都"
+updatedAt: "2026-12-29T19:23:33+09:00"
 ---
 
 稲川淳二がテレビロケで首なし地蔵を撮影した。

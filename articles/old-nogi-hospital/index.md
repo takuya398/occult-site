@@ -1,7 +1,7 @@
 ---
 title: "【心霊】旧野木病院｜廃精神科病院で目撃される白装束の集団と消えた侵入者の記録"
 slug: "old-nogi-hospital"
-unpublishedAt: "2026-12-29"
+unpublishedAt: "2026-12-29T19:23:33+09:00"
 unpublishedReason: "現在も掲載されている医療機関との混同と風評被害を防ぐため一時非公開。再公開は別途承認。"
 date: "2026-03-23"
 prefecture: "栃木県"
@@ -13,6 +13,7 @@ cover: "https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/ol
 youtube: "https://www.youtube.com/watch?v=uJMFLG3Nvos"
 summary: "栃木県野木町の森の中に残る3階建ての廃墟。精神科病院跡に白装束の集団が鎌を持って現れるという伝説、2階窓から見下ろすおかっぱ頭の女性の霊、秘密の地下室の噂など怪異が絶えない。かつて「栃木三大廃病院」に数えられた廃墟のうち唯一現存する物件。"
 mapQuery: "旧野木病院 栃木県"
+updatedAt: "2026-12-29T19:23:33+09:00"
 ---
 
 栃木三大廃病院のうち、今もただ一棟だけが残っている。

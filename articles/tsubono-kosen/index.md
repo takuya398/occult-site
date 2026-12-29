@@ -6,7 +6,6 @@ factLevel: "reported"
 factBasis: "北陸中日新聞などの報道で、1996年の行方不明事案、2020年の車両引き上げ、2024年の建物解体を確認した。事案と怪異は関係づけていない。"
 phenomenonTags: ["rumor"]
 evaluatedAt: "2026-12-29"
-updatedAt: "2026-12-29T19:00:00+09:00"
 prefecture: "富山県"
 category: "心霊スポット"
 danger: 2
@@ -15,6 +14,7 @@ tags: ["廃屋", "事件"]
 cover: "https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/tsubono-kosen/cover.jpg"
 youtube: "https://www.youtube.com/watch?v=nak34Ba0mDA"
 summary: "富山県魚津市の旧温泉旅館。長く廃墟として噂されたが、2024年に解体工事が進み、ほぼ更地になったと報じられた。1996年の女性2人の失踪は、2020年に車が富山湾で発見されている。"
+updatedAt: "2026-12-29T19:23:33+09:00"
 ---
 
 富山県魚津市の山あいに、坪野鉱泉と呼ばれた廃ホテルがあった。

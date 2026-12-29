@@ -2,7 +2,6 @@
 title: "【和歌山県の心霊スポット】淡嶋神社｜2万体の人形が参拝客を見つめている──髪の毛が伸びる人形の噂と袖を引かれた体験、全国淡嶋神社総本社の怪"
 slug: "awashima-jinja"
 date: "2026-06-04"
-updatedAt: "2026-12-29T15:10:00+09:00"
 prefecture: "和歌山県"
 category: "心霊スポット"
 danger: 2
@@ -12,6 +11,7 @@ cover: "https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/aw
 youtube: "https://www.youtube.com/watch?v=8Xvpdaf-9qI"
 summary: "全国1,000以上ある淡嶋神社の総本社。境内には約2万体の人形が並び、みな参拝客の方を向いている。宝物殿には「髪の毛が伸びる人形」があるとされ、参道で袖を引っ張られた体験談も語り継がれている。2万体の人形が作り出す異様な雰囲気が訪問者に奇妙な感覚を与え続けている。"
 mapQuery: "和歌山県和歌山市加太 淡嶋神社"
+updatedAt: "2026-12-29T19:23:33+09:00"
 ---
 
 和歌山県和歌山市加太。加太港の近く、海辺の神社がある。

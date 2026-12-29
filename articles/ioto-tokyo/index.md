@@ -10,11 +10,11 @@ tags: ["心霊スポット", "島", "東京", "戦争遺跡"]
 cover: "https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/ioto-tokyo/cover.jpg"
 youtube: "https://www.youtube.com/watch?v=RibBQw2MVQs"
 summary: "東京から約1,250km離れた硫黄島は、1945年の戦いで日本側約2万1,900人が亡くなった場所。今も1万柱を超える遺骨が収容されていない。兵士の声などの怪談が語られるが、裏付けは確認していない。史実と噂を分けて紹介する。"
-updatedAt: "2026-12-29T19:50:00+09:00"
 factLevel: "official"
 factBasis: "厚生労働省の資料で、硫黄島の戦没者概数と未収容の遺骨が多いことを確認した。怪異の裏付けではない。"
 phenomenonTags: ["rumor"]
 evaluatedAt: "2026-12-29"
+updatedAt: "2026-12-29T19:23:33+09:00"
 ---
 
 硫黄島は、多くの戦没者が眠る慰霊の地です。怪談として語られることもありますが、まず史実を確認します。

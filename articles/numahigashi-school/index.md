@@ -2,7 +2,6 @@
 title: "【北海道の心霊スポット】円形校舎廃墟（沼東小学校）｜炭鉱と共に栄え、炭鉱と共に消えた学校──宜保愛子が「霊がたくさんいる」と言った、美唄の我路円形校舎"
 slug: "numahigashi-school"
 date: "2026-05-13"
-updatedAt: "2026-12-29T15:10:00+09:00"
 prefecture: "北海道"
 category: "心霊スポット"
 danger: 3
@@ -11,6 +10,7 @@ tags: ["廃屋", "学校"]
 cover: "https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/numahigashi-school/cover.jpg"
 youtube: "https://www.youtube.com/watch?v=aNhHWsF11tM"
 summary: "北海道美唄市の炭鉱跡に残るドーナツ型廃校。三菱美唄炭鉱のピーク時には児童1570名を誇るマンモス校だったが、1972年の閉山と共に廃校。霊能者・宜保愛子が「霊がたくさんいる」とテレビで語ったことで北海道屈指の心霊スポットとなった。しかし元住民は「言われるほどのことは昔ありません」と証言している。"
+updatedAt: "2026-12-29T19:23:33+09:00"
 ---
 
 北海道美唄市・我路地区の深い緑の中に、ドーナツ型の廃墟がある。

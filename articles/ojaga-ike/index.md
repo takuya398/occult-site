@@ -2,7 +2,6 @@
 title: "【千葉県の心霊スポット】雄蛇ヶ池｜江戸時代の貯水池に伝わる大蛇伝説と噂"
 slug: "ojaga-ike"
 date: "2026-05-20"
-updatedAt: "2026-12-29T17:08:00+09:00"
 prefecture: "千葉県"
 category: "心霊スポット"
 danger: 3
@@ -12,6 +11,7 @@ cover: "https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/oj
 youtube: "https://www.youtube.com/watch?v=4DYFQ-nx1BY"
 summary: "千葉県東金市の灌漑用の池。江戸時代初めに造られたとされ、大蛇や機織りの音の伝説が残る。白い人影などの噂もあるが、確認されたものではない。"
 mapQuery: "千葉県東金市田中 雄蛇ヶ池"
+updatedAt: "2026-12-29T19:23:33+09:00"
 ---
 
 千葉県東金市の雄蛇ヶ池は、入り組んだ湖岸を持つ灌漑用の貯水池だ。

@@ -2,7 +2,6 @@
 title: "【心霊】虹の大橋｜宮ヶ瀬湖に架かる橋と語られる噂"
 slug: "niji-no-ohashi"
 date: "2026-03-22"
-updatedAt: "2026-12-29T19:35:00+09:00"
 prefecture: "神奈川県"
 category: "心霊スポット"
 danger: 4
@@ -12,6 +11,7 @@ cover: "https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/ni
 youtube: "https://www.youtube.com/watch?v=0IwLogGo4V0"
 summary: "神奈川県の宮ヶ瀬湖に架かる橋長330mの虹の大橋。1986年に開通した。湖の下には移転を余儀なくされた人々の土地がある。心霊の噂は確認されたものではない。"
 mapQuery: "虹の大橋 神奈川県"
+updatedAt: "2026-12-29T19:23:33+09:00"
 ---
 
 夜、橋の中央に立つと気づく。

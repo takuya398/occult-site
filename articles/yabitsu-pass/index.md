@@ -2,7 +2,6 @@
 title: "【心霊】ヤビツ峠｜深夜に走ると助手席に乗ってくる霊がいるとされる神奈川の峠"
 slug: "yabitsu-pass"
 date: "2026-04-20"
-updatedAt: "2026-12-29T15:10:00+09:00"
 prefecture: "神奈川県"
 category: "心霊スポット"
 danger: 3
@@ -12,6 +11,7 @@ cover: "https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/ya
 youtube: "https://www.youtube.com/watch?v=uCwPI2t3Suo"
 summary: "神奈川県秦野市。丹沢山系の尾根に、峠道がある。標高761メートル。連続するカーブと狭い山道。「表ヤビツ」と「裏ヤビツ」に分かれる。昼間は菜の花展望台から相模湾が見える。夜景スポットとして人気だ。しかし夜になると、カーブミラーに女の顔が映り込む。車の後ろを老婆の霊が追いかけてくる。足を掴まれる。背中を押される。「ヤビツ」の名は、かつてここで戦った武士たちの「矢櫃（やびつ）」に由来するという。"
 mapQuery: "ヤビツ峠 神奈川県"
+updatedAt: "2026-12-29T19:23:33+09:00"
 ---
 
 神奈川県秦野市。丹沢山系の尾根に、峠道がある。

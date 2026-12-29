@@ -2,7 +2,6 @@
 title: "【神奈川県の心霊スポット】緑山峠｜TBS緑山スタジオ脇の旧道と、首のないライダーの噂"
 slug: "midoriyama-pass"
 date: "2026-04-20"
-updatedAt: "2026-12-29T15:55:00+09:00"
 prefecture: "神奈川県"
 category: "心霊スポット"
 danger: 2
@@ -12,6 +11,7 @@ cover: "https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/mi
 youtube: "https://www.youtube.com/watch?v=d1aX0BUOXBo"
 summary: "横浜市青葉区、TBS緑山スタジオの脇を通る旧道。かつてバイクの事故があったとする個人サイトの記録があり、首のないライダーや排気音の噂が語られている。"
 mapQuery: "緑山峠 神奈川県"
+updatedAt: "2026-12-29T19:23:33+09:00"
 ---
 
 横浜市青葉区、TBS緑山スタジオの脇に、使われなくなった旧道がある。

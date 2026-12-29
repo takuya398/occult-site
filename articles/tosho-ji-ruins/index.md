@@ -10,7 +10,7 @@ tags: ["墓地","寺","心霊スポット"]
 cover: "https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/tosho-ji-ruins/cover.jpg"
 youtube: "https://www.youtube.com/watch?v=nbDMmtcGS2w"
 summary: "鎌倉市の国指定史跡・東勝寺跡。1333年の鎌倉幕府滅亡と結び付けて語られ、隣の「腹切りやぐら」は供養の場とされる。見学の注意と、語られる怪談を分けて紹介する。"
-updatedAt: "2026-12-29T19:20:43+09:00"
+updatedAt: "2026-12-29T19:23:33+09:00"
 ---
 
 **ここは多くの人の死を悼む供養の場だ。** 肝試しの対象にしないでほしい。史跡はフェンス内で立ち入れない。

@@ -2,7 +2,6 @@
 title: "【愛知県の心霊スポット】三州園ホテル｜三ヶ根山の廃ホテルと語られる噂"
 slug: "sanshuen-hotel"
 date: "2026-04-25"
-updatedAt: "2026-12-29T17:08:00+09:00"
 prefecture: "愛知県"
 category: "心霊スポット"
 danger: 3
@@ -11,6 +10,7 @@ tags: ["廃屋","ホテル","心霊スポット"]
 cover: "https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/sanshuen-hotel/cover.jpg"
 youtube: "https://www.youtube.com/watch?v=0YKmmPoqMo0"
 summary: "愛知県の三ヶ根山スカイライン沿いの旧観光ホテル。1990年の食中毒、2003年の閉鎖、2007年の火災が紹介されている。怪異の話は噂の範囲で、現在の建物の状況は確認できていない。"
+updatedAt: "2026-12-29T19:23:33+09:00"
 ---
 
 三河湾を望む三ヶ根山に、「三州園ホテル」という観光ホテルがあった。

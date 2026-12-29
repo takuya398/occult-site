@@ -2,7 +2,6 @@
 title: "【富山県の心霊スポット】大川寺遊園地｜廃遊園地の跡地で語られる子供の声の噂"
 slug: "daisenji-amusement-park"
 date: "2026-04-12"
-updatedAt: "2026-12-29T15:10:00+09:00"
 prefecture: "富山県"
 category: "心霊スポット"
 danger: 2
@@ -11,6 +10,7 @@ tags: ["富山","廃遊園地","心霊スポット"]
 cover: "https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/daisenji-amusement-park/cover.jpg"
 youtube: "https://m.youtube.com/watch?v=r9yB-qNSo5k"
 summary: "富山市の神通川沿い、立山連峰を望む場所に、かつて遊園地があった。1961年に開園し、1996年に閉じた。廃墟化した後、子供の霊を見たという噂が流れた。危険として遊具はすべて撤去された。それでも、子供の声が聞こえてくると言われている。"
+updatedAt: "2026-12-29T19:23:33+09:00"
 ---
 
 富山市の神通川沿い、立山連峰を望む場所に、かつて遊園地があった。

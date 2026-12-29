@@ -11,7 +11,7 @@ cover: "https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/se
 youtube: "https://www.youtube.com/watch?v=1C3Wkah3nXE"
 summary: "1964年の東京五輪に合わせて完成したトンネル。上に仙寿院の墓地があることから、多くの怪談が語られている。"
 mapQuery: "千駄ヶ谷トンネル 東京都"
-updatedAt: "2026-12-29T19:20:43+09:00"
+updatedAt: "2026-12-29T19:23:33+09:00"
 ---
 
 千駄ヶ谷トンネルは、現在も車が通る道路のトンネルだ。上に寺の墓地があることで知られる。
