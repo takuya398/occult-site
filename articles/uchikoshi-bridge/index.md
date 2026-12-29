@@ -2,6 +2,7 @@
 title: "【神奈川県の心霊スポット】打越橋｜横浜の切通しに架かる朱色のアーチ橋と噂"
 slug: "uchikoshi-bridge"
 date: "2026-04-20"
+updatedAt: "2026-12-29T19:35:00+09:00"
 prefecture: "神奈川県"
 category: "心霊スポット"
 danger: 3
@@ -11,7 +12,6 @@ cover: "https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/uc
 youtube: "https://www.youtube.com/watch?v=XQrFz31WKbg"
 summary: "横浜市中区の切通しに1928年に架けられた朱色のアーチ橋。関東大震災の復興事業で造られた歴史的な橋で、心霊の噂も語られている。"
 mapQuery: "打越橋 神奈川県"
-updatedAt: "2026-12-29T19:23:33+09:00"
 ---
 
 横浜・山手の切通しに、朱色のアーチ橋が架かっている。
@@ -24,6 +24,7 @@ updatedAt: "2026-12-29T19:23:33+09:00"
 
 - [概要](#概要)
 - [基本情報](#基本情報)
+- [場所・アクセス](#場所アクセス)
 - [なぜ心霊スポットになったのか](#なぜ心霊スポットになったのか)
 - [心霊現象の噂](#心霊現象の噂)
 - [体験談](#体験談)

@@ -2,6 +2,7 @@
 title: "【青森県の心霊スポット】三戸トンネル｜照明のない144メートルに女性の幽霊の噂"
 slug: "sannohe-tunnel"
 date: "2026-05-15"
+updatedAt: "2026-12-29T15:55:00+09:00"
 prefecture: "青森県"
 category: "心霊スポット"
 danger: 2
@@ -11,7 +12,6 @@ cover: "https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/sa
 youtube: "https://www.youtube.com/watch?v=nGtJXovvQv4"
 summary: "青森県三戸郡五戸町にある1934年竣工、全長144メートルのトンネル。正式名称は手倉橋隧道。女性の幽霊を見た、足音が聞こえるといった噂がある。"
 mapQuery: "青森県三戸郡五戸町 手倉橋隧道"
-updatedAt: "2026-12-29T19:23:33+09:00"
 ---
 
 青森県五戸町に、照明のない古いトンネルがある。
@@ -24,6 +24,7 @@ updatedAt: "2026-12-29T19:23:33+09:00"
 
 - [概要](#概要)
 - [基本情報](#基本情報)
+- [場所・アクセス](#場所アクセス)
 - [なぜ心霊スポットになったのか](#なぜ心霊スポットになったのか)
 - [心霊現象の噂](#心霊現象の噂)
 - [体験談](#体験談)

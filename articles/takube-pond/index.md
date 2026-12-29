@@ -6,6 +6,7 @@ factLevel: "official"
 factBasis: "東京都建設局の掲載資料で、池の面積と江戸時代からの存在を確認した。水難の言い伝えは確認できていない。"
 phenomenonTags: ["rumor"]
 evaluatedAt: "2026-12-29"
+updatedAt: "2026-12-29T17:36:00+09:00"
 prefecture: "東京都"
 category: "心霊スポット"
 danger: 3
@@ -15,7 +16,6 @@ cover: "https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/ta
 youtube: "https://www.youtube.com/watch?v=DhGZqo2jguM"
 summary: "東京都東村山市の都立狭山公園にある溜め池。少なくとも江戸時代から存在するとされる。「たっちゃん池」の呼び名と水難の言い伝えがあるが、事故の記録は確認できていない。"
 mapQuery: "宅部池 東京都"
-updatedAt: "2026-12-29T19:23:33+09:00"
 ---
 
 多摩湖の南に広がる都立狭山公園。その中に、宅部池という溜め池があります。
@@ -28,6 +28,7 @@ updatedAt: "2026-12-29T19:23:33+09:00"
 
 - [概要](#概要)
 - [基本情報](#基本情報)
+- [場所・アクセス](#場所アクセス)
 - [なぜ心霊スポットになったのか](#なぜ心霊スポットになったのか)
 - [心霊現象の噂](#心霊現象の噂)
 - [体験談](#体験談)

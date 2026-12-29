@@ -2,6 +2,7 @@
 title: "【心霊】南畑ダム｜トイレの小窓から女の霊が覗くと噂されるダム"
 slug: "minamihata-dam"
 date: "2026-04-05"
+updatedAt: "2026-12-29T15:10:00+09:00"
 prefecture: "福岡県"
 category: "心霊スポット"
 danger: 3
@@ -11,7 +12,6 @@ cover: "https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/mi
 youtube: "https://www.youtube.com/watch?v=n60bwY6ZH3E"
 summary: "福岡県那珂川市の南畑ダム。公衆トイレの小窓から女性の霊が覗き込むという噂や、ダム湖や周辺の廃寺にまつわる噂が語られている。噂であり、事実として確認されたものではない。"
 mapQuery: "南畑ダム 福岡県"
-updatedAt: "2026-12-29T19:23:33+09:00"
 ---
 
 夜中にダムのトイレを使っていた。
@@ -28,6 +28,7 @@ updatedAt: "2026-12-29T19:23:33+09:00"
 
 - [概要](#概要)
 - [基本情報](#基本情報)
+- [場所・アクセス](#場所アクセス)
 - [なぜ心霊スポットになったのか](#なぜ心霊スポットになったのか)
 - [心霊現象の噂](#心霊現象の噂)
 - [体験談](#体験談)

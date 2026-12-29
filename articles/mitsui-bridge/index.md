@@ -6,6 +6,7 @@ factLevel: "official"
 factBasis: "神奈川県の公表で、三井大橋と城山ダムの完成年を確認した。怪異の裏付けではない。"
 phenomenonTags: ["rumor"]
 evaluatedAt: "2026-12-29"
+updatedAt: "2026-12-29T19:35:00+09:00"
 prefecture: "神奈川県"
 category: "心霊スポット"
 danger: 3
@@ -15,7 +16,6 @@ cover: "https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/mi
 youtube: "https://www.youtube.com/watch?v=ADS3CRTs2eg"
 summary: "神奈川県相模原市の津久井湖に架かる三井大橋は、1964年に完成した全長212mの橋。城山ダムの建設で多くの家屋が湖底に沈んだ。心霊の噂は確認されたものではない。"
 mapQuery: "三井大橋 神奈川県"
-updatedAt: "2026-12-29T19:23:33+09:00"
 ---
 
 津久井湖のほぼ中央に、朱色の三井大橋が架かっています。
@@ -28,6 +28,7 @@ updatedAt: "2026-12-29T19:23:33+09:00"
 
 - [概要](#概要)
 - [基本情報](#基本情報)
+- [場所・アクセス](#場所アクセス)
 - [なぜ心霊スポットになったのか](#なぜ心霊スポットになったのか)
 - [心霊現象の噂](#心霊現象の噂)
 - [体験談](#体験談)

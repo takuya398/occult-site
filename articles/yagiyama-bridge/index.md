@@ -2,6 +2,7 @@
 title: "【心霊】八木山橋｜仙台・竜ノ口渓谷に架かる橋の歴史と噂"
 slug: "yagiyama-bridge"
 date: "2026-06-04"
+updatedAt: "2026-12-29T19:35:00+09:00"
 prefecture: "宮城県"
 category: "心霊スポット"
 danger: 4
@@ -11,7 +12,6 @@ cover: "https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/ya
 youtube: "https://www.youtube.com/watch?v=reohH5DMg6M"
 summary: "仙台市の竜ノ口渓谷に架かる橋。1931年に吊り橋として開通し、現在の橋は1965年に完成した。高い防止柵があることでも知られ、心霊の噂が語られている。"
 mapQuery: "宮城県仙台市太白区 八木山橋"
-updatedAt: "2026-12-29T19:23:33+09:00"
 ---
 
 仙台市の竜ノ口渓谷に、八木山橋が架かっている。
@@ -24,6 +24,7 @@ updatedAt: "2026-12-29T19:23:33+09:00"
 
 1. [概要](#概要)
 2. [基本情報](#基本情報)
+3. [場所・アクセス](#場所アクセス)
 4. [なぜ心霊スポットになったのか](#なぜ心霊スポットになったのか)
 5. [心霊現象の噂](#心霊現象の噂)
 6. [体験談](#体験談)

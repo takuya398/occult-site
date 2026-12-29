@@ -11,11 +11,11 @@ cover: "https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/ko
 youtube: "https://www.youtube.com/watch?v=f7mfOEinhpg"
 summary: "東京都足立区の荒川に架かる全長449メートルの橋。欄干への衝突事故が多かったため高欄照明が設けられたとされ、「橋が曲がって見えた」「白い服の女が手招きした」という噂が語られている。噂は事実として確認されたものではない。"
 mapQuery: "江北橋 東京都"
+updatedAt: "2026-12-29T19:50:00+09:00"
 factLevel: "secondary"
 factBasis: "百科事典の記事で、現在の橋の開通年と諸元を確認した。怪異の裏付けではない。"
 phenomenonTags: ["rumor"]
 evaluatedAt: "2026-12-29"
-updatedAt: "2026-12-29T19:23:33+09:00"
 ---
 
 荒川に架かる江北橋。今も多くの車が行き交う橋だ。
@@ -28,6 +28,7 @@ updatedAt: "2026-12-29T19:23:33+09:00"
 
 - [概要](#概要)
 - [基本情報](#基本情報)
+- [場所・アクセス](#場所アクセス)
 - [なぜ心霊スポットになったのか](#なぜ心霊スポットになったのか)
 - [心霊現象の噂](#心霊現象の噂)
 - [体験談](#体験談)

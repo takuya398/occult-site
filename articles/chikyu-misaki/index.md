@@ -2,6 +2,7 @@
 title: "【北海道の心霊スポット】地球岬｜室蘭の断崖で語られる夜の鐘の噂"
 slug: "chikyu-misaki"
 date: "2026-04-12"
+updatedAt: "2026-12-29T19:35:00+09:00"
 prefecture: "北海道"
 category: "心霊スポット"
 danger: 4
@@ -11,7 +12,6 @@ cover: "https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/ch
 youtube: "https://m.youtube.com/watch?v=Py_GFWwuyXU&pp=ygUQ5Zyw55CD5bKsIOW_g-mcig%3D%3D"
 summary: "北海道室蘭市、絵鞆半島にある断崖の景勝地。夜に誰も触れていない鐘が鳴る、崖の向こうに人影が見えるといった噂が語られているが、事実として確認されたものではない。"
 mapQuery: "地球岬 北海道"
-updatedAt: "2026-12-29T19:23:33+09:00"
 ---
 
 北海道室蘭市、絵鞆半島の最南端。
@@ -30,6 +30,7 @@ updatedAt: "2026-12-29T19:23:33+09:00"
 
 - [概要](#概要)
 - [基本情報](#基本情報)
+- [場所・アクセス](#場所アクセス)
 - [なぜ心霊スポットになったのか](#なぜ心霊スポットになったのか)
 - [心霊現象の噂](#心霊現象の噂)
 - [体験談](#体験談)
