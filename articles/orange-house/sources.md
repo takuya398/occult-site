@@ -1,4 +1,3 @@
-- [ウワサの心霊話「オレンジハウス」](https://sinreikousatu.jp/orange-house-rumoured-ghost-stories/)
 - [廃墟サイトDeparture「オレンジハウス」](https://www.departure-ruins.com/orangehouse/)
 - [怪異資料館「千葉の心霊スポット『オレンジハウス』」](https://kaii-shiryoukan.com/post-8510/)
 - [幽現地「オレンジハウス」](https://yugenchi.com/ghost-spot/chiba/orange-house-ruins/)
