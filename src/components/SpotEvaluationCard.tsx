@@ -20,7 +20,7 @@ export default function SpotEvaluationCard({ evaluation }: { evaluation: SpotEva
           </div>
           <div>
             <dt className="text-zinc-500">確認対象</dt>
-            <dd className="mt-1 break-words leading-relaxed">{evaluation.factBasis}</dd>
+            <dd className="mt-1 leading-relaxed [overflow-wrap:anywhere]">{evaluation.factBasis}</dd>
           </div>
           <div>
             <dt className="text-zinc-500">怪異の伝わり方</dt>
