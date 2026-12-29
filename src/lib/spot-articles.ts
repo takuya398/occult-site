@@ -266,6 +266,11 @@ const buildSpotEntry = async (slug: string): Promise<SpotEntry | null> => {
   }
 
   const { frontmatter, body } = parseFrontmatter(raw);
+  // 非公開: 原稿は残し、ページ・一覧・検索・ランキング・関連記事・sitemap のすべてから外す
+  if (frontmatter.unpublishedAt !== undefined) {
+    return null;
+  }
+
   const titleFromFrontmatter = normalizeString(frontmatter.title);
   const contentTitle = extractTitleFromContent(body);
   const title = titleFromFrontmatter || contentTitle || slug;
