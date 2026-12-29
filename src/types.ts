@@ -57,11 +57,32 @@ export type GeoInfo = {
   area?: string;
 };
 
+export type FactLevel = "official" | "reported" | "secondary" | "unverified";
+export type PhenomenonTag = "named" | "rumor" | "denied" | "fiction";
+
+/** origin は元の証言を表す任意の識別子。転載には同じ値を付ける。 */
+export type Testimony = {
+  speaker: string;
+  publisher: string;
+  url: string;
+  origin?: string;
+};
+
+export type SpotEvaluation = {
+  factLevel: FactLevel;
+  factBasis: string;
+  phenomenonTags: PhenomenonTag[];
+  evaluatedAt: string;
+  testimonies: Testimony[];
+  independentTestimonyCount: number;
+};
+
 export type SpotEntry = BaseEntry & {
   category: "spots";
   pref?: string;
   type?: string;
   credibility?: "S" | "A" | "B" | "C" | "D";
+  evaluation?: SpotEvaluation;
   danger?: 1 | 2 | 3 | 4 | 5;
   source?: SourceItem[];
   caution?: string[];
