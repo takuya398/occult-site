@@ -21,6 +21,12 @@ const nextConfig: NextConfig = {
         destination: "https://occultpedia.jp/:path*",
         permanent: true,
       },
+      // 重複していた常紋トンネルの記事を統合した(2026-12-29)
+      {
+        source: "/spots/jommon-tunnel",
+        destination: "/spots/jomon-tunnel",
+        permanent: true,
+      },
       {
         source: "/uma",
         destination: "/entities",

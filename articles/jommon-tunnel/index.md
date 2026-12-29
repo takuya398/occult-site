@@ -1,4 +1,6 @@
 ---
+unpublishedAt: "2026-12-29"
+unpublishedReason: "重複記事のため /spots/jomon-tunnel へ統合。原稿は保存。"
 title: "【心霊】常紋トンネル｜工事で100人以上が死んだ北海道の鉄道トンネルの真相"
 prefecture: "北海道"
 date: "2026-03-07"
