@@ -1,7 +1,7 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { countIndependentTestimonies, parseSpotEvaluation } from "../src/lib/spot-evaluation";
-import { getSpotEntriesFromArticles, getSpotEvaluationIssues } from "../src/lib/spot-articles";
+import { getSpotEntriesFromArticles, getSpotEntryBySlug, getSpotEvaluationIssues } from "../src/lib/spot-articles";
 
 const official = [{ title: "市", url: "https://example.com/", checkedAt: "2026-12-29", category: "公的資料" }];
 const base = { factLevel: "official", factBasis: "橋の完成年", phenomenonTags: ["rumor"], evaluatedAt: "2026-12-29" };
@@ -57,7 +57,13 @@ test("証言は1件で該当し、転載は1件と数える", () => {
 
 test("現在の全記事は評価なしのまま正常に読める", async () => {
   const spots = await getSpotEntriesFromArticles();
-  assert.ok(spots.length >= 148);
+  assert.ok(spots.length >= 140);
   assert.equal(spots.filter((s) => s.evaluation).length, 0);
   assert.deepEqual(await getSpotEvaluationIssues(), []);
+});
+
+test("非公開の記事は一覧にも個別取得にも出ない", async () => {
+  const spots = await getSpotEntriesFromArticles();
+  assert.ok(!spots.some((s) => s.slug === "kyu-sobu-hospital"));
+  assert.equal(await getSpotEntryBySlug("kyu-sobu-hospital"), null);
 });
