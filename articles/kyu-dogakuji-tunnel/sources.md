@@ -1,5 +1,4 @@
-- [オカルトラベル「首吊り自殺をした男性の霊が出る 旧童学寺（石井）トンネル」](https://occultravel.com/archives/959)
-- [ウワサの心霊話「旧童学寺トンネル（石井トンネル）」](https://sinreikousatu.jp/former-dogakuji-tunnel-ishii-tunnel-rumored-ghost-stories/)
-- [怪異資料館「完全封鎖された廃トンネル 旧童学寺トンネル」](https://kaii-shiryoukan.com/post-1748/)
-- [SHIORI「旧童学寺トンネル」](https://shiori-tabi.jp/spots/21502)
-- [全国心霊スポット調査「旧童学寺トンネル」](https://shin-kichi.com/kyudougakujitonneru/)
+# kyu-dogakuji-tunnel 出典
+
+- [Wikipedia「石井町」沿革](https://ja.wikipedia.org/wiki/%E7%9F%B3%E4%BA%95%E7%94%BA) | 確認日: 2026-12-29 | 区分: Web資料 | 裏付け: トンネルの完成、新トンネル開通、閉鎖の時期
+- [オカルトトラベル「旧童学寺トンネル」](https://occultravel.com/archives/959) | 確認日: 2026-12-29 | 区分: Web資料 | 裏付け: 閉鎖と、噂の裏付けを確認できないこと

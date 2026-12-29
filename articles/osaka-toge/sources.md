@@ -1,5 +1,4 @@
-- [全国心霊スポット調査「大坂峠」](https://shin-kichi.com/oosakatouge/)
-- [心霊スポット畏怖「大坂峠」](https://haunted-place.info/2653.html)
-- [日本の心霊スポット大全集「徳島県 大坂峠」](https://shinrei-spot.info/?p=3977)
-- [ワンジャ「徳島の心霊スポット25選」](https://wonja.jp/tokushima-shinrei/)
-- [関東心霊スポット大図鑑「大坂峠」](http://shinrei-spot.com/oosakatouge.html)
+# osaka-toge 出典
+
+- [歴史の道百選データベース「讃岐街道―大坂峠越」](https://hosp.jp/historic-roads/s/62.html) | 確認日: 2026-12-29 | 区分: Web資料 | 裏付け: 峠道の歴史、石畳、番所跡
+- [コトバンク「大坂峠」](https://kotobank.jp/word/%E5%A4%A7%E5%9D%82%E5%B3%A0-39203) | 確認日: 2026-12-29 | 区分: 書籍・文献 | 裏付け: 義経の伝承と別経路の説
