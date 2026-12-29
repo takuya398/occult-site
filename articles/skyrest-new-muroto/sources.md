@@ -1,5 +1,2 @@
-- [廃墟写真ブログ Ruin's Cat「スカイレスト ニュー室戸」](https://ruins-cat.com/blog-entry-290.html)
-- [ANIREISHA「絶景心霊廃墟 スカイレストニュー室戸」](https://ameblo.jp/prettycurer/entry-12878803940.html)
-- [オカルトラベル「室戸岬のそばに佇む奇妙な廃墟 スカイレストニュー室戸」](https://occultravel.com/archives/999)
-- [怪異資料館「廃墟に潜む恐怖 スカイレストニュー室戸」](https://kaii-shiryoukan.com/5956/)
-- [こわむし「失くしたピアス」](https://kowamushi-lily.com/kowai/shinrei-spot/nakusitapiasu/)
+- [ruins.photo「スカイレストニュー室戸」](https://ruinsphoto.com/ruins-photo/kochi/skyrest_newmuroto.html) | 確認日: 2026-12-29 | 区分: Web資料 | 裏付け: 1978年の閉業と建物の構造
+- [オカルトトラベル「スカイレストニュー室戸の心霊噂」](https://occultravel.com/archives/999) | 確認日: 2026-12-29 | 区分: Web資料 | 裏付け: 観光資料の記載、映像作品、事件を裏付けられないこと

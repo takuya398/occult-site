@@ -1,5 +1,1 @@
-- [Wikipedia「杉沢村伝説」](https://ja.wikipedia.org/wiki/%E6%9D%89%E6%B2%A2%E6%9D%91%E4%BC%9D%E8%AA%AC)
-- [webムー「杉沢村の謎 地図から消された村を語り継ぐ怪奇譚のリアル」朝里樹](https://web-mu.jp/history/14905/)
-- [webムー「実在する？しない？怖い村伝説の元ネタを辿ってみたら」朝里樹](https://web-mu.jp/history/7872/)
-- [pixiv百科事典「杉沢村」](https://dic.pixiv.net/a/%E6%9D%89%E6%B2%A2%E6%9D%91)
-- [青森大冒険「青森の杉沢村グーグルマップ現在の場所」](https://aomori-daibouken.com/4934)
+- [Wikipedia「杉沢村伝説」](https://ja.wikipedia.org/wiki/%E6%9D%89%E6%B2%A2%E6%9D%91%E4%BC%9D%E8%AA%AC) | 確認日: 2026-12-29 | 区分: Web資料 | 裏付け: 伝説の内容、広まった経緯、由来の説

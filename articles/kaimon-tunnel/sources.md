@@ -1,5 +1,1 @@
-- [けものたび「鹿児島最恐の心霊スポット 開聞トンネル」](https://kemonotabi.com/kaimon-tunnel/)
-- [オカルトラベル「天井の穴からこちらを覗き込む女性の霊が出る 開聞トンネル」](https://occultravel.com/archives/2215/)
-- [心霊スポット恐怖体験談「鹿児島県 開聞トンネル」](https://shinrei-spot.info/?p=105)
-- [謎めいた恐怖の心霊スポット「開聞トンネルを歩く 鹿児島」](https://tabi-and-everyday.com/archives/15967)
-- [Yahoo!知恵袋「鹿児島県の開聞トンネルの心霊体験」](https://detail.chiebukuro.yahoo.co.jp/qa/question_detail/q11164975136)
+- [休暇村指宿 スタッフブログ「開聞トンネルを通ってみた」](https://www.qkamura.or.jp/ibusuki/blog/detail?id=108558) | 確認日: 2026-12-29 | 区分: Web資料 | 裏付け: 建設年、全長、照明がないこと、建設の目的

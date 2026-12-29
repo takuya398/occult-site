@@ -11,7 +11,6 @@ tags: ["廃病院","心霊スポット"]
 cover: "https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/shinai-hospital/cover.jpg"
 youtube: "https://www.youtube.com/watch?v=M3W1tKdvRMU"
 summary: "熊本市北区植木町の高台にあるとされる、通称「信愛病院」の廃墟。1970年頃からの未完成の建物と紹介されており、病院として開業した事実は確認できていない。語られる噂と注意点を紹介する。"
-mapQuery: "熊本市北区植木町"
 ---
 
 「信愛病院」と呼ばれる建物は、病院として使われたかどうかが分かっていません。
@@ -35,8 +34,6 @@ mapQuery: "熊本市北区植木町"
 | ジャンル | 未完成とされる建物の廃墟 |
 | 危険度 | 3 |
 | 信憑性 | C |
-
-{{MAP}}
 
 ---
 
