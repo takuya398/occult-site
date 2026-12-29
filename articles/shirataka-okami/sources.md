@@ -1,7 +1,4 @@
 # 白高大神 出典
 
-- [日本珍スポット100景「心霊スポットの噂より知ってほしい、ある巫女の話 白高大神【奈良】」](https://bqspot.com/kansai/nara/609)
-- [オカルトラベル「奈良県最恐の心霊スポット！？白高大神。【奈良県】」](https://occultravel.com/archives/757)
-- [全国怪奇現象ファイル「白高大神」](https://shinreispot.com/shirataka-okami/)
-- [フォートラベル「白高大神（奈良県奈良市）」](https://4travel.jp/travelogue/11845179)
-- [怪異資料館「少女が霊に憑りつかれた噂の廃神社 白高大神」](https://kaii-shiryoukan.com/post-8426/)
+- [webムー(松原タニシの連載)](https://web-mu.jp/column/2251) | 確認日: 2026-12-29 | 区分: Web資料 | 裏付け: 中井シゲノの経歴、玉姫教会と行場、死後の経緯
+- [陽だまり(訪問記)](https://hidamari1009.blog.fc2.com/blog-entry-3182.html) | 確認日: 2026-12-29 | 区分: 体験談・伝承 | 裏付け: 親族による管理、瀧川神社との違い

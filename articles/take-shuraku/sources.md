@@ -1,6 +1,4 @@
-[昭和オカルト奇譚 note「ホラーゲーム『SIREN』の羽生蛇村のモデルになった埼玉県の『岳集落』現地リポート編」](https://note.com/showaoccult/n/n59420cc5c4dc)
-[お写んぽ「実録！ゾッとする羽生蛇村の怪！SIRENのモデル秩父の廃村『岳集落』に行ってきた」](https://oshanpo.com/saitama-hanyuda/)
-[ゾゾゾ「シリーズ・心霊スポット 岳集落」](https://zozozo.jp/spot/spot-3)
-[一人旅研究会「秩父山奥の廃村、嶽集落跡を散歩！」](https://hitoritabikenkyu.com/takesyuraku/)
-[廃墟検索地図「岳集落（嶽集落、秩父市）」](https://haikyo.info/s/1901.html)
-[ジャンクブログ ガブガブ「SIREN_羽生蛇村のモデル 廃村『岳集落』埼玉県秩父市」](https://www.gabgab.site/)
+- [文春の取材記事(幕ノ内弁当掲載)](https://makunouchibento.com/archives/61037) | 確認日: 2026-12-29 | 区分: 報道資料 | 裏付け: 2013年の放火、神社の共同管理、地元の負担、製作者が訪れたという証言
+- [昭和オカルト奇譚 現地リポート](https://note.com/showaoccult/n/n59420cc5c4dc) | 確認日: 2026-12-29 | 区分: Web資料 | 裏付け: SIRENのモデル説、1972年のダム着工と移転とする記述
+- [一人旅研究会](https://hitoritabikenkyu.com/takesyuraku/) | 確認日: 2026-12-29 | 区分: Web資料 | 裏付け: 家屋と蔵の状況、神社が管理されていること
+- [お写んぽ](https://oshanpo.com/saitama-hanyuda/) | 確認日: 2026-12-29 | 区分: 体験談・伝承 | 裏付け: 地蔵をめぐる掲示と湯気の体験
