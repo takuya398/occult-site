@@ -1,5 +1,6 @@
 import ArticleIndex from "@/components/ArticleIndex";
 import { pageMetadata } from "@/lib/seo";
+import { listLegends } from "@/lib/list-data";
 import { loadLegends } from "@/loaders";
 import { Suspense } from "react";
 import LegendsClient from "./LegendsClient";
@@ -27,7 +28,7 @@ export default async function LegendsPage() {
           </div>
         }
       >
-        <LegendsClient commentCounts={commentCounts} />
+        <LegendsClient legends={listLegends()} commentCounts={commentCounts} />
       </Suspense>
       <ArticleIndex groups={groups} />
     </>
