@@ -10,7 +10,11 @@ tags: ["大阪","廃屋","旅館","心霊スポット"]
 cover: "https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/hototogisu-ryokan/cover.jpg"
 youtube: "https://www.youtube.com/watch?v=H_WAQVsbv-M"
 summary: "大阪府阪南市の山中渓にあった温泉旅館の廃墟。2025年4月に火災があり、不審火の可能性が調べられた。管理者がいる物件で、立ち入りは禁止。心霊の噂に裏付けはない。"
-updatedAt: "2026-12-29T18:51:29+09:00"
+updatedAt: "2026-12-29T19:50:00+09:00"
+factLevel: "reported"
+factBasis: "新聞報道で、2025年4月に建物で火災があったことを確認した。怪異の裏付けではない。"
+phenomenonTags: ["rumor"]
+evaluatedAt: "2026-12-29"
 ---
 
 大阪府阪南市の山中渓（やまなかだに）に、かつて温泉旅館だった「ほととぎす」の建物がある。心霊スポットとして紹介されてきたが、**立ち入りは禁止**されている。2025年には火災も起きた。

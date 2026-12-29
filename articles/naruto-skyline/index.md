@@ -10,7 +10,11 @@ tags: ["廃屋","ホテル","心霊スポット"]
 cover: "https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/naruto-skyline/cover.jpg"
 youtube: "https://www.youtube.com/watch?v=EqlBs6s4Mmw"
 summary: "徳島県鳴門市の旧鳴門スカイライン沿いに残る廃ホテル。心霊映像作品で知られるようになったが、事件や事故の裏付けは確認できていない。崩落の危険があり立ち入らないこと。"
-updatedAt: "2026-12-29T18:51:00+09:00"
+updatedAt: "2026-12-29T19:50:00+09:00"
+factLevel: "secondary"
+factBasis: "廃墟の紹介サイトで、閉業した宿泊施設が心霊映像作品で取り上げられたことを確認した。怪異の裏付けではない。"
+phenomenonTags: ["rumor"]
+evaluatedAt: "2026-12-29"
 ---
 
 徳島県鳴門市の旧鳴門スカイライン沿いに、閉業した「ホテルニュー鳴門」の建物がある。心霊スポットとして紹介されてきたが、噂の多くは裏付けがない。

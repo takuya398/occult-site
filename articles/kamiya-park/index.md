@@ -2,7 +2,6 @@
 title: "【心霊】北区立神谷公園｜空襲犠牲者の慰霊碑が残る公園"
 slug: "kamiya-park"
 date: "2026-03-29"
-updatedAt: "2026-12-29T17:36:00+09:00"
 prefecture: "東京都"
 category: "心霊スポット"
 danger: 2
@@ -12,6 +11,11 @@ cover: "https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/ka
 youtube: "https://www.youtube.com/shorts/WFrWDXDVwWQ"
 summary: "東京都北区神谷の区立公園。大東亜戦争犠牲者慰霊記念碑が建ち、空襲で亡くなった住民が仮埋葬された場所と紹介されている。心霊の噂もあるが、確認されたものではない。"
 mapQuery: "北区立神谷公園 東京都"
+updatedAt: "2026-12-29T19:50:00+09:00"
+factLevel: "official"
+factBasis: "総務省の公表で、北区域の空襲による死者数を確認した。公園への仮埋葬を確認したものではない。怪異の裏付けではない。"
+phenomenonTags: ["rumor"]
+evaluatedAt: "2026-12-29"
 ---
 
 東京都北区神谷の住宅街にある神谷公園。子どもたちが遊ぶ公園の一角に、戦争の犠牲者を悼む碑があります。

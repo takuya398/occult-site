@@ -2,7 +2,6 @@
 title: "【千葉県の心霊スポット】ホテル活魚｜2004年の殺人事件の現場となった廃墟"
 slug: "hotel-katsugyo"
 date: "2026-03-23"
-updatedAt: "2026-12-29T19:20:00+09:00"
 prefecture: "千葉県"
 category: "心霊スポット"
 danger: 5
@@ -10,6 +9,11 @@ credibility: "S"
 tags: ["心霊スポット","廃墟","ホテル","千葉","事件"]
 cover: "https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/hotel-katsugyo/cover.jpg"
 summary: "千葉県東金市の廃ホテル跡。2004年12月に起きた女子高生殺害事件で、遺体が遺棄された現場として知られる。心霊の噂も語られるが、事実として確認されたものではない。立ち入りはしないこと。"
+updatedAt: "2026-12-29T19:50:00+09:00"
+factLevel: "secondary"
+factBasis: "Web上の資料で、2004年の事件でこの廃墟が遺棄現場とされていることを確認した。怪異の裏付けではない。"
+phenomenonTags: ["rumor"]
+evaluatedAt: "2026-12-29"
 ---
 
 千葉県東金市の廃墟、通称「ホテル活魚」。

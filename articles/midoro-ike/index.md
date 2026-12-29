@@ -11,7 +11,11 @@ cover: "https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/mi
 youtube: "https://www.youtube.com/watch?v=lcIbDq2ocu4"
 summary: "京都市北区の深泥池は、タクシー怪談の舞台として知られる一方、氷河期以来の動植物が生きる国の天然記念物。怪談と事実を分けて紹介する。生きものの採取は禁じられている。"
 mapQuery: "京都府京都市北区上賀茂 深泥池"
-updatedAt: "2026-12-29T18:51:00+09:00"
+updatedAt: "2026-12-29T19:50:00+09:00"
+factLevel: "official"
+factBasis: "京都市の公表で、深泥池の生物群集が国の天然記念物であることを確認した。怪異の裏付けではない。"
+phenomenonTags: ["rumor"]
+evaluatedAt: "2026-12-29"
 ---
 
 京都市北区の深泥池（みどろがいけ）は、「後部座席の女性が消える」タクシー怪談で知られる。一方で、池の生物群集は国の天然記念物に指定されている。

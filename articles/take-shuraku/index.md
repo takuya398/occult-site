@@ -10,7 +10,11 @@ tags: ["廃屋", "廃村"]
 cover: "https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/take-shuraku/cover.jpg"
 youtube: "https://www.youtube.com/watch?v=BfU1UjlFaD4"
 summary: "埼玉県秩父市浦山地区の無人となった集落。ホラーゲーム『SIREN』の羽生蛇村のモデルと噂される。2013年には放火による火災があり、周辺には今も人が暮らす。現地への立ち入りはおすすめしない。"
-updatedAt: "2026-12-29T18:50:12+09:00"
+updatedAt: "2026-12-29T19:50:00+09:00"
+factLevel: "secondary"
+factBasis: "地域の情報サイトで、無人となった集落で2013年に放火があったことを確認した。怪異の裏付けではない。"
+phenomenonTags: ["rumor"]
+evaluatedAt: "2026-12-29"
 ---
 
 埼玉県秩父市の浦山地区には、住む人がいなくなった集落がある。嶽集落（岳集落、たけしゅうらく）。ホラーゲーム『SIREN』の舞台「羽生蛇村」のモデルと噂され、肝試しの訪問者が続いてきた。

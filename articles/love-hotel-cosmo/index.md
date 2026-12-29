@@ -10,7 +10,11 @@ tags: ["北海道","廃墟","廃ホテル","心霊スポット","心霊写真"]
 cover: "https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/love-hotel-cosmo/cover.jpg"
 youtube: "https://www.youtube.com/watch?v=H9V-KXPmieg"
 summary: "北海道音更町の廃ホテル跡。特徴的だったスペースシャトル型の客室は撤去されたと記録されている。心霊の噂に裏付けはなく、無断で立ち入らないこと。"
-updatedAt: "2026-12-29T18:51:29+09:00"
+updatedAt: "2026-12-29T19:50:00+09:00"
+factLevel: "secondary"
+factBasis: "廃墟の紹介サイトで、廃業後にシャトル型の客室棟が解体されたことを確認した。怪異の裏付けではない。"
+phenomenonTags: ["rumor"]
+evaluatedAt: "2026-12-29"
 ---
 
 北海道音更町の「ラブホテルコスモ」として知られる廃ホテル跡。正式名称は「ホテル レンタル コスモ」とされる。スペースシャトルのような形の客室で有名になった。

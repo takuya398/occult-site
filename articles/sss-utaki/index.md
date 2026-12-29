@@ -10,7 +10,11 @@ tags: ["禁足地","自然","心霊スポット"]
 cover: "https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/sss-utaki/cover.jpg"
 youtube: "https://www.youtube.com/watch?v=870LU90Iilk"
 summary: "沖縄県恩納村の通称「SSS」は、琉球王府の地誌に記された御嶽「アフシマノ嶽」と結び付けて語られる心霊スポット。噂は裏付けがない。信仰の場のため、肝試しでの立ち入りはしないこと。"
-updatedAt: "2026-12-29T18:50:40+09:00"
+updatedAt: "2026-12-29T19:50:00+09:00"
+factLevel: "secondary"
+factBasis: "個人の紹介記事で、結び付けられる御嶽が地誌に記された信仰の場であることを確認した。怪異の裏付けではない。"
+phenomenonTags: ["rumor"]
+evaluatedAt: "2026-12-29"
 ---
 
 沖縄県恩納村の「SSS（スリーエス）」は、心霊スポットのランキングで名前が挙がる通称だ。結び付けて語られる「アフシマノ嶽」は、地域の御嶽（うたき）、つまり祈りの場である。

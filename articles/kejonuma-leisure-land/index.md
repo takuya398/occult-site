@@ -10,7 +10,11 @@ tags: ["廃屋","廃遊園地","公園","心霊スポット"]
 cover: "https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/kejonuma-leisure-land/cover.jpg"
 youtube: "https://www.youtube.com/watch?v=eQbY4r94d6Q"
 summary: "宮城県大崎市の化女沼レジャーランドは1979年開園、2001年閉園の遊園地跡。所有者は心霊スポット扱いに迷惑していると伝えられる。私有地のため立ち入らないこと。"
-updatedAt: "2026-12-29T18:51:29+09:00"
+updatedAt: "2026-12-29T19:50:00+09:00"
+factLevel: "reported"
+factBasis: "出版社の記事で、2001年に閉園した遊園地の跡であることを確認した。怪異の裏付けではない。"
+phenomenonTags: ["rumor", "denied"]
+evaluatedAt: "2026-12-29"
 ---
 
 宮城県大崎市の化女沼（けじょぬま）のほとりに、観覧車などの遊具が残る遊園地跡がある。「化女沼レジャーランド」。心霊スポットと紹介されることがあるが、地元で心霊の話はされていないという証言もある。

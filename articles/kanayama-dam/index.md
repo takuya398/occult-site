@@ -2,7 +2,6 @@
 title: "【千葉県の心霊スポット】金山ダム｜鴨川の山あいの農業用ダムと、素掘りトンネルの怪談"
 slug: "kanayama-dam"
 date: "2026-05-19"
-updatedAt: "2026-12-29"
 prefecture: "千葉県"
 category: "心霊スポット"
 danger: 2
@@ -12,6 +11,11 @@ cover: "https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/ka
 youtube: "https://www.youtube.com/watch?v=njOz9BJvgfI"
 summary: "千葉県鴨川市の金山ダムは、昭和41年度に建設された農業用ダム。周辺のトンネルとともに、赤い女や泣き声の噂が心霊スポットとして語られる。噂に裏付けはない。"
 mapQuery: "千葉県鴨川市打墨 金山ダム"
+updatedAt: "2026-12-29T19:50:00+09:00"
+factLevel: "official"
+factBasis: "千葉県の公表で、金山ダムの建設年度と農業用ダムであることを確認した。怪異の裏付けではない。"
+phenomenonTags: ["rumor"]
+evaluatedAt: "2026-12-29"
 ---
 
 房総の山あいにある金山ダムは、地域の農業を支える施設です。夜の怪談が語られる場所としても知られます。

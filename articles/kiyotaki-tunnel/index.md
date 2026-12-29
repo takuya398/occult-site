@@ -2,7 +2,6 @@
 title: "【京都府の心霊スポット】清滝トンネル｜「青信号で入ると招かれる」という噂があるトンネル"
 slug: "kiyotaki-tunnel"
 date: "2026-06-09"
-updatedAt: "2026-12-29T15:45:00+09:00"
 prefecture: "京都府"
 category: "心霊スポット"
 danger: 3
@@ -12,6 +11,11 @@ cover: "https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/ki
 youtube: "https://www.youtube.com/watch?v=FGHVlRUbfVQ"
 summary: "京都市右京区にある、廃線になった鉄道のトンネルを転用した道路トンネル。「到着時に信号が青だと霊に招かれている」「車に人が落ちてくる」などの噂が語られている。噂は事実として確認されたものではない。"
 mapQuery: "京都府京都市右京区嵯峨清滝 清滝トンネル 府道137号線"
+updatedAt: "2026-12-29T19:50:00+09:00"
+factLevel: "secondary"
+factBasis: "Webメディアの記事で、廃線になった鉄道のトンネルを転用した道路であることを確認した。怪異の裏付けではない。"
+phenomenonTags: ["rumor"]
+evaluatedAt: "2026-12-29"
 ---
 
 京都市右京区の清滝トンネル。
