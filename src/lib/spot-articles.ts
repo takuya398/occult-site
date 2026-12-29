@@ -4,6 +4,7 @@ import { execSync } from "child_process";
 import path from "path";
 import type { SpotEntry, FaqItem } from "@/types";
 import { loadSources } from "./sources";
+import { parseDangerAssessment } from "./danger";
 import { parseSpotEvaluation } from "./spot-evaluation";
 
 type Frontmatter = Record<string, unknown>;
@@ -382,7 +383,7 @@ export const getSpotEntryBySlug = async (slug: string) => {
   return entry ?? null;
 };
 
-/** 2軸評価の検証エラー(記事ごと)。評価項目のない記事は対象外。 */
+/** 2軸評価と危険度評価の検証エラー(記事ごと)。評価項目のない記事は対象外。 */
 export const getSpotEvaluationIssues = async (): Promise<string[]> => {
   const entries = await fs.readdir(ARTICLES_DIR, { withFileTypes: true });
   const issues: string[] = [];
@@ -396,7 +397,11 @@ export const getSpotEvaluationIssues = async (): Promise<string[]> => {
     }
     const { frontmatter } = parseFrontmatter(raw);
     const source = await readSources(entry.name);
-    for (const error of parseSpotEvaluation(frontmatter, source ?? []).errors) {
+    const errors = [
+      ...parseSpotEvaluation(frontmatter, source ?? []).errors,
+      ...parseDangerAssessment(frontmatter, source ?? []).errors,
+    ];
+    for (const error of errors) {
       issues.push(`spots(${entry.name}) ${error}`);
     }
   }

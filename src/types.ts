@@ -77,6 +77,22 @@ export type SpotEvaluation = {
   independentTestimonyCount: number;
 };
 
+/** 現地の物理的な危険だけを表す。判断できる情報が足りないときは unrated。 */
+export type DangerLevel = 1 | 2 | 3 | 4 | 5 | "unrated";
+export type DangerHazard = "collapse" | "fall" | "water" | "traffic" | "wildlife" | "disaster" | "other";
+/** 立入りの可否は危険度とは別に持つ(複数可) */
+export type AccessStatus = "public" | "conditional" | "private" | "no_entry" | "unknown" | "demolished" | "closed";
+
+export type DangerAssessment = {
+  level: DangerLevel;
+  hazards: DangerHazard[];
+  reason?: string;
+  /** 評価の対象区域。立入禁止区域の内部を評価した場合は必須 */
+  area?: string;
+  accessStatus: AccessStatus[];
+  evaluatedAt: string;
+};
+
 export type SpotEntry = BaseEntry & {
   category: "spots";
   pref?: string;
