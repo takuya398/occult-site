@@ -2,13 +2,13 @@
 title: "【心霊】七里殺人の森｜幕末の大量死亡の記憶が残る埼玉の雑木林の異変"
 slug: "nanasato-satsujin-no-mori"
 date: "2026-03-23"
+updatedAt: "2026-12-29T15:34:00+09:00"
 prefecture: "埼玉県"
 category: "心霊スポット"
 danger: 2
 credibility: "C"
 tags: ["心霊スポット","森","神社","事件","埼玉"]
 cover: "https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/nanasato-satsujin-no-mori/cover.jpg"
-youtube: "https://www.youtube.com/watch?v=CuR170p7OFY"
 summary: "埼玉県さいたま市見沼区の雑木林に鎮座する三崎稲荷大明神の祠が心霊スポットの核。息子が父の首をナタで切断し発狂自殺したという噂に由来する「殺人の森」の名を持ち、首なしの父の霊の目撃や鳥居を越えた瞬間の異常な寒気など怪異が語られる埼玉の心霊スポット。"
 mapQuery: "七里殺人の森 埼玉県"
 ---
@@ -31,7 +31,6 @@ mapQuery: "七里殺人の森 埼玉県"
 - [体験談](#体験談)
 - [危険性と注意点](#危険性と注意点)
 - [まとめ](#まとめ)
-- [動画](#動画)
 - [FAQ](#faq)
 
 ---
@@ -186,12 +185,6 @@ mapQuery: "七里殺人の森 埼玉県"
 記録にない事件が、なぜこれほど具体的に語られ続けるのか。
 
 見沼という沼地の記憶が染み込んだこの土地が、何か別のものを呼び寄せているのかもしれない。
-
----
-
-## 動画
-
-{{VIDEO}}
 
 ---
 

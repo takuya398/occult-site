@@ -2,14 +2,13 @@
 title: "【福井県の心霊スポット】東尋坊｜名前の由来の伝説と断崖で語られる噂"
 slug: "tojinbo"
 date: "2026-04-12"
-updatedAt: "2026-12-29T15:45:00+09:00"
+updatedAt: "2026-12-29T15:34:00+09:00"
 prefecture: "福井県"
 category: "心霊スポット"
 danger: 4
 credibility: "C"
 tags: ["福井","海","心霊スポット"]
 cover: "https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/tojinbo/cover.jpg"
-youtube: "https://m.youtube.com/watch?v=-oll27UcIuI&pp=ygUQ5p2x5bCL5Z2KIOW_g-mcig%3D%3D"
 summary: "福井県坂井市の日本海に面した断崖で、国の天然記念物・名勝。僧の東尋坊が突き落とされたという名前の由来の伝説や、心霊写真などの噂が語られている。噂は事実として確認されたものではない。"
 mapQuery: "東尋坊 福井県"
 ---
@@ -30,7 +29,6 @@ mapQuery: "東尋坊 福井県"
 - [体験談](#体験談)
 - [危険性と注意点](#危険性と注意点)
 - [まとめ](#まとめ)
-- [動画](#動画)
 - [FAQ](#faq)
 
 ---
@@ -121,12 +119,6 @@ mapQuery: "東尋坊 福井県"
 ## まとめ
 
 東尋坊は、貴重な地質を持つ景勝地だ。名前の由来の伝説や心霊の噂が語られているが、事実として確認されたものではない。
-
----
-
-## 動画
-
-{{VIDEO}}
 
 ---
 

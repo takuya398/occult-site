@@ -2,14 +2,13 @@
 title: "【東京都の心霊スポット】旧小峰トンネル｜八王子とあきる野の境に残る旧道トンネルの噂"
 slug: "kyu-komine-tunnel"
 date: "2026-04-05"
-updatedAt: "2026-12-29T15:45:00+09:00"
+updatedAt: "2026-12-29T15:34:00+09:00"
 prefecture: "東京都"
 category: "心霊スポット"
 danger: 3
 credibility: "C"
 tags: ["東京","トンネル","心霊スポット"]
 cover: "https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/kyu-komine-tunnel/cover.jpg"
-youtube: "https://www.youtube.com/watch?v=s3cBkyXLhzQ"
 summary: "東京都八王子市とあきる野市の境、小峰峠の旧道にあるトンネル。怪談師の語る体験などをきっかけに心霊スポットとして知られる。噂は事実として確認されたものではない。"
 mapQuery: "旧小峰トンネル 東京都"
 ---
@@ -30,7 +29,6 @@ mapQuery: "旧小峰トンネル 東京都"
 - [体験談](#体験談)
 - [危険性と注意点](#危険性と注意点)
 - [まとめ](#まとめ)
-- [動画](#動画)
 - [FAQ](#faq)
 
 ---
@@ -111,12 +109,6 @@ mapQuery: "旧小峰トンネル 東京都"
 ## まとめ
 
 旧小峰トンネルは、旧道の古いトンネルとして心霊の噂が語られる場所だ。確認できる情報は限られており、噂は事実として確認されたものではない。
-
----
-
-## 動画
-
-{{VIDEO}}
 
 ---
 
