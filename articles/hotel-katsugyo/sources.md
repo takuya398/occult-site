@@ -1,5 +1,4 @@
-- [廃墟写真ブログ Ruin's Cat「ホテル活魚（油井グランドホテル）」](https://ruins-cat.com/blog-entry-294.html)
-- [トカナ「関東最恐クラスの心霊スポット『ホテル活魚』にまつわる凄惨な事件」](https://tocana.jp/2024/05/post_265680_entry.html)
-- [都市伝説ドットネット「油井グランドホテル（活魚）で起きた悲惨な事件とは？」](https://toshi-densetsu.net/1258/)
-- [海外の怖い話「ホテル活魚とは？衝撃の歴史や5つの心霊現象」](https://www.kaikowa.com/hotel-katsugyo/)
-- [全国心霊スポット調査「ホテル活魚」](https://shin-kichi.com/hotelkatsugyo/)
+# ホテル活魚 出典
+
+- [TOCANA「ホテル活魚」にまつわる事件の記事](https://tocana.jp/2024/05/post_265680_entry.html) | 確認日: 2026-12-29 | 区分: Web資料 | 裏付け: 開業と業態の変遷、2004年の事件の概要、営業時代の噂が未確認であること
+- [全国心霊スポット調査「ホテル活魚」](https://shin-kichi.com/hotelkatsugyo/) | 確認日: 2026-12-29 | 区分: Web資料 | 裏付け: 事件の発生日と遺体の遺棄場所

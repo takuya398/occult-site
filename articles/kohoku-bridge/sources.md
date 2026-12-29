@@ -1,5 +1,4 @@
-- [霊視検証「江北橋（東京都）の真相」](https://www.gibo-kantei.com/story/c/c013/)
-- [ロケットニュース24「都内最強の心霊スポットと言われる橋に行ってみた」](https://rocketnews24.com/2017/01/17/849218/)
-- [note「散歩記録 心霊スポット？江北橋」](https://note.com/osanpoyoshida/n/n4cce728c3290)
-- [帝都を歩く「空襲の焼失区域だった南詰 江北橋」](https://teitowalk.blog.jp/archives/89818245.html)
-- [ブログ「王子のきつね」江北橋](https://blog.goo.ne.jp/kitsunekonkon/e/dd37c98607028ab9b3b42a02eef4ab3c)
+# 江北橋 出典
+
+- [Wikipedia「江北橋」](https://ja.wikipedia.org/wiki/%E6%B1%9F%E5%8C%97%E6%A9%8B) | 確認日: 2026-12-29 | 区分: Web資料 | 裏付け: 橋の諸元、高欄照明と設置理由
+- [note「散歩記録 心霊スポット？江北橋」](https://note.com/osanpoyoshida/n/n4cce728c3290) | 確認日: 2026-12-29 | 区分: 体験談・伝承 | 裏付け: 橋が曲がって見える、白い服の女の噂
