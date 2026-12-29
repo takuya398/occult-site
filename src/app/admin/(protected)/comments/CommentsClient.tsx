@@ -1,5 +1,6 @@
 "use client";
 
+import { formatMinuteJst } from "@/lib/dates";
 import { useState, useTransition } from "react";
 import { approveComment, deleteComment } from "./actions";
 
@@ -23,16 +24,6 @@ const ARTICLE_TYPE_LABEL: Record<string, string> = {
 
 function articleUrl(articleType: string, slug: string): string {
   return `/${articleType}/${slug}`;
-}
-
-function formatDate(iso: string): string {
-  return new Date(iso).toLocaleString("ja-JP", {
-    year: "numeric",
-    month: "2-digit",
-    day: "2-digit",
-    hour: "2-digit",
-    minute: "2-digit",
-  });
 }
 
 export default function CommentsClient({
@@ -112,7 +103,7 @@ export default function CommentsClient({
                   {comment.author_name}
                 </span>
                 <span className="text-xs text-zinc-400">
-                  {formatDate(comment.created_at)}
+                  {formatMinuteJst(comment.created_at)}
                 </span>
                 <a
                   href={articleUrl(comment.article_type, comment.slug)}

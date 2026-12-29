@@ -1,3 +1,4 @@
+import { toJstIso } from "@/lib/dates";
 import { JsonLd } from "@/components/JsonLd";
 import { DEFAULT_OG_IMAGE } from "@/lib/seo";
 import { type Metadata } from "next";
@@ -87,7 +88,7 @@ export default async function ExperienceDetailPage({ params }: Props) {
     "@context": "https://schema.org",
     "@type": "DiscussionForumPosting",
     headline: exp.title,
-    datePublished: exp.published_at ?? exp.created_at,
+    datePublished: toJstIso(exp.published_at ?? exp.created_at),
     author: { "@type": "Person", name: exp.display_name },
     text: exp.body.slice(0, 500),
     url: `https://occultpedia.jp${buildExperienceUrl(exp.story_no, exp.slug)}`,

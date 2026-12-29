@@ -1,3 +1,4 @@
+import { isRecordableDate } from "./lib/dates";
 import storiesData from "./data/json/stories.json";
 import umasData from "./data/json/uma.json";
 import entitiesData from "./data/json/entities.json";
@@ -23,10 +24,7 @@ const isNonEmptyString = (value: unknown): value is string =>
 
 const isValidDate = (value: unknown) => {
   if (!isNonEmptyString(value)) return false;
-  const isSimple = /^\d{4}-\d{2}-\d{2}$/.test(value);
-  const isIso = /^\d{4}-\d{2}-\d{2}T/.test(value);
-  if (!isSimple && !isIso) return false;
-  return !Number.isNaN(Date.parse(value));
+  return isRecordableDate(value);
 };
 
 const isImage = (value: unknown): value is ImageMedia => {
