@@ -1,4 +1,4 @@
-// 信憑性の2軸評価(第1段階)。型と読み取り・検証のみで、画面の表示や順位には使わない。
+// 信憑性の2軸評価(第1段階)。型と読み取り・検証。記事ページに表示するが、順位や検索には使わない。
 // 設計: occult-docs docs/plans/2026-12-29-credibility-two-axis-design.md
 import type { PhenomenonTag, SourceItem, SpotEvaluation, Testimony, FactLevel } from "@/types";
 import { todayInJapan } from "./sources";

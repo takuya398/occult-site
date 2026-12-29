@@ -13,6 +13,7 @@ import PrevNext from "@/components/article/PrevNext";
 import Related from "@/components/article/Related";
 import SpotToc from "@/components/article/SpotToc";
 import { Card } from "@/components/ui";
+import SpotEvaluationCard from "@/components/SpotEvaluationCard";
 import EmbedMedia from "@/components/EmbedMedia";
 import CommentSection from "@/components/comments/CommentSection";
 import SpotExperienceSection from "@/components/experiences/SpotExperienceSection";
@@ -349,6 +350,7 @@ export default async function SpotsDetailPage({
               )}
             </ul>
           </Card>
+          {spot.evaluation && <SpotEvaluationCard evaluation={spot.evaluation} />}
           <Card>
             <div className="prose prose-neutral max-w-none dark:prose-invert">
               <ReactMarkdown

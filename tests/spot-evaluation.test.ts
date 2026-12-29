@@ -1,6 +1,7 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { countIndependentTestimonies, parseSpotEvaluation } from "../src/lib/spot-evaluation";
+import { countIndependentTestimonies, FACT_LEVELS, parseSpotEvaluation, PHENOMENON_TAGS } from "../src/lib/spot-evaluation";
+import { FACT_LEVEL_LABELS, PHENOMENON_TAG_LABELS } from "../src/lib/spot-evaluation-labels";
 import { getSpotEntriesFromArticles, getSpotEntryBySlug, getSpotEvaluationIssues } from "../src/lib/spot-articles";
 
 const official = [{ title: "市", url: "https://example.com/", checkedAt: "2026-12-29", category: "公的資料" }];
@@ -68,4 +69,9 @@ test("非公開の記事は一覧にも個別取得にも出ない", async () =>
   const spots = await getSpotEntriesFromArticles();
   assert.ok(!spots.some((s) => s.slug === "kyu-sobu-hospital"));
   assert.equal(await getSpotEntryBySlug("kyu-sobu-hospital"), null);
+});
+
+test("表示ラベルはすべての確認度とタグにある", () => {
+  assert.deepEqual(Object.keys(FACT_LEVEL_LABELS), [...FACT_LEVELS]);
+  assert.deepEqual(Object.keys(PHENOMENON_TAG_LABELS), [...PHENOMENON_TAGS]);
 });
