@@ -1,6 +1,8 @@
 - [Wikipedia「全日空機雫石衝突事故」](https://ja.wikipedia.org/wiki/%E5%85%A8%E6%97%A5%E7%A9%BA%E6%A9%9F%E9%9B%AB%E7%9F%B3%E8%A1%9D%E7%AA%81%E4%BA%8B%E6%95%85)
 - [日本の心霊スポット大全集「岩手県 慰霊の森」](https://shinrei-spot.info/?p=292)
-- [恐怖の泉「慰霊の森(雫石)」](https://xn--u9jv84l7ea468b.com/spot/iwate1.html)
 - [全国怪奇現象ファイル「慰霊の森(雫石)」](https://shinreispot.com/ireinomori-shizukuishi/)
 - [WONDIA「慰霊の森の心霊写真/体験と怖い話」](https://wondia.net/ireinomori)
-- [ウワサの心霊話「雫石・慰霊の森」](https://sinreikousatu.jp/shizukuishi-memorial-forest-rumored-ghost-stories/)
+- [雫石町「森のしずく公園で献花・拝礼が行われました」](https://www.town.shizukuishi.iwate.jp/docs/2020073100023) | 確認日: 2026-12-29 | 区分: 公的資料 | 裏付け: 事故の概要、富士市の犠牲者数、公園の改称
+- [富士市「友好都市・岩手県雫石町」](https://www.city.fuji.shizuoka.jp/1005330000/p004868.html) | 確認日: 2026-12-29 | 区分: 公的資料 | 裏付け: 両市町の交流と友好都市提携
+- [森のしずく公園「施設概要」](https://shizukuisi.wixsite.com/mysite/blank-7) | 確認日: 2026-12-29 | 区分: Web資料 | 裏付け: 階段の段数と慰霊施設
+- [読売新聞「雫石事故55年 安全へ祈り」](https://www.yomiuri.co.jp/local/iwate/news/20260730-GYTNT00188) | 確認日: 2026-12-29 | 区分: 報道資料 | 裏付け: 2026年の献花・拝礼式

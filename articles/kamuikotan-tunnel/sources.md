@@ -5,3 +5,5 @@
 - [asatan「旭川の人が体験した心霊現象」](https://asatan.com/articles/2801)
 - [たびgo「神居古潭は旭川の心霊スポット！不気味なトンネルや起きた事故を紹介」](https://tabigo-media.net/asahikawa-spirit-spot/)
 - [うめじろうのええじゃないか！「北海道ヤバいエリア3選」](https://a-jyanaika.hatenablog.com/entry/2023/03/13/001300)
+- [北海道観光公式サイト HOKKAIDO LOVE!「神居古潭」](https://www.visit-hokkaido.jp/spot/detail_10230.html) | 確認日: 2026-12-29 | 区分: 公的資料 | 裏付け: 地名の意味、アイヌの聖地、景観
+- [乗りものニュース「森の中に現れる100年前の洒落た西洋風駅舎」](https://trafficnews.jp/post/122259) | 確認日: 2026-12-29 | 区分: 報道資料 | 裏付け: 駅の廃止、路線の付け替え、駅舎の復元
