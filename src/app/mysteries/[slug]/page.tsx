@@ -180,6 +180,11 @@ export default async function MysteryDetailPage({
                 sizes="(max-width: 768px) 100vw, 960px"
                 priority
               />
+              {mystery.coverImage.credit && (
+                <figcaption className="px-4 pb-3 pt-2 text-xs text-zinc-500 dark:text-zinc-400">
+                  {mystery.coverImage.credit}
+                </figcaption>
+              )}
             </figure>
           )}
           {mystery.contentMd && tocItems.length >= 2 && (
