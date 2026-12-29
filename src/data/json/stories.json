@@ -157,7 +157,7 @@
         "title": "学内の口伝"
       }
     ],
-    "status": "published",
+    "status": "draft",
     "category": "legends",
     "publishedAt": "2026-01-25",
     "updatedAt": "2026-01-25"
@@ -179,7 +179,7 @@
         "url": "https://example.com/red-umbrella"
       }
     ],
-    "status": "published",
+    "status": "draft",
     "category": "legends",
     "publishedAt": "2026-01-18",
     "coverImage": {
@@ -231,7 +231,7 @@
     "danger": 2,
     "views30d": 0,
     "body": "夜の集合住宅で階段を数えると、一段多くなっているという不気味な話。",
-    "status": "published",
+    "status": "draft",
     "category": "legends",
     "publishedAt": "2026-01-14",
     "updatedAt": "2026-01-14"
@@ -247,7 +247,7 @@
     "danger": 2,
     "views30d": 0,
     "body": "終電の最後尾に座ると、誰もいないはずの隣に誰かが座るという噂。",
-    "status": "published",
+    "status": "draft",
     "category": "legends",
     "publishedAt": "2026-01-13",
     "updatedAt": "2026-01-13"
@@ -263,7 +263,7 @@
     "danger": 3,
     "views30d": 0,
     "body": "地図にない路地に入ると、翌日には入口が消えているという都市伝説。",
-    "status": "published",
+    "status": "draft",
     "category": "legends",
     "publishedAt": "2026-01-11",
     "updatedAt": "2026-01-11"
@@ -279,7 +279,7 @@
     "danger": 2,
     "views30d": 0,
     "body": "鏡の中の自分が先に笑ったら振り返るな、という言い伝えが残る話。",
-    "status": "published",
+    "status": "draft",
     "category": "legends",
     "publishedAt": "2026-01-10",
     "updatedAt": "2026-01-10"
