@@ -2,6 +2,10 @@
 title: "【富山県の心霊スポット】坪野鉱泉｜2024年に解体された廃ホテルと、1996年の失踪事件"
 slug: "tsubono-kosen"
 date: "2026-06-03"
+factLevel: "reported"
+factBasis: "北陸中日新聞などの報道で、1996年の行方不明事案、2020年の車両引き上げ、2024年の建物解体を確認した。事案と怪異は関係づけていない。"
+phenomenonTags: ["rumor"]
+evaluatedAt: "2026-12-29"
 updatedAt: "2026-12-29T17:08:00+09:00"
 prefecture: "富山県"
 category: "心霊スポット"

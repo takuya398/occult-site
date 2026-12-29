@@ -2,6 +2,10 @@
 title: "【福岡県の心霊スポット】旧犬鳴トンネル｜封鎖された旧道と語り継がれる噂"
 slug: "old-inunaki-tunnel"
 date: "2026-03-23"
+factLevel: "official"
+factBasis: "宮若市の公表で、旧トンネルの封鎖と立入禁止、映画がフィクションであることを確認した。"
+phenomenonTags: ["rumor", "fiction"]
+evaluatedAt: "2026-12-29"
 updatedAt: "2026-12-29T17:08:00+09:00"
 prefecture: "福岡県"
 category: "心霊スポット"

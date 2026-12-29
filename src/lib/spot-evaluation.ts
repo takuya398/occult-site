@@ -30,7 +30,7 @@ const isWebUrl = (value: string) => {
   }
 };
 
-/** 同じ証言の転載は origin をそろえる。origin が無ければ発言者名でまとめる(掲載先が違っても1件)。 */
+/** 同じ証言の転載は origin をそろえ、同じ発言者の別の体験は origin を分ける。origin が無ければ発言者名でまとめる(掲載先が違っても1件)。 */
 export const countIndependentTestimonies = (testimonies: Testimony[]) =>
   new Set(testimonies.map((t) => (t.origin ? `origin:${t.origin}` : `speaker:${t.speaker}`))).size;
 

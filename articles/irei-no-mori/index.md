@@ -2,6 +2,10 @@
 title: "【心霊】慰霊の森（森のしずく公園）｜1971年雫石事故の墜落地と慰霊の記録"
 slug: "irei-no-mori"
 date: "2026-03-23"
+factLevel: "official"
+factBasis: "雫石町の公表で、1971年の航空事故と公園への改称を確認した。怪異の裏付けではない。"
+phenomenonTags: ["rumor"]
+evaluatedAt: "2026-12-29"
 updatedAt: "2026-12-29T17:36:00+09:00"
 prefecture: "岩手県"
 category: "心霊スポット"

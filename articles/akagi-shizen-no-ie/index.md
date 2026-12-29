@@ -2,6 +2,10 @@
 title: "【群馬の心霊スポット】赤城少年自然の家｜「まゆみの部屋」の噂──大沼湖畔の林間学校に語られる怪談"
 slug: "akagi-shizen-no-ie"
 date: "2026-03-26"
+factLevel: "official"
+factBasis: "前橋市の案内で、施設の所在地と概要を確認した。「まゆみ」の話や怪異の裏付けは確認できていない。"
+phenomenonTags: ["rumor"]
+evaluatedAt: "2026-12-29"
 updatedAt: "2026-12-29T15:00:00+09:00"
 prefecture: "群馬県"
 category: "心霊スポット"

@@ -2,6 +2,10 @@
 title: "【心霊】三井大橋｜津久井湖に架かる朱色の橋と湖底の集落"
 slug: "mitsui-bridge"
 date: "2026-04-20"
+factLevel: "official"
+factBasis: "神奈川県の公表で、三井大橋と城山ダムの完成年を確認した。怪異の裏付けではない。"
+phenomenonTags: ["rumor"]
+evaluatedAt: "2026-12-29"
 updatedAt: "2026-12-29T17:36:00+09:00"
 prefecture: "神奈川県"
 category: "心霊スポット"

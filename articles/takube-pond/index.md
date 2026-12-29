@@ -2,6 +2,10 @@
 title: "【心霊】宅部池｜狭山公園の「たっちゃん池」に伝わる話と噂"
 slug: "takube-pond"
 date: "2026-03-23"
+factLevel: "official"
+factBasis: "東京都建設局の掲載資料で、池の面積と江戸時代からの存在を確認した。水難の言い伝えは確認できていない。"
+phenomenonTags: ["rumor"]
+evaluatedAt: "2026-12-29"
 updatedAt: "2026-12-29T17:36:00+09:00"
 prefecture: "東京都"
 category: "心霊スポット"

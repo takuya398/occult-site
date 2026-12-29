@@ -53,12 +53,14 @@ test("証言は1件で該当し、転載は1件と数える", () => {
   assert.equal(countIndependentTestimonies([t, { ...t, publisher: "誌2", url: "https://example.com/2" }]), 1);
   assert.equal(countIndependentTestimonies([{ ...t, origin: "x" }, { ...t, speaker: "転載者", origin: "x" }]), 1);
   assert.equal(countIndependentTestimonies([t, { ...t, speaker: "B" }]), 2);
+  // 同じ発言者でも別の体験は origin を分ければ別に数える
+  assert.equal(countIndependentTestimonies([{ ...t, origin: "x" }, { ...t, origin: "y" }]), 2);
 });
 
-test("現在の全記事は評価なしのまま正常に読める", async () => {
+test("評価データは第2段階の10記事だけで、問題なく読める", async () => {
   const spots = await getSpotEntriesFromArticles();
   assert.ok(spots.length >= 140);
-  assert.equal(spots.filter((s) => s.evaluation).length, 0);
+  assert.equal(spots.filter((s) => s.evaluation).length, 10);
   assert.deepEqual(await getSpotEvaluationIssues(), []);
 });
 
