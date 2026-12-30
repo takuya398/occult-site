@@ -9,24 +9,28 @@ credibility: "B"
 tags: ["心霊スポット","トンネル","東京"]
 cover: "https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/sendagaya-tunnel/cover.jpg"
 youtube: "https://www.youtube.com/watch?v=1C3Wkah3nXE"
-summary: "1964年の東京五輪に合わせて完成したトンネル。上に仙寿院の墓地があることから、多くの怪談が語られている。"
+summary: "1964年の東京五輪に合わせた道路整備で生まれた、墓地の下を通るトンネルです。できた経緯と、語られる怪談を分けて紹介します。"
 mapQuery: "千駄ヶ谷トンネル 東京都"
-updatedAt: "2026-12-29T19:23:33+09:00"
+updatedAt: "2026-12-30T12:54:48+09:00"
 ---
 
-千駄ヶ谷トンネルは、現在も車が通る道路のトンネルだ。上に寺の墓地があることで知られる。
+千駄ヶ谷トンネルは、現在も車が通る道路のトンネルです。上に寺の墓地があることで知られます。
 
-## 確認できること
+## 墓地の下に道路を通した
 
-このトンネルは、1964年の東京オリンピックに合わせて完成したと紹介されている。上には仙寿院の墓地がある。墓地と道路がこの形になった詳しい経緯は、今回確認していない。
+テレビ東京の番組紹介によると、1964年の東京オリンピックに向けた道路整備で、仙寿院の墓地の下に道路を通すことになりました。墓をいったん他の場所へ移し、山を切り通して道路を造り、上にふたをしてから墓を戻したとされます。山を掘り抜いたトンネルとは成り立ちが違います。
 
 ![scene1](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/sendagaya-tunnel/scene1.jpg)
 
-## 語られる怪談
+## 区が管理する施設
+
+渋谷区の長寿命化修繕計画では、建設年度は1964年、延長は65メートル、構造は門型のカルバートとされています。区は点検や耐震性能の調査を進めています。
 
 ![scene2](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/sendagaya-tunnel/scene2.jpg)
 
-血まみれの女性に追いかけられた、といった噂がある。心霊特集で取り上げられることも多いが、裏付けは確認できていない。
+## 語られる怪談
+
+血まみれの女性に追いかけられた、といった噂があります。墓地の下を通る珍しい形が、こうした話の背景にあるのかもしれませんが、怪異の裏付けは確認できていません。
 
 ![scene3](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/sendagaya-tunnel/scene3.jpg)
 
@@ -38,6 +42,6 @@ updatedAt: "2026-12-29T19:23:33+09:00"
 
 ## 通行するときの注意
 
-トンネル内や出入口で車を止めたり、撮影のために立ち止まったりしない。上の墓地は寺の敷地であり、肝試しで立ち入らない。夜は周辺の迷惑にならないようにする。
+トンネル内や出入口で車を止めたり、撮影のために立ち止まったりしないでください。上の墓地は寺の敷地です。肝試しで立ち入らず、夜は周辺の迷惑にならないようにしてください。
 
 ![scene4](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/sendagaya-tunnel/scene4.jpg)

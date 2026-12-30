@@ -1,1 +1,3 @@
 - [ロケットニュース24「千駄ヶ谷トンネル」](https://rocketnews24.com/2017/01/26/854505/) | 確認日: 2026-12-29 | 区分: 報道資料 | 裏付け: 1964年の完成、上の墓地、語られる噂
+- [テレビ東京 出没！アド街ック天国 千駄ヶ谷トンネル](https://www.tv-tokyo.co.jp/adomachi/backnumber/20171014/133342.html) | 確認日: 2026-12-30 | 区分: 報道資料 | 裏付け: 建設の経緯
+- [渋谷区 トンネル長寿命化修繕計画](https://files.city.shibuya.tokyo.jp/assets/12995aba8b194961be709ba879857f70/c38d00ac4db84b738a502f0b810687ed/tonneru_tyouzyumyouka1.pdf) | 確認日: 2026-12-30 | 区分: 公的資料 | 裏付け: 建設年度、延長、構造、耐震調査
