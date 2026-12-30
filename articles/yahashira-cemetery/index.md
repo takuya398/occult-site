@@ -11,7 +11,7 @@ cover: "https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/ya
 youtube: "https://www.youtube.com/watch?v=BLR3fTKaokY"
 summary: "松戸市にある東京都立の公園墓地。1935年に開園した。怪談が語られるが、墓参と供養の場である。霊園の特徴と開閉門時間を紹介する。"
 mapQuery: "千葉県松戸市田中新田 八柱霊園"
-updatedAt: "2026-12-29T21:18:51+09:00"
+updatedAt: "2026-12-30T12:41:50+09:00"
 ---
 
 **八柱霊園は墓参と供養の場だ。** 肝試しを目的に訪れないでほしい。
@@ -23,6 +23,14 @@ updatedAt: "2026-12-29T21:18:51+09:00"
 ![八柱霊園の全景](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/yahashira-cemetery/scene1.jpg)
 
 ![八柱霊園の広大な園内](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/yahashira-cemetery/scene2.jpg)
+
+## 松戸に造られた理由
+
+明治から大正にかけて東京の市街地が急速に広がり、市の墓地は足りなくなった。東京市は郊外に公園墓地を造る構想を立て、1923年の多磨墓地に続いて、東の郊外に墓地を計画した。東京都の資料では、昭和5年(1930年)に計画され、翌年に現在地への建設が決まった。
+
+## 「霊園」という名前
+
+昭和9年(1934年)に、地元の八柱村の名にちなんで「八柱霊園」と決まった。東京市の墓地で「霊園」という名称を使ったのは、ここが最初だった。昭和12年には納骨堂が開設され、その後、芝生墓地、壁型墓地、合葬式墓地が加わった。
 
 ## 語られる怪談
 
