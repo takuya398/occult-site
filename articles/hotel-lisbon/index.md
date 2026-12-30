@@ -7,10 +7,10 @@ category: "心霊スポット"
 danger: 3
 credibility: "C"
 tags: ["心霊スポット","廃墟","ホテル","三重"]
-cover: "https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/hotel-lisbon/cover.jpg"
+cover: "https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/hotel-lisbon/scene2.jpg"
 youtube: "https://www.youtube.com/watch?v=V1QZ2Nc1xAU"
 summary: "亀山市にある6階建ての廃ホテルとして知られる。怪異の話は裏付けがない。立ち入りはしない。"
-updatedAt: "2026-12-31T00:52:19+09:00"
+updatedAt: "2026-12-31T01:05:18+09:00"
 ---
 
 「今、何時？」
@@ -83,8 +83,6 @@ updatedAt: "2026-12-31T00:52:19+09:00"
 
 声は近づき、険悪になった。誰かが意図して作り替えたのか、別の話が混ざったのかは分からない。ただ、同じ年の、同じカップルの体験とされる話でも、読む場所によって怖さの中身が違っている。
 
-![ホテルリスボンの建物の白黒のイメージ画像](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/hotel-lisbon/scene2.jpg)
-
 ## 事件や死亡事故はあったのか
 
 このホテルでは、過去に人が亡くなったという噂も語られている。しかし、今回の調査では、裏付ける報道や公的資料を見つけられなかった。噂を載せている「全国心霊マップ」にも、事件や事故のニュースは登録されていない。
@@ -100,8 +98,6 @@ updatedAt: "2026-12-31T00:52:19+09:00"
 つまり、**営業中に書かれた怪談は、まだ1つも確認できていない**。本当に宿泊客の間でささやかれていたのか。それとも廃墟になった後で、営業中の話として語られ始めたのか。
 
 もし2007年の口コミがどこかに残っていれば、この問いは大きく前に進む。見つかるまでは、噂として扱うのが妥当だろう。
-
-![ホテルリスボンの外観のイメージ画像](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/hotel-lisbon/scene4.jpg)
 
 ## 信憑性をCとした理由
 
