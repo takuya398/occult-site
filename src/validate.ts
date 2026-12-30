@@ -1,3 +1,6 @@
+import { readdirSync, readFileSync } from "node:fs";
+import path from "node:path";
+import { hardcodedHotlines, staleHotlines, HOTLINE_STALE_DAYS } from "./lib/hotlines";
 import { isRecordableDate } from "./lib/dates";
 import storiesData from "./data/json/stories.json";
 import umasData from "./data/json/uma.json";
@@ -267,9 +270,33 @@ const validateDataset = (
   });
 };
 
+// 相談窓口の番号は src/data/hotlines.json だけに書く
+const validateHotlines = () => {
+  const root = process.cwd();
+  const targets = [
+    ...readdirSync(path.join(root, "articles")).map((slug) => path.join("articles", slug, "index.md")),
+    ...["stories", "uma", "entities", "mysteries"].map((name) => path.join("src/data/json", `${name}.json`)),
+  ];
+  for (const file of targets) {
+    let text: string;
+    try {
+      text = readFileSync(path.join(root, file), "utf8");
+    } catch {
+      continue;
+    }
+    for (const tel of hardcodedHotlines(text)) {
+      errors.push(`${file}: 相談窓口の番号 ${tel} を直接書かず {{HOTLINES}} を使ってください`);
+    }
+  }
+  for (const h of staleHotlines()) {
+    console.warn(`警告: ${h.name} の確認日(${h.checkedAt})から${HOTLINE_STALE_DAYS}日を超えています。公式ページで確認してください`);
+  }
+};
+
 const run = async () => {
   const spotsData = await getSpotEntriesFromArticles();
   errors.push(...(await getSpotEvaluationIssues()));
+  validateHotlines();
 
   // spots・stories・mysteries は全体で slug 重複チェック（同一slugSet）
   validateDataset(spotsData as BaseEntry[], "spots", "spots");

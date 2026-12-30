@@ -173,7 +173,9 @@ mapQuery: "つがね落しの滝 長崎県"
 
 **自殺の名所という評判への配慮**
 
-一部のサイトで自殺の名所としても語られている。辛い気持ちを抱えているなら、いのちの電話（0120-783-556）に連絡してほしい。
+一部のサイトで自殺の名所としても語られている。辛い気持ちを抱えているなら、下の相談窓口に連絡してほしい。
+
+{{HOTLINES}}
 
 ![scene4](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/tsugane-otoshi-falls/scene4.jpg)
 
