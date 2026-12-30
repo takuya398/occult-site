@@ -1,5 +1,6 @@
 import ArticleIndex from "@/components/ArticleIndex";
 import { pageMetadata } from "@/lib/seo";
+import { listMysteries } from "@/lib/list-data";
 import { loadMysteries } from "@/loaders";
 import { Suspense } from "react";
 import MysteriesClient from "./MysteriesClient";
@@ -25,7 +26,7 @@ export default function MysteriesPage() {
           </div>
         }
       >
-        <MysteriesClient />
+        <MysteriesClient mysteries={listMysteries()} />
       </Suspense>
       <ArticleIndex groups={groups} />
     </>

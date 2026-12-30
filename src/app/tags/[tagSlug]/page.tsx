@@ -1,5 +1,6 @@
 import { notFound } from "next/navigation";
 import type { Metadata } from "next";
+import { listEntities } from "@/lib/list-data";
 import { entities } from "@/loaders";
 import { isIndexableTag, pageMetadata, summarize } from "@/lib/seo";
 import { TAG_SLUG_MAP, TAG_SLUG_REVERSE } from "@/data/uma-tag-slugs";
@@ -43,5 +44,7 @@ export default async function TagDetailPage({
     notFound();
   }
 
-  return <TagDetailClient tagName={tagName} tagSlug={tagSlug} />;
+  return <TagDetailClient
+    entities={listEntities()}
+    tagName={tagName} tagSlug={tagSlug} />;
 }
