@@ -11,7 +11,7 @@ cover: "https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/ya
 youtube: "https://www.youtube.com/watch?v=s1Ns4sta1NE"
 summary: "京都市東山区の安井金比羅宮を紹介する記事は、内容を見直すため公開を一時停止しています。"
 mapQuery: "京都府京都市東山区下弁天町70 安井金比羅宮"
-unpublishedAt: "2026-12-30T13:40:00+09:00"
+unpublishedAt: "2026-12-30T12:56:00+09:00"
 unpublishedReason: "営業中の神社を心霊記事として扱う内容の見直し"
 ---
 
