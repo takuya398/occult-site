@@ -1,4 +1,3 @@
-- [全国心霊スポット「幽現地」「梨の木隧道」](https://yugenchi.com/ghost-spot/osaka/nashinoki-zuido/)
-- [全国心霊スポット調査「梨の木隧道」](https://shin-kichi.com/nashinokizuidou/)
-- [ミトラのブログ「心霊スポット？滝畑ダムと周辺トンネルを訪問」](https://mitra.hatenablog.com/entry/2017/08/16/150000)
-- [ダム怪談 滝畑ダム（note）](https://note.com/amagumomoyou/n/nb914b715f9c1)
+# 梨の木隧道 出典
+
+- [道徒然話「梨の木トンネル」訪問記](https://ameblo.jp/halunichi-3z/entry-12889587689.html) | 確認日: 2026-12-30 | 区分: Web資料 | 裏付け: 銘板、コンクリートの構造、照明がないこと（2024年の訪問）

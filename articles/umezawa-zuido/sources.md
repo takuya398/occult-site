@@ -1,5 +1,3 @@
-- [ウワサの心霊話「海沢隧道」](https://sinreikousatu.jp/tokyo-umezawazuidou-sinrei/)
-- [全国心霊スポット調査「海沢隧道」](https://shin-kichi.com/unazawazuidou/)
-- [note「心霊どうでしょう」海沢隧道](https://note.com/kouhei_kobuna/n/nf33814f10f4c)
-- [心霊スポット研究所「海沢トンネル」](https://ktmhp.com/hp/kyoufu/page129)
-- [日本の心霊スポット大全集「海沢隧道」](https://shinrei-spot.info/?p=12341)
+# 海沢隧道 出典
+
+- [東京都森林事務所「林道通行状況」](https://forestry-office.metro.tokyo.lg.jp/files/20260706E69E97E98193E9809AE8A18CE78AB6E6B381.pdf) | 確認日: 2026-12-30 | 区分: 公的資料 | 裏付け: 林道海沢線が起点の柵で通行規制されていること（7月6日更新版）
