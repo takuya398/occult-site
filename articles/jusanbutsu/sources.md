@@ -1,7 +1,3 @@
 # 十三佛 出典
 
-- [ゾゾゾ「シリーズ・心霊スポット 十三佛」](https://zozozo.jp/spot/spot-30)
-- [怪異資料館「最恐 福岡の心霊スポット 十三佛の噂」](https://kaii-shiryoukan.com/post-239/)
-- [ウワサの心霊話「十三佛」](https://sinreikousatu.jp/thirteen-buddhas-rumored-ghost-stories/)
-- [心霊スポットと噂される十三佛だが、ここ神聖スポットじゃないか？](https://tabi-and-everyday.com/archives/16585)
-- [心霊スポット？福岡県八女郡広川「十三佛」（chayarokurokuro）](https://dokusho-chayarokurokuro.hatenablog.com/entry/2024/09/10/193857)
+- [朝日新聞「洞窟内の仏像を蹴る動画、ネットで拡散」](https://www.asahi.com/articles/ASR242SLRR21TGPB003.html) | 確認日: 2026-12-30 | 区分: 報道資料 | 裏付け: 十三仏の由来、信仰の対象であること、2023年の動画

@@ -1,7 +1,3 @@
 # 牛首トンネル 出典
 
-- [bonno-web.com「心霊探知アプリで県内最恐の心霊スポット〈牛首トンネル〉を調べてみた」](https://bonno-web.com/machineta/43635/)
-- [怪異資料館「最恐！恐ろしいウワサが多数！石川県の心霊スポット 牛首トンネル」](https://kaii-shiryoukan.com/4014/)
-- [全国心霊スポット100選「牛首トンネル（石川県河北郡）」（ノベルアップ＋）](https://novelup.plus/story/544068645/261732275)
-- [きまっし金沢「牛首トンネル（うしくび）」](https://kimassi.net/noto/gyuukubi.html)
-- [traveroom「牛首トンネルは石川屈指の心霊スポット！」](https://traveroom.jp/ushikubitunnel)
+- [Wikipedia「富山県道・石川県道74号小矢部津幡線」](https://ja.wikipedia.org/wiki/%E5%AF%8C%E5%B1%B1%E7%9C%8C%E9%81%93%E3%83%BB%E7%9F%B3%E5%B7%9D%E7%9C%8C%E9%81%9374%E5%8F%B7%E5%B0%8F%E7%9F%A2%E9%83%A8%E6%B4%A5%E5%B9%A1%E7%B7%9A) | 確認日: 2026-12-29 | 区分: Web資料 | 裏付け: 宮島隧道の竣工年と、冬期閉鎖区間の状況

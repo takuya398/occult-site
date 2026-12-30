@@ -1,5 +1,5 @@
 ---
-title: "【京都府の心霊スポット】安井金比羅宮｜日本三大怨霊の崇徳天皇を祀る縁切り神社──不幸返しの恐怖と、縁切り縁結び碑の怨念が渦巻く祇園の聖地"
+title: "【京都府】安井金比羅宮｜縁切り縁結び碑で知られる神社"
 slug: "yasui-konpiragu"
 date: "2026-05-21"
 prefecture: "京都府"
@@ -9,8 +9,10 @@ credibility: "C"
 tags: ["神社"]
 cover: "https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/yasui-konpiragu/cover.jpg"
 youtube: "https://www.youtube.com/watch?v=s1Ns4sta1NE"
-summary: "京都府京都市東山区・祇園に鎮座する縁切り縁結びで知られる神社。主祭神は日本三大怨霊の一柱・崇徳天皇。無数の形代が貼り付けられた「縁切り縁結び碑」の前で頭痛・吐き気に見舞われる体験談が絶えず、他人の不幸を願った者には不幸が返ってくる「不幸返し」の怪談が広く語られる。鳥居をくぐっただけで息が詰まる、深夜に女性の幽霊が出るという噂も残る。"
+summary: "京都市東山区の安井金比羅宮を紹介する記事は、内容を見直すため公開を一時停止しています。"
 mapQuery: "京都府京都市東山区下弁天町70 安井金比羅宮"
+unpublishedAt: "2026-12-30T12:56:00+09:00"
+unpublishedReason: "営業中の神社を心霊記事として扱う内容の見直し"
 ---
 
 京都府京都市東山区・祇園の中心部。

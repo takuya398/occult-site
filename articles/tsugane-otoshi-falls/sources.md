@@ -1,7 +1,3 @@
 # つがね落しの滝 出典
 
-- [SHIORI「ガチで危険な心霊スポット15選 長崎」](https://shiori-tabi.jp/posts/722)
-- [全国心霊スポット100選「つがね落としの滝（長崎県西海市）」（ノベルアップ＋）](https://novelup.plus/story/544068645/566550403)
-- [長崎の本気でヤバい心霊スポットTOP17（traveroom.jp）](https://traveroom.jp/nagasaki-sinreispot)
-- [心霊スポットスレまとめ「長崎県 Part2」](https://psychic-spot.chobi.net/Kyusyu/Nagasaki2.html)
-- [つがね落としの滝で心霊写真を見た人はやばい？（urbanlegend.jp）](https://urbanlegend.jp/9979/)
+- [西海市「つがね落としの滝」](https://www.city.saikai.nagasaki.jp/kanko/theme/outdoor/2/5611.html) | 確認日: 2026-12-30 | 区分: 公的資料 | 裏付け: 滝の特徴、名の由来、所在地、入場自由

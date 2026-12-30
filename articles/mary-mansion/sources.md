@@ -1,6 +1,3 @@
 # メリーさんの館 出典
 
-- [ウワサの心霊話「メリーさんの館」](https://sinreikousatu.jp/marys-house-rumored-ghost-stories/)
-- [日本の心霊スポット大全集「兵庫県 メリーさんの館」](https://shinrei-spot.info/?p=101)
-- [モノこうべ「六甲山の怪奇メリーさんの館は本当に存在するの？」](https://monokobe-blog.com/kobe-rokko-shinrei-merry/)
-- [兵庫県の心霊スポット（haunted-place.info）](https://haunted-place.info/category/kansai/hyogo)
+- [奇怪千万「メリーさんの館はなぜ見つからないのか」](https://kikaisenban.jp/occult/kaidan-urban-legends/noro-totoro-mary-yakata) | 確認日: 2026-12-29 | 区分: Web資料 | 裏付け: 映像作品の年と、場所が特定されていないこと

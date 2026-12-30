@@ -1,5 +1,3 @@
-- [全国怪奇現象ファイル「滝不動 山形県」](https://shinreispot.com/waterfall-immovable/)
-- [ATLAS「母子の霊がさまよう 山形県最恐と呼ばれた心霊スポット滝不動」](https://mnsatlas.com/?p=50877)
-- [山形コミュニティ新聞「セピア色の風景帖第173回 滝不動」](https://www.yamacomi.com/serial_column/serial_column-3188/)
-- [実際に訪れた記録「撤去された滝不動へ 山形」](https://tabi-and-everyday.com/archives/38165)
-- [朱い塚「滝不動」](https://scary.jp/spirit-spot/yamagata-takifudo/)
+# 滝不動 出典
+
+- [山形コミュニティ新聞「セピア色の風景帖 第173回 滝不動」](https://www.yamacomi.com/serial_column/serial_column-3188/) | 確認日: 2026-12-30 | 区分: 報道資料 | 裏付け: 鳥居と石碑の撤去、立入禁止、噂の広まり

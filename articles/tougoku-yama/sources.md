@@ -1,7 +1,3 @@
 # 東谷山 出典
 
-- [千年鯨辞典「幽霊よりも人間が怖い 名古屋守山区の心霊スポット 東谷山に行った話」](https://www.1000year94ra.com/tougokumountain-night/)
-- [SHIORI「愛知のガチで怖い心霊スポット17選」](https://shiori-tabi.jp/posts/960)
-- [NAGOYAJIN「ガチでヤバイ…かも。名古屋市内の有名心霊スポット4選！！」](https://nagoyajin.nagoya/shinreispot/)
-- [心霊スポットスレまとめ「名古屋市(守山区)の怖い話」](https://psychic-spot.chobi.net/Toukai/town_Aichi/Nagoya_Moriyama-ku.html)
-- [YAMAP「東谷山 心霊スポット」](https://yamap.com/activities/12735196)
+- [名古屋市「史跡 尾張戸神社古墳」](https://www.city.nagoya.jp/kankou/rekishi/1017203/1017370/1017371.html) | 確認日: 2026-12-30 | 区分: 公的資料 | 裏付け: 古墳の形と規模、築造時期、神社造営による改変
