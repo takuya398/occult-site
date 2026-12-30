@@ -3,6 +3,7 @@ import { JsonLd } from "@/components/JsonLd";
 import { DEFAULT_OG_IMAGE } from "@/lib/seo";
 import { type Metadata } from "next";
 import { notFound, redirect } from "next/navigation";
+import { articleExists } from "@/lib/api/articles";
 import Link from "next/link";
 import { createAdminClient, isPreviewWithoutDb } from "@/lib/supabase-admin";
 import ScareStars from "@/components/experiences/ScareStars";
@@ -75,7 +76,7 @@ export default async function ExperienceDetailPage({ params }: Props) {
   // pending/hidden/rejected は noindex ページとして表示（管理者は見られる）
   const isPublic = exp.status === "published";
   if (!isPublic) {
-    return (
+  return (
       <div className="min-h-screen bg-zinc-950 flex items-center justify-center">
         <p className="text-zinc-400">この体験談は現在非公開です。</p>
       </div>
@@ -98,6 +99,12 @@ export default async function ExperienceDetailPage({ params }: Props) {
       userInteractionCount: exp.like_count,
     },
   };
+
+  // 非公開の記事へはリンクを出さない
+  const relatedSpot =
+    exp.related_spot_slug && (await articleExists("spots", exp.related_spot_slug))
+      ? exp.related_spot_slug
+      : null;
 
   return (
     <div className="min-h-screen bg-zinc-950 text-zinc-100">
@@ -148,11 +155,11 @@ export default async function ExperienceDetailPage({ params }: Props) {
         </article>
 
         {/* 関連スポット */}
-        {exp.related_spot_slug && (
+        {relatedSpot && (
           <div className="mt-4 rounded-xl border border-zinc-800 bg-zinc-900/40 p-4 text-sm">
             <p className="text-xs text-zinc-500 mb-1">関連スポット</p>
-            <Link href={`/spots/${exp.related_spot_slug}`} className="text-violet-400 hover:underline">
-              {exp.related_spot_slug} の記事を見る →
+            <Link href={`/spots/${relatedSpot}`} className="text-violet-400 hover:underline">
+              {relatedSpot} の記事を見る →
             </Link>
           </div>
         )}
