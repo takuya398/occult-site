@@ -11,6 +11,8 @@ cover: "https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/ho
 youtube: "https://www.youtube.com/watch?v=TJCMGirq-cU"
 summary: "日本海を見渡す瀬波温泉の高台に、巨大な廃ホテルがある。増築に増築を重ねた結果、複雑怪奇な構造になった。11階建て、竪坑で接続された迷宮だ。7階から6階へ降りようとしたとき、トイレの方向から「バァンバァンバァン！！」と床を叩く不可解な音が響いた。"
 mapQuery: "ホテルすずきヶ池 新潟県"
+unpublishedAt: "2026-12-30T12:37:46+09:00"
+unpublishedReason: "火災後の建物への接近を防ぐため一時非公開(再公開は別途承認)"
 ---
 
 日本海を見渡す瀬波温泉の高台に、巨大な廃ホテルがある。

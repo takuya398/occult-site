@@ -12,6 +12,8 @@ cover: "https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/ta
 youtube: "https://www.youtube.com/watch?v=L3GUJrhpwZE"
 summary: "板橋区の大規模住宅団地。1970年代から80年代に飛び降りが相次いで社会問題となったが、1981年に柵の設置などの対策がとられ、大きく減った。"
 mapQuery: "東京都板橋区高島平3丁目 高島平団地"
+unpublishedAt: "2026-12-30T13:19:00+09:00"
+unpublishedReason: "住民が暮らす団地を心霊記事として扱う内容の見直し"
 ---
 
 東京都板橋区の高島平団地は、今も多くの人が暮らす住宅地である。

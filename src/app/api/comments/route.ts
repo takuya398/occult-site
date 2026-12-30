@@ -1,5 +1,6 @@
 import { type NextRequest, NextResponse } from "next/server";
 import { supabase } from "@/lib/supabase";
+import { articleExists, isCommentArticleType } from "@/lib/api/articles";
 
 export type CommentItem = {
   id: string;
@@ -16,8 +17,11 @@ export async function GET(req: NextRequest) {
   const articleType = req.nextUrl.searchParams.get("type");
   const sort = (req.nextUrl.searchParams.get("sort") ?? "newest") as SortKey;
 
-  if (!slug || slug.length > 200 || !["spots", "legends", "entities"].includes(articleType ?? "")) {
+  if (!slug || slug.length > 200 || !isCommentArticleType(articleType)) {
     return NextResponse.json({ error: "Missing params" }, { status: 400 });
+  }
+  if (!(await articleExists(articleType, slug))) {
+    return NextResponse.json({ error: "記事が見つかりません。" }, { status: 404 });
   }
 
   let query = supabase

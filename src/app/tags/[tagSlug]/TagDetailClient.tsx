@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { useMemo, useState } from "react";
-import { entities } from "@/loaders";
+import type { EntityListItem } from "@/lib/list-data";
 import { Badge, Card, CardLink, TagChip } from "@/components/ui";
 import {
   existenceRankScore,
@@ -55,11 +55,12 @@ const CATEGORY_LABEL_CLASSES: Record<CategoryKey, string> = {
 };
 
 interface Props {
+  entities: EntityListItem[];
   tagName: string;
   tagSlug: string;
 }
 
-export default function TagDetailClient({ tagName, tagSlug }: Props) {
+export default function TagDetailClient({ entities, tagName, tagSlug }: Props) {
   const [sortKey, setSortKey] = useState<SortKey>("recommend");
 
   const today = useMemo(() => new Date(), []);
@@ -68,7 +69,7 @@ export default function TagDetailClient({ tagName, tagSlug }: Props) {
   // relatedTags と filteredUmas の両方で参照し、ソート変更で再計算されないよう分離
   const umasInThisTag = useMemo(
     () => entities.filter((u) => u.tags.includes(tagName)),
-    [tagName]
+    [entities, tagName]
   );
 
   // ソート適用済みリスト

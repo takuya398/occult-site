@@ -1,5 +1,6 @@
 import ArticleIndex from "@/components/ArticleIndex";
 import { pageMetadata } from "@/lib/seo";
+import { listEntities } from "@/lib/list-data";
 import { loadEntities } from "@/loaders";
 import { Suspense } from "react";
 import EntitiesClient from "./EntitiesClient";
@@ -27,7 +28,7 @@ export default async function EntitiesPage() {
           </div>
         }
       >
-        <EntitiesClient commentCounts={commentCounts} />
+        <EntitiesClient entities={listEntities()} commentCounts={commentCounts} />
       </Suspense>
       <ArticleIndex groups={groups} />
     </>
