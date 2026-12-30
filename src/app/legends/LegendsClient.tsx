@@ -3,7 +3,7 @@
 import Link from "next/link";
 import { useCallback, useEffect, useMemo, useState } from "react";
 import { useRouter, useSearchParams } from "next/navigation";
-import { legends } from "@/loaders";
+import type { LegendListItem } from "@/lib/list-data";
 import { Badge, Card, TagChip } from "@/components/ui";
 import FilterDrawer from "@/components/FilterDrawer";
 import { calcLegendScore } from "@/lib/legend-score";
@@ -35,7 +35,13 @@ const PARAM_DEFAULTS: Record<string, string> = {
   q: "",
 };
 
-export default function LegendsClient({ commentCounts }: { commentCounts: Record<string, number> }) {
+export default function LegendsClient({
+  legends,
+  commentCounts,
+}: {
+  legends: LegendListItem[];
+  commentCounts: Record<string, number>;
+}) {
   const router = useRouter();
   const searchParams = useSearchParams();
   const today = useMemo(() => new Date(), []);
@@ -108,7 +114,7 @@ export default function LegendsClient({ commentCounts }: { commentCounts: Record
   const tagOptions = useMemo(() => {
     const tags = legends.flatMap((item) => item.tags);
     return Array.from(new Set(tags));
-  }, []);
+  }, [legends]);
 
   const filteredLegends = useMemo(() => {
     const normalizedQuery = query.trim().toLowerCase();
@@ -194,7 +200,7 @@ export default function LegendsClient({ commentCounts }: { commentCounts: Record
       if (dateDiff !== 0) return dateDiff;
       return a.slug.localeCompare(b.slug);
     });
-  }, [query, typeFilter, dangerFilter, credibilityFilter, sortKey, selectedTags, today]);
+  }, [query, typeFilter, dangerFilter, credibilityFilter, sortKey, selectedTags, today, legends]);
 
   // 絞り込みや並び順が変わったら表示件数を戻す
   const filterKey = JSON.stringify([query, typeFilter, dangerFilter, credibilityFilter, sortKey, selectedTags]);

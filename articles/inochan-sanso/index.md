@@ -12,6 +12,8 @@ cover: "https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/in
 youtube: "https://www.youtube.com/watch?v=hm7AL1zsg-w"
 summary: "佐賀県神埼市の山間部にあったとされる廃墟。宿泊客が殺害されたという怪談で知られるが、創作だとする指摘があり、事件を裏づける公的な記録は確認できていない。幽霊や物音の噂が語られている。"
 mapQuery: "佐賀県神埼市神埼町城原 イノチャン山荘"
+unpublishedAt: "2026-12-29T21:18:51+09:00"
+unpublishedReason: "確認できない事件の噂と私有地のため、一時非公開(再公開は別途承認)"
 ---
 
 佐賀県神埼市の山あいにある廃墟が「イノチャン山荘」と呼ばれている。

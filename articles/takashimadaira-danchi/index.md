@@ -2,7 +2,7 @@
 title: "【東京都】高島平団地｜「自殺の名所」と呼ばれた過去と、対策で変わった現在"
 slug: "takashimadaira-danchi"
 date: "2026-08-31"
-updatedAt: "2026-12-29T17:43:00+09:00"
+updatedAt: "2026-12-29T19:35:00+09:00"
 prefecture: "東京都"
 category: "心霊スポット"
 danger: 3
@@ -12,6 +12,8 @@ cover: "https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/ta
 youtube: "https://www.youtube.com/watch?v=L3GUJrhpwZE"
 summary: "板橋区の大規模住宅団地。1970年代から80年代に飛び降りが相次いで社会問題となったが、1981年に柵の設置などの対策がとられ、大きく減った。"
 mapQuery: "東京都板橋区高島平3丁目 高島平団地"
+unpublishedAt: "2026-12-30T13:19:00+09:00"
+unpublishedReason: "住民が暮らす団地を心霊記事として扱う内容の見直し"
 ---
 
 東京都板橋区の高島平団地は、今も多くの人が暮らす住宅地である。
@@ -81,11 +83,7 @@ mapQuery: "東京都板橋区高島平3丁目 高島平団地"
 
 団地は私有の住宅地を含みます。肝試しや撮影を目的に、建物へ立ち入らないでください。
 
-つらい気持ちを抱えているときは、次の窓口に相談できます（厚生労働省「まもろうよ こころ」と運営団体の案内。2026年12月29日確認）。
-
-- よりそいホットライン：0120-279-338（24時間）
-- #いのちSOS：0120-061-338（当面の間、毎日9〜23時。受付は22時30分まで）
-- いのちの電話：0120-783-556（毎日16〜21時、毎月10日は午前8時から翌朝8時まで）
+{{HOTLINES}}
 
 ![高島平団地・柵のある廊下](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/takashimadaira-danchi/scene4.jpg)
 

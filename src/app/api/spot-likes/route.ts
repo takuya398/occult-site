@@ -10,6 +10,9 @@ export async function GET(req: NextRequest) {
   if (!slug) {
     return NextResponse.json({ error: "slug が必要です。" }, { status: 400 });
   }
+  if (!(await articleExists("spots", slug))) {
+    return NextResponse.json({ error: "記事が見つかりません。" }, { status: 404 });
+  }
 
   const { count, error } = await supabase
     .from("spot_likes")
