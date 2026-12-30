@@ -29,7 +29,10 @@ const freshness = (publishedAt: string, today: Date): number => {
   return 0;
 };
 
-export const calcLegendScore = (entry: LegendEntry, today: Date): number => {
+export const calcLegendScore = (
+  entry: Pick<LegendEntry, "views30d" | "publishedAt" | "editorPick" | "credibility" | "danger">,
+  today: Date,
+): number => {
   const pop = Math.min(60, 10 * Math.log10((entry.views30d ?? 0) + 1));
   const fresh = freshness(entry.publishedAt, today);
   const editor = entry.editorPick ? 20 : 0;

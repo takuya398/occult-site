@@ -3,6 +3,9 @@ import { DEFAULT_OG_IMAGE, summarize } from "@/lib/seo";
 import { type Metadata } from "next";
 import Image from "@/components/SiteImage";
 import ReactMarkdown, { type Components } from "react-markdown";
+import { Fragment } from "react";
+import HotlineList from "@/components/spots/HotlineList";
+import { HOTLINE_TOKEN } from "@/lib/hotlines";
 import remarkGfm from "remark-gfm";
 import rehypeSlug from "rehype-slug";
 import { notFound } from "next/navigation";
@@ -231,6 +234,21 @@ export default async function SpotsDetailPage({
   const hasMapToken = beforeVideo.includes("{{MAP}}");
   const [beforeMap, afterMap = ""] = beforeVideo.split("{{MAP}}");
 
+  // {{HOTLINES}} の位置に相談窓口の部品を差し込む
+  const renderMarkdown = (markdown: string) =>
+    markdown.split(HOTLINE_TOKEN).map((part, i) => (
+      <Fragment key={i}>
+        {i > 0 && <HotlineList />}
+        <ReactMarkdown
+          remarkPlugins={[remarkGfm]}
+          rehypePlugins={[rehypeSlug]}
+          components={markdownComponents}
+        >
+          {part}
+        </ReactMarkdown>
+      </Fragment>
+    ));
+
   const articleJsonLd = {
     "@context": "https://schema.org",
     "@type": "Article",
@@ -353,13 +371,7 @@ export default async function SpotsDetailPage({
           {spot.evaluation && <SpotEvaluationCard evaluation={spot.evaluation} />}
           <Card>
             <div className="prose prose-neutral max-w-none dark:prose-invert">
-              <ReactMarkdown
-                remarkPlugins={[remarkGfm]}
-                rehypePlugins={[rehypeSlug]}
-                components={markdownComponents}
-              >
-                {beforeMap}
-              </ReactMarkdown>
+              {renderMarkdown(beforeMap)}
               {hasMapToken && mapUrl && (
                 <div className="not-prose my-6 overflow-hidden rounded-xl border border-zinc-200 dark:border-zinc-700">
                   <iframe
@@ -374,29 +386,13 @@ export default async function SpotsDetailPage({
                   />
                 </div>
               )}
-              {afterMap && (
-                <ReactMarkdown
-                  remarkPlugins={[remarkGfm]}
-                  rehypePlugins={[rehypeSlug]}
-                  components={markdownComponents}
-                >
-                  {afterMap}
-                </ReactMarkdown>
-              )}
+              {afterMap && renderMarkdown(afterMap)}
               {hasVideoToken && videoUrl && (
                 <div className="my-6">
                   <EmbedMedia url={videoUrl} />
                 </div>
               )}
-              {afterVideo && (
-                <ReactMarkdown
-                  remarkPlugins={[remarkGfm]}
-                  rehypePlugins={[rehypeSlug]}
-                  components={markdownComponents}
-                >
-                  {afterVideo}
-                </ReactMarkdown>
-              )}
+              {afterVideo && renderMarkdown(afterVideo)}
               {!hasVideoToken && videoUrl && (
                 <div className="my-6">
                   <EmbedMedia url={videoUrl} />

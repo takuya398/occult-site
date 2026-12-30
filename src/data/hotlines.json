@@ -1,0 +1,29 @@
+{
+  "source": "厚生労働省「まもろうよ こころ」と運営団体の案内",
+  "items": [
+    {
+      "id": "yorisoi",
+      "name": "よりそいホットライン",
+      "tel": "0120-279-338",
+      "hours": "24時間",
+      "officialUrl": "https://www.since2011.net/yorisoi",
+      "checkedAt": "2026-12-29"
+    },
+    {
+      "id": "inochi-sos",
+      "name": "#いのちSOS",
+      "tel": "0120-061-338",
+      "hours": "当面の間、毎日9〜23時。受付は22時30分まで",
+      "officialUrl": "https://lifelink.or.jp/4424",
+      "checkedAt": "2026-12-29"
+    },
+    {
+      "id": "inochi-no-denwa",
+      "name": "いのちの電話",
+      "tel": "0120-783-556",
+      "hours": "毎日16〜21時、毎月10日は午前8時から翌朝8時まで",
+      "officialUrl": "https://inochinodenwa.org/consultation",
+      "checkedAt": "2026-12-29"
+    }
+  ]
+}

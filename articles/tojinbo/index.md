@@ -2,7 +2,7 @@
 title: "【福井県の心霊スポット】東尋坊｜名前の由来の伝説と断崖で語られる噂"
 slug: "tojinbo"
 date: "2026-04-12"
-updatedAt: "2026-12-29T15:34:00+09:00"
+updatedAt: "2026-12-29T19:35:00+09:00"
 prefecture: "福井県"
 category: "心霊スポット"
 danger: 4
@@ -110,7 +110,9 @@ mapQuery: "東尋坊 福井県"
 
 **つらい気持ちを抱えている方へ**
 
-ひとりで抱えず、よりそいホットライン（0120-279-338、24時間・無料）や、いのちの電話（0120-783-556、毎日16〜21時）に相談してほしい。
+ひとりで抱えず、下の相談窓口に相談してほしい。
+
+{{HOTLINES}}
 
 ![scene4](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/tojinbo/scene4.jpg)
 

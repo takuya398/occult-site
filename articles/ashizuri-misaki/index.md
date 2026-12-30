@@ -3,7 +3,7 @@ title: "【高知県の心霊スポット】足摺岬｜四国最南端の岬で
 ruby: "あしずりみさき"
 slug: "ashizuri-misaki"
 date: "2026-03-25"
-updatedAt: "2026-12-29T15:10:00+09:00"
+updatedAt: "2026-12-29T19:35:00+09:00"
 prefecture: "高知県"
 category: "心霊スポット"
 danger: 4
@@ -143,7 +143,9 @@ mapQuery: "足摺岬 高知県"
 
 **困っている人を見かけたら**
 
-岬で一人で佇んでいる人を見かけたら、声をかけることを厭わないでほしい。「いのちの電話」（0120-783-556、毎日16〜21時）への連絡も選択肢の一つだ。
+岬で一人で佇んでいる人を見かけたら、声をかけることを厭わないでほしい。相談窓口への連絡も選択肢の一つだ。
+
+{{HOTLINES}}
 
 ![scene4](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/ashizuri-misaki/scene4.jpg)
 
