@@ -1,5 +1,3 @@
-- [廃墟サイトDeparture「オレンジハウス」](https://www.departure-ruins.com/orangehouse/)
-- [怪異資料館「千葉の心霊スポット『オレンジハウス』」](https://kaii-shiryoukan.com/post-8510/)
-- [幽現地「オレンジハウス」](https://yugenchi.com/ghost-spot/chiba/orange-house-ruins/)
-- [Theつぶろ「オレンジハウス・真相を考察」](https://thetuburo.com/2022/03/01/orange-house/)
-- [廃墟検索地図「オレンジハウス」](https://haikyo.info/s/15470.html)
+# オレンジハウス 出典
+
+- [廃墟サイトDeparture「オレンジハウス」](https://www.departure-ruins.com/orangehouse/) | 確認日: 2026-12-30 | 区分: Web資料 | 裏付け: 建設時期と寮という伝聞、通称の由来、噂の混同の指摘、床の損傷

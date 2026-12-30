@@ -2,6 +2,7 @@
 title: "【東京都】高島平団地｜「自殺の名所」と呼ばれた過去と、対策で変わった現在"
 slug: "takashimadaira-danchi"
 date: "2026-08-31"
+updatedAt: "2026-12-29T19:35:00+09:00"
 prefecture: "東京都"
 category: "心霊スポット"
 danger: 3
@@ -10,7 +11,9 @@ tags: ["心霊スポット"]
 cover: "https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/takashimadaira-danchi/cover.jpg"
 youtube: "https://www.youtube.com/watch?v=L3GUJrhpwZE"
 summary: "板橋区の大規模住宅団地。1970年代から80年代に飛び降りが相次いで社会問題となったが、1981年に柵の設置などの対策がとられ、大きく減った。"
-updatedAt: "2026-12-29T19:23:33+09:00"
+mapQuery: "東京都板橋区高島平3丁目 高島平団地"
+unpublishedAt: "2026-12-30T13:19:00+09:00"
+unpublishedReason: "住民が暮らす団地を心霊記事として扱う内容の見直し"
 ---
 
 東京都板橋区の高島平団地は、今も多くの人が暮らす住宅地である。
@@ -32,11 +35,17 @@ updatedAt: "2026-12-29T19:23:33+09:00"
 | 項目 | 内容 |
 | ---- | ---- |
 | 名称 | 高島平団地（たかしまだいらだんち） |
-| 所在地 | 東京都板橋区 |
+| 所在地 | 東京都板橋区高島平3丁目 |
 | ジャンル | 大規模住宅団地（現役の居住施設） |
 | 危険度 | 3 |
 | 信憑性 | C |
 | タグ | #団地 |
+
+---
+
+## 場所・アクセス
+
+都営三田線の高島平駅周辺に広がっています。住民の生活の場です。
 
 ---
 
