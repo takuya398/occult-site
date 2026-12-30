@@ -1,8 +1,7 @@
 ---
-title: "【心霊】采女ガード｜市の公報が「霊が出没する」と警告したトンネルの真相"
+title: "【埼玉県】采女ガード｜「霊が出る」と語られる三郷のアンダーパス"
 slug: "shinmisato-tunnel"
 date: "2026-03-28"
-updatedAt: "2026-12-29T15:10:00+09:00"
 prefecture: "埼玉県"
 category: "心霊スポット"
 danger: 3
@@ -10,8 +9,9 @@ credibility: "B"
 tags: ["心霊スポット","トンネル","埼玉"]
 cover: "https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/shinmisato-tunnel/cover.jpg"
 youtube: "https://www.youtube.com/watch?v=N2PP6F5lWqY"
-summary: "埼玉県三郷市の采女ガード（アンダーパス）。市報が「霊が出没するので通らないように」と警告を出したとされる極めて稀な心霊スポット。2ちゃんねる心霊板で殿堂入りし、和服姿の女性の霊・壁から伸びる手・バイク事故の反復・エンジン停止など多様な怪異が語り継がれる。"
+summary: "三郷市の采女ガードには、和服の女性の霊などの噂があります。市の広報が注意を呼びかけたという話もありますが、現物は確認できていません。"
 mapQuery: "采女ガード 埼玉県"
+updatedAt: "2026-12-30T12:53:52+09:00"
 ---
 
 市報が警告した。

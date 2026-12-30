@@ -1,5 +1,5 @@
 ---
-title: "【心霊】東谷山｜名古屋最高峰の山頂で目撃される霊と藁人形の異変"
+title: "【愛知県】東谷山｜名古屋の最高峰に語られる藁人形の噂"
 slug: "tougoku-yama"
 date: "2026-04-25"
 prefecture: "愛知県"
@@ -9,8 +9,9 @@ credibility: "C"
 tags: ["山","神社","心霊スポット"]
 cover: "https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/tougoku-yama/cover.jpg"
 youtube: "https://www.youtube.com/watch?v=MvYhd7a3uYE"
-summary: "愛知県名古屋市守山区と瀬戸市の境界に、標高198メートルの山がある。名古屋市内最高峰・東谷山だ。昼間は家族連れがハイキングに来る。夜は夜景目当てのカップルが来る。山頂に尾張戸神社がある。その境内の木に、五寸釘が打ち込まれた痕跡が発見された。藁人形が見つかった。カーンカーンという音が、夜の山に響く。"
+summary: "名古屋市守山区と瀬戸市の境にある東谷山は、昼はハイキングや夜景で知られる山です。山頂の神社をめぐり藁人形の噂が語られますが、裏付けは確認できていません。"
 mapQuery: "東谷山 愛知県"
+updatedAt: "2026-12-30T12:53:52+09:00"
 ---
 
 愛知県名古屋市守山区と瀬戸市の境界に、標高198メートルの山がある。

@@ -1,7 +1,4 @@
 # 寺家トンネル 出典
 
-- [コジツケ君がゆく「富山県心霊スポット 寺家トンネル（池原隧道）」](https://ameblo.jp/kojitukekun/entry-12699925565.html)
-- [ウワサの心霊話「寺家トンネル（池原隧道）」](https://sinreikousatu.jp/toyama-ziketonneru-sinrei/)
-- [HARILAB「富山の怖すぎる観光名所！幅1.48メートル制限の軽自動車専用トンネル」](https://harilab.com/backnumber/toyama/trip/rare/ikehara/)
-- [大日本観光新聞「富山県最強危険心霊スポット10選」](https://bjtp.tokyo/toyama-sinrei-spot/)
-- [SHIORI「寺家トンネル」](https://shiori-tabi.jp/spots/20886)
+- [富山県 県管理道路の通行規制状況](https://www.pref.toyama.jp/1501/kendodukuri/dourokouwan/douro/kj00014191.html) | 確認日: 2026-12-30 | 区分: 公的資料 | 裏付け: 西俣〜寺家の通行止め
+- [Wikipedia 池原隧道](https://ja.wikipedia.org/wiki/%E6%B1%A0%E5%8E%9F%E9%9A%A7%E9%81%93) | 確認日: 2026-12-30 | 区分: Web資料 | 裏付け: 3本の隧道、開通年、車両制限の看板

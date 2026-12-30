@@ -1,6 +1,3 @@
-[怪異資料館「うさぎの出迎えと怪しい噂の島⁉広島県の心霊スポット『大久野島』」](https://kaii-shiryoukan.com/1119/)
-[landclife「大久野島は毒ガスのせいで心霊現象が起こるようになった？」](https://landclife.com/okunoshima-is-a-psychic-phenomenon-because-of-poison-gas-5374)
-[traveroom.jp「大久野島には怖い毒ガスの歴史が？現在の廃墟には心霊スポットの噂も？」](https://traveroom.jp/ookunoshima-sinrei)
-[心霊スポット恐怖体験談「広島県 大久野島（うさぎの楽園）」](https://shinrei-spot.info/?p=232)
-[ANIREISHA「毒ガス島での怪異・後編」](https://ameblo.jp/prettycurer/entry-12815846114.html)
-[TravelBook「広島で身の毛もよだつおすすめ心霊スポット9選」](https://www.travelbook.co.jp/topic/18814)
+# okunoshima 出典
+
+- [竹原市 大久野島毒ガス資料館紹介](https://www.city.takehara.lg.jp/soshikikarasagasu/chiikizukurika/gyomuannai/7/1957.html) | 確認日: 2026-12-30 | 区分: 公的資料 | 裏付け: 製造の期間、秘匿、遺構、慰霊碑と資料館

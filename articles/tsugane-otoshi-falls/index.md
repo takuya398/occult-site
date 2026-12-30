@@ -1,5 +1,5 @@
 ---
-title: "【心霊】つがね落しの滝｜長崎の景勝地で目撃される人影と滝つぼの異変"
+title: "【長崎県】つがね落しの滝｜景勝地の滝に伝わる話と噂"
 slug: "tsugane-otoshi-falls"
 date: "2026-04-19"
 prefecture: "長崎県"
@@ -9,8 +9,9 @@ credibility: "B"
 tags: ["滝","心霊スポット"]
 cover: "https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/tsugane-otoshi-falls/cover.jpg"
 youtube: "https://www.youtube.com/watch?v=-sOnYJ3YIxY"
-summary: "長崎県西海市大瀬戸町、長崎百景のひとつに選ばれた滝がある。落差20メートル。滝つぼがない。水は岩の上にそのまま落ちる。この地域は「オバケ川」とも呼ばれる。かつてここでキリシタン狩りが行われた。無念にも命を落とした者たちの霊が今もさまよっていると言われている。"
+summary: "西海市大瀬戸町の落差のある滝です。キリシタンの歴史と結びつけた怪談が語られていますが、この滝で起きた出来事としての裏付けは確認できていません。"
 mapQuery: "つがね落しの滝 長崎県"
+updatedAt: "2026-12-30T12:53:52+09:00"
 ---
 
 長崎県西海市大瀬戸町、長崎百景のひとつに選ばれた滝がある。
