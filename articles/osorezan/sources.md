@@ -1,6 +1,3 @@
-- [むつ市観光協会「霊場恐山」](http://mutsu-kanko.jp/miru_01.html)
-- [hirotravel「恐山の心霊体験・ネット口コミ調査」](https://hirotravel.com/aomorikenn/osorezan/page_thumb5.html)
-- [ウワサの心霊話「恐山」](https://sinreikousatu.jp/mount-osore-rumoured-ghost-stories/)
-- [実話怪談「絶対に恐山には行かないバス運転手」](https://kowamushi-lily.com/kowai/shinrei-spot/osorezan/)
-- [カメラスタディラボ「恐山怖い話と最強パワースポットの真実」](https://camerastudy.net/archives/4211)
-- [THE GATE「恐山」](https://thegate12.com/jp/article/84)
+# osorezan 出典
+
+- [むつ市「霊場恐山」](https://www.city.mutsu.lg.jp/bunka/spot/reijyouosorezann.html) | 確認日: 2026-12-30 | 区分: 公的資料 | 裏付け: 開山の伝え、行事、開門時間、休山期間

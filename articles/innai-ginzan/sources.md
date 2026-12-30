@@ -1,8 +1,4 @@
 # 院内銀山 出典
 
-- [Wikipedia「院内銀山」](https://ja.wikipedia.org/wiki/%E9%99%A2%E5%86%85%E9%8A%80%E5%B1%B1)
-- [全国心霊スポット調査・心霊気違「院内銀山」](https://shin-kichi.com/innaiginzan/)
-- [心霊スポット恐怖体験談「秋田県 院内銀山」](https://shinrei-spot.info/?p=181)
-- [怖話（こわばな）「院内銀山」](https://kowabana.jp/boards/40105)
-- [KANEYANの秋田ぶらり旅「秋田最南端の駅・院内の心霊スポット」](https://kaneyanyan.hatenablog.com/entry/2021/08/12/101627)
-- [Tripadvisor「院内銀山跡」口コミ](https://www.tripadvisor.jp/Attraction_Review-g1022323-d1423636-Reviews-Innai_Ginzan_Remains-Yuzawa_Akita_Prefecture_Tohoku.html)
+- [湯沢市「旧院内銀山跡」](https://www.city-yuzawa.jp/site/bunkazai/2180.html) | 確認日: 2026-12-30 | 区分: 公的資料 | 裏付け: 発見と閉山、史跡の構成
+- [湯沢市「院内銀山ゆかり史跡」](https://www.city-yuzawa.jp/site/yuzawatrip/4707.html) | 確認日: 2026-12-30 | 区分: 公的資料 | 裏付け: 史跡の見学条件、異人館、墓地

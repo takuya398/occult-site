@@ -1,5 +1,3 @@
-- [Wikipedia「八幡の藪知らず」](https://ja.wikipedia.org/wiki/%E5%85%AB%E5%B9%A1%E3%81%AE%E8%97%AA%E7%9F%A5%E3%82%89%E3%81%9A)
-- [よろず〜ニュース「水戸黄門も恐怖を味わった心霊スポット 千葉の禁足地に行ってみた」](https://yorozoonews.jp/article/14405214)
-- [日本の秘境「八幡の藪知らず - 数々の伝説を持つ都会の禁足地」](https://japanmystery.com/chiba/yawatayabu.html)
-- [パソ兄さん「八幡の藪知らず」](https://www.pasonisan.com/rvw_trip/15-05yawatano-yabusirazu.html)
-- [ロケットニュース24「禁足地『八幡の藪知らず』の意外な正体」](https://rocketnews24.com/2021/02/04/1456993/)
+# yawatanoyabushirazu 出典
+
+- [市川市「葛飾八幡宮と文化財(八幡の藪知らず)」](https://www.city.ichikawa.lg.jp/page/7428.html) | 確認日: 2026-12-30 | 区分: 公的資料 | 裏付け: 所在、言い伝えの諸説、入会地の説

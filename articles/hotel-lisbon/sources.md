@@ -1,4 +1,3 @@
-- [怪異資料館「カップルが破局する廃墟 三重県の心霊スポット『ホテルリスボン』」](https://kaii-shiryoukan.com/4383/)
-- [ウワサの心霊話「ホテルリスボン」](https://sinreikousatu.jp/hotellisbon-sinrei/)
-- [廃墟検索地図「ホテル・リスボン」](https://haikyo.info/s/17269.html)
-- [都市伝説「ホテルリスボンでは心霊現象が起こる？」](https://urbanlegend.jp/10412/)
+# hotel-lisbon 出典
+
+- [廃墟検索地図「ホテル・リスボン」](https://haikyo.info/s/17269.html) | 確認日: 2026-12-30 | 区分: Web資料 | 裏付け: 亀山市の6階建てホテルであること、物件が管理されていること

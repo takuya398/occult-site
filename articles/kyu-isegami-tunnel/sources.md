@@ -1,7 +1,4 @@
 # 出典
 
-- [中日新聞Web「心霊スポット？旧伊勢神トンネルの秘められた歴史 怪談生み出す人の心とは」（2024年）](https://www.chunichi.co.jp/article/807077)
-- [kowamushi-lily.com「旧伊勢神トンネルの怖い話『めっちゃ寒い』実話怪談・短編」](https://kowamushi-lily.com/kowai/shinrei-spot/kyuuisegamitonnel/)
-- [コジツケ君がゆく「愛知県最恐心霊スポット 旧伊勢神トンネル」](https://ameblo.jp/kojitukekun/entry-12860300827.html)
-- [心霊スポット「旧伊勢神トンネル（きゅういせがみとんねる）」](https://ameblo.jp/a-ishi0515/entry-12803664046.html)
-- [食いしん坊ママの日常「文化財であり心霊スポット。旧伊勢神トンネルへ行ってみた。」](https://kuishinbo-mama.com/kyuuisegamitonnneruniiltutemita/)
+- [文化庁 国指定文化財等データベース「伊世賀美隧道」](https://kunishitei.bunka.go.jp/heritage/detail/101/00001844) | 確認日: 2026-12-30 | 区分: 公的資料 | 裏付け: 完成年、延長、構造、所有者、登録
+- [中日新聞「心霊スポット? 旧伊勢神トンネルの秘められた歴史」](https://www.chunichi.co.jp/article/807077) | 確認日: 2026-12-30 | 区分: 報道資料 | 裏付け: 幅、新トンネル開通、舗装工事、噂と市の記録、研究者の見方

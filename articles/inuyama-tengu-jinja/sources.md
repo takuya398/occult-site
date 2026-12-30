@@ -1,6 +1,3 @@
-- [ウワサの心霊話「鞍馬山教会（犬山天狗神社）」](https://sinreikousatu.jp/inuyamatenguzinzya-sinrei/)
-- [心霊スポット【畏怖】「鞍馬山教会（犬山天狗神社）」](https://haunted-place.info/5990.html)
-- [全国心霊スポット調査「犬山天狗神社」](https://shin-kichi.com/inuyamatengujinja/)
-- [日本の心霊スポット大全集「犬山天狗神社」](https://shinrei-spot.info/?p=642)
-- [廃墟検索地図「鞍馬山教会」](https://haikyo.info/s/16138.html)
-- [心霊スポットスレまとめ「犬山市の怖い話」](https://psychic-spot.chobi.net/Toukai/town_Aichi/Inuyama.html)
+# inuyama-tengu-jinja 出典
+
+- [廃墟検索地図「鞍馬山教会」](https://haikyo.info/s/16138.html) | 確認日: 2026-12-30 | 区分: Web資料 | 裏付け: 愛知県犬山市の宗教施設で、犬山天狗神社と通称されること

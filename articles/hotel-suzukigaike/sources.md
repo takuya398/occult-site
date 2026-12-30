@@ -1,6 +1,4 @@
 # ホテルすずきヶ池 出典
 
-- [新潟心霊スポット探検隊「瀬波の巨大廃ホテル」](https://ameblo.jp/yuuyami73/entry-12601699832.html)
-- [PinkCat009 note「ホテルすずきヶ池の恐怖」](https://note.com/pinkcat009/n/n30fbd61bf27a)
-- [ウワサの心霊話「ホテルすずきヶ池」](https://sinreikousatu.jp/hotelsuzukigaike-sinrei/)
-- [巨大廃墟のホテルすずきヶ池では何が起こるの？（urbanlegend.jp）](https://urbanlegend.jp/10253/)
+- [新潟日報「村上市瀬波温泉で建物火災」](https://www.niigata-nippo.co.jp/articles/-/827847) | 確認日: 2026-12-30 | 区分: 報道資料 | 裏付け: 火災の日時とC棟の半焼、捜査中であること
+- [にいがた経済新聞「廃業ホテル跡地の建物が半焼」](https://www.niikei.jp/2077849) | 確認日: 2026-12-30 | 区分: 報道資料 | 裏付け: 廃業の時期、火の気がなかったこと、放火の可能性の捜査
