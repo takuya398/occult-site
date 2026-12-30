@@ -1,6 +1,9 @@
 import type { EntityEntry, UmaEntry } from "@/types";
 
-type ScorableEntry = UmaEntry | EntityEntry;
+type ScorableEntry = Pick<
+  UmaEntry | EntityEntry,
+  "existence_rank" | "evidence_rank" | "danger" | "views" | "createdAt"
+>;
 
 // 数値マッピング（厳守）
 export const EXISTENCE_RANK_SCORE: Record<string, number> = {

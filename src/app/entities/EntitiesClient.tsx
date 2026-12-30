@@ -3,7 +3,7 @@
 import Link from "next/link";
 import { useEffect, useMemo, useState } from "react";
 import { useRouter, useSearchParams } from "next/navigation";
-import { entities } from "@/loaders";
+import type { EntityListItem } from "@/lib/list-data";
 import { Badge, Card, CardLink, TagChip } from "@/components/ui";
 import FilterDrawer from "@/components/FilterDrawer";
 import { UMA_TAG_CATEGORIES } from "@/data/uma-tags";
@@ -16,25 +16,13 @@ import {
 import UmaCardCover from "./UmaCardCover";
 import { PREFECTURE_ORDER } from "@/constants/prefectures";
 
-// 都道府県フィルター用（geo.scope==="JP" のみ、地域順）
-const prefectureOptions = PREFECTURE_ORDER.filter((pref) =>
-  entities
-    .filter((u) => u.geo?.scope === "JP")
-    .flatMap((u) => u.geo?.prefectures ?? [])
-    .includes(pref)
-);
-
-// 国フィルター用（geo.scope==="INTL" のみ、ユニーク・ソート済）
-const countryOptions = Array.from(
-  new Set(
-    entities
-      .filter((u) => u.geo?.scope === "INTL")
-      .flatMap((u) => u.geo?.countries ?? [])
-      .filter(Boolean)
-  )
-).sort();
-
-export default function EntitiesClient({ commentCounts }: { commentCounts: Record<string, number> }) {
+export default function EntitiesClient({
+  entities,
+  commentCounts,
+}: {
+  entities: EntityListItem[];
+  commentCounts: Record<string, number>;
+}) {
   const router = useRouter();
   const searchParams = useSearchParams();
   const [query, setQuery] = useState(() => searchParams.get("q") ?? "");
@@ -50,6 +38,30 @@ export default function EntitiesClient({ commentCounts }: { commentCounts: Recor
   const [filterOpen, setFilterOpen] = useState(false);
 
   const today = useMemo(() => new Date(), []);
+
+  // 都道府県フィルター用（geo.scope==="JP" のみ、地域順）
+  const prefectureOptions = useMemo(
+    () => PREFECTURE_ORDER.filter((pref) =>
+    entities
+      .filter((u) => u.geo?.scope === "JP")
+      .flatMap((u) => u.geo?.prefectures ?? [])
+      .includes(pref)
+    ),
+    [entities],
+  );
+
+  // 国フィルター用（geo.scope==="INTL" のみ、ユニーク・ソート済）
+  const countryOptions = useMemo(
+    () => Array.from(
+    new Set(
+      entities
+        .filter((u) => u.geo?.scope === "INTL")
+        .flatMap((u) => u.geo?.countries ?? [])
+        .filter(Boolean)
+    )
+  ).sort(),
+    [entities],
+  );
 
   useEffect(() => {
     const handler = setTimeout(() => {
@@ -179,6 +191,7 @@ export default function EntitiesClient({ commentCounts }: { commentCounts: Recor
       return diff !== 0 ? diff : byNewest(a, b);
     });
   }, [
+    entities,
     query,
     selectedTags,
     dangerFilter,

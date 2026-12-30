@@ -4,7 +4,7 @@ import Image from "@/components/SiteImage";
 import Link from "next/link";
 import { useCallback, useEffect, useMemo, useState } from "react";
 import { useRouter, useSearchParams } from "next/navigation";
-import { mysteries } from "@/loaders";
+import type { MysteryListItem } from "@/lib/list-data";
 import { Badge, Card, CardLink, TagChip } from "@/components/ui";
 import FilterDrawer from "@/components/FilterDrawer";
 
@@ -64,7 +64,7 @@ const PARAM_DEFAULTS: Record<string, string> = {
   q: "",
 };
 
-export default function MysteriesClient() {
+export default function MysteriesClient({ mysteries }: { mysteries: MysteryListItem[] }) {
   const router = useRouter();
   const searchParams = useSearchParams();
 
@@ -93,7 +93,7 @@ export default function MysteriesClient() {
             .filter((pref): pref is string => Boolean(pref))
         )
       ),
-    []
+    [mysteries]
   );
 
   // Central URL updater: sets params and deletes defaults to keep URLs clean
@@ -144,7 +144,7 @@ export default function MysteriesClient() {
   const tagOptions = useMemo(() => {
     const tags = mysteries.flatMap((item) => item.tags);
     return Array.from(new Set(tags));
-  }, []);
+  }, [mysteries]);
 
   const handleToggleTag = (tag: string) => {
     setSelectedTags((prev) =>
@@ -229,6 +229,7 @@ export default function MysteriesClient() {
       return Date.parse(b.publishedAt) - Date.parse(a.publishedAt);
     });
   }, [
+    mysteries,
     query,
     regionFilter,
     prefectureFilter,
