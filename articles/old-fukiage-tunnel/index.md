@@ -2,7 +2,6 @@
 title: "【東京都の心霊スポット】旧吹上トンネル｜青梅の峠に残るトンネルと語られる噂"
 slug: "old-fukiage-tunnel"
 date: "2026-03-23"
-updatedAt: "2026-12-29T15:45:00+09:00"
 prefecture: "東京都"
 category: "心霊スポット"
 danger: 3
@@ -12,6 +11,11 @@ cover: "https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/ol
 youtube: "https://www.youtube.com/watch?v=M86SZaq14lo"
 summary: "東京都青梅市の吹上峠に残る旧トンネル。白い和服の女の霊などの噂が語られる。過去に付近の建物で強盗殺人事件があったという地元住民の証言が報じられているが、その住民は「おばけは出ない」とも話している。"
 mapQuery: "旧吹上トンネル 東京都"
+updatedAt: "2026-12-29T19:50:00+09:00"
+factLevel: "reported"
+factBasis: "報道記事で、建設年代の異なる複数のトンネルがあることを確認した。怪異の裏付けではない。"
+phenomenonTags: ["rumor", "denied"]
+evaluatedAt: "2026-12-29"
 ---
 
 東京都青梅市の吹上峠には、3世代のトンネルがある。

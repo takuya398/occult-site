@@ -10,7 +10,11 @@ tags: ["廃屋", "ホテル"]
 cover: "https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/maya-kanko-hotel/cover.jpg"
 youtube: "https://www.youtube.com/watch?v=z_eoz2M8C9E"
 summary: "神戸市の摩耶山中腹に残る旧摩耶観光ホテルは、2021年に国の登録有形文化財になった昭和初期の建築。普段は立入禁止で、公式の見学ツアーがある。心霊の噂に裏付けはない。"
-updatedAt: "2026-12-29T18:51:29+09:00"
+updatedAt: "2026-12-29T19:50:00+09:00"
+factLevel: "official"
+factBasis: "文化庁のデータベースで、建築年と登録有形文化財であることを確認した。怪異の裏付けではない。"
+phenomenonTags: ["rumor"]
+evaluatedAt: "2026-12-29"
 ---
 
 神戸市灘区の摩耶山中腹に、「廃墟の女王」と呼ばれる建物がある。旧摩耶観光ホテル、通称マヤカン。心霊スポットとして語られることもあるが、今は国の登録有形文化財として保存の取り組みが続いている。

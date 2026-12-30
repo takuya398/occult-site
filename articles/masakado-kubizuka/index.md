@@ -2,7 +2,6 @@
 title: "【東京都】将門塚（平将門の首塚）｜大手町に残る供養の地と、語り継がれる祟りの伝説"
 slug: "masakado-kubizuka"
 date: "2026-03-22"
-updatedAt: "2026-12-29"
 prefecture: "東京都"
 category: "心霊スポット"
 danger: 3
@@ -12,6 +11,11 @@ cover: "https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/ma
 youtube: "https://www.youtube.com/watch?v=wpUU78Qo9Z0"
 summary: "東京都千代田区大手町にある将門塚は、平将門の首を供養する場所。京都から首が飛んできたという伝説や祟りの話が語り継がれている。史実と伝承を分けて、参拝の場としての現在を紹介する。"
 mapQuery: "平将門の首塚 東京都"
+updatedAt: "2026-12-29T19:50:00+09:00"
+factLevel: "official"
+factBasis: "千代田区の観光公式サイトで、首塚の伝承と関東大震災後に塚が崩されたことを確認した。怪異の裏付けではない。"
+phenomenonTags: ["rumor"]
+evaluatedAt: "2026-12-29"
 ---
 
 大手町のビル街にある将門塚は、平将門の首を供養する場所として守られ、今も参拝されています。
