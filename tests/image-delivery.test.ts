@@ -5,9 +5,12 @@ import { cloudinaryUrl, deliveryMode } from "../src/lib/image-delivery";
 const base = "https://res.cloudinary.com/dgl4jmgvo/image/upload/";
 const legend = `${base}f_auto,q_auto/legends/saru-yume/a.png`;
 
-test("怪談の画像だけを Cloudinary 変換にする", () => {
+test("記事の4分類を Cloudinary 変換にし、ほかは変えない", () => {
   assert.equal(deliveryMode(legend), "cloudinary");
-  assert.equal(deliveryMode(`${base}f_auto,q_auto/spots/x/a.jpg`), "vercel");
+  for (const folder of ["spots", "mysteries", "uma"]) {
+    assert.equal(deliveryMode(`${base}f_auto,q_auto/${folder}/x/a.jpg`), "cloudinary");
+  }
+  assert.equal(deliveryMode(`${base}f_auto,q_auto/other/x/a.jpg`), "vercel");
   assert.equal(deliveryMode("/logo.png"), "vercel");
 });
 

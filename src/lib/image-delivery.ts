@@ -2,8 +2,13 @@
 // "vercel": これまで通り next/image の変換 / "cloudinary": Cloudinary で変換 / "original": 変換しない
 export type DeliveryMode = "vercel" | "cloudinary" | "original";
 
-// 試験対象は怪談の画像のみ。戻すときは "vercel" にする。
-export const DELIVERY: Record<string, DeliveryMode> = { legends: "cloudinary" };
+// キーは Cloudinary の最上位フォルダー名。戻すときは、Vercel の変換の残量を確認してから "vercel" にする。
+export const DELIVERY: Record<string, DeliveryMode> = {
+  legends: "cloudinary",
+  spots: "cloudinary",
+  mysteries: "cloudinary",
+  uma: "cloudinary",
+};
 
 // 変換の種類を増やさないため、作る幅はこの中だけにする。
 export const DEFAULT_WIDTHS = [160, 640, 1280];
