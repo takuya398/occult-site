@@ -1,13 +1,13 @@
 import { HOME_TITLE, pageMetadata } from "@/lib/seo";
 import Hero from "@/components/Hero";
 import NoticeBoard from "@/components/NoticeBoard";
-import RankingList from "@/components/RankingList";
+import RecentUpdates from "@/components/RecentUpdates";
 import FeatureList from "@/components/FeatureList";
 import ArticleGridWithFilter from "@/components/ArticleGridWithFilter";
 import CategoryList from "@/components/CategoryList";
 import PopularTags from "@/components/PopularTags";
 import SidebarRankingWidget from "@/components/SidebarRankingWidget";
-import { getAllLatest, getLatestGrouped, getDailyHeroArticle } from "@/lib/server-loaders";
+import { getAllLatest, getLatestGrouped, getDailyHeroArticle, getDailyPicks } from "@/lib/server-loaders";
 import { getRankingItems } from "@/lib/ranking/getRankingItems";
 import type { Metadata } from "next";
 
@@ -15,19 +15,19 @@ export const metadata: Metadata = pageMetadata({
   path: "/",
   title: HOME_TITLE,
   absolute: true,
-  description: "心霊スポット、怪談・都市伝説、UMA、未解決事件を集めたオカルト情報サイト。各地の噂や伝承、事件の経緯を記事ごとに整理し、都道府県やタグ、人気ランキングから気になる話を探して読み比べることができます。",
+  description: "心霊スポット、怪談・都市伝説、UMA、未解決事件を集めたオカルト情報サイト。各地の噂や伝承、事件の経緯を記事ごとに整理し、都道府県やタグから気になる話を探して読み比べることができます。",
 });
 
 export const revalidate = 86400;
 
 export default async function Home() {
-  const articles = await getAllLatest(20);
-  const grouped = await getLatestGrouped(12);
-
-  const rankingArticles = articles.slice(0, 5);
-  const featureArticles = articles.slice(0, 3);
-
+  // 同じ記事が続けて並ばないように、上の枠で使った記事を下の枠から外す
   const heroArticle = await getDailyHeroArticle();
+  const recentArticles = (await getAllLatest(6)).filter((x) => x.href !== heroArticle.href).slice(0, 5);
+  const shown = [heroArticle.href, ...recentArticles.map((x) => x.href)];
+  const picks = await getDailyPicks(shown);
+  // 重なりをなくした分、読み込む画像が増えないように「すべて」は8件にする
+  const grouped = await getLatestGrouped(12, [...shown, ...picks.map((x) => x.href)], 8);
 
   const [weeklyRanking, monthlyRanking, yearlyRanking] = await Promise.all([
     getRankingItems("weekly", "all", 10).catch(() => []),
@@ -47,17 +47,17 @@ export default async function Home() {
               <NoticeBoard />
             </Hero>
 
-            {/* 2. 人気ランキング */}
+            {/* 2. 最近の更新 */}
             <section>
-              <RankingList articles={rankingArticles} />
+              <RecentUpdates articles={recentArticles} />
             </section>
 
-            {/* 3. 特集・まとめ */}
+            {/* 3. ピックアップ */}
             <section>
-              <FeatureList articles={featureArticles} />
+              <FeatureList articles={picks} />
             </section>
 
-            {/* 4. 新着記事（ジャンルフィルタ付き） */}
+            {/* 4. カテゴリー別の新着・更新 */}
             <section>
               <ArticleGridWithFilter grouped={grouped} />
             </section>

@@ -8,36 +8,25 @@ type ArticleCard = {
   summary?: string;
 };
 
-const RANK_BADGE = [
-  "bg-yellow-400 text-yellow-950",
-  "bg-zinc-300 text-zinc-800 dark:bg-zinc-600 dark:text-zinc-100",
-  "bg-orange-400 text-orange-950",
-  "bg-zinc-700 text-zinc-200",
-  "bg-zinc-700 text-zinc-200",
-];
-
 type Props = {
   articles: ArticleCard[];
 };
 
-export default function RankingList({ articles }: Props) {
+export default function RecentUpdates({ articles }: Props) {
   if (!articles.length) return null;
   const [first, ...rest] = articles;
 
   return (
     <div className="space-y-5">
       <h2 className="text-xl font-semibold text-zinc-800 dark:text-zinc-200">
-        人気ランキング
+        最近の更新
       </h2>
       <div className="grid gap-4 lg:grid-cols-2">
-        {/* 1位 — 大きく */}
+        {/* 最新の1件 — 大きく */}
         <Link
           href={first.href}
-          className="group relative flex flex-col overflow-hidden rounded-xl border-2 border-yellow-400/60 bg-white dark:bg-zinc-900 hover:-translate-y-0.5 transition-transform"
+          className="group relative flex flex-col overflow-hidden rounded-xl border border-zinc-200 bg-white dark:border-zinc-800 dark:bg-zinc-900 hover:-translate-y-0.5 transition-transform"
         >
-          <span className="absolute left-3 top-3 z-10 flex h-9 w-9 items-center justify-center rounded-full bg-yellow-400 text-yellow-950 text-sm font-black shadow">
-            1
-          </span>
           <div className="relative aspect-video w-full overflow-hidden bg-zinc-200 dark:bg-zinc-800">
             {first.cover ? (
               <ArticleImage
@@ -64,19 +53,14 @@ export default function RankingList({ articles }: Props) {
           </div>
         </Link>
 
-        {/* 2〜5位 */}
+        {/* 続く4件 */}
         <div className="grid grid-cols-2 gap-3">
-          {rest.slice(0, 4).map((item, i) => (
+          {rest.slice(0, 4).map((item) => (
             <Link
               key={item.href}
               href={item.href}
               className="group relative flex flex-col overflow-hidden rounded-xl border border-zinc-200 bg-white dark:border-zinc-800 dark:bg-zinc-900 hover:-translate-y-0.5 transition-transform"
             >
-              <span
-                className={`absolute left-2 top-2 z-10 flex h-7 w-7 items-center justify-center rounded-full text-xs font-black shadow ${RANK_BADGE[i + 1]}`}
-              >
-                {i + 2}
-              </span>
               <div className="relative aspect-video w-full overflow-hidden bg-zinc-200 dark:bg-zinc-800">
                 {item.cover ? (
                   <ArticleImage

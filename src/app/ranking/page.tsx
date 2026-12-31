@@ -47,9 +47,9 @@ export async function generateMetadata({ searchParams }: Props): Promise<Metadat
   const cLabel = CATEGORY_LABEL[category];
   const title =
     category === "all"
-      ? `${pLabel}人気ランキング`
-      : `${pLabel}人気${cLabel}ランキング`;
-  const description = `${pLabel}よく読まれている${cLabel === "総合" ? "" : cLabel + "の"}心霊スポット・都市伝説・UMAをランキング形式でご紹介。`;
+      ? `反応の多い記事ランキング（${pLabel}）`
+      : `反応の多い${cLabel}ランキング（${pLabel}）`;
+  const description = `${category === "all" ? "心霊スポット・怪談・UMA・怪事件" : cLabel}の記事を、${pLabel}のコメントといいねの多い順に紹介します。`;
 
   return pageMetadata({ path: "/ranking", title, description });
 }
@@ -72,18 +72,17 @@ export default async function RankingPage({ searchParams }: Props) {
         <Breadcrumbs
           items={[
             { label: "ホーム", href: "/" },
-            { label: "人気ランキング" },
+            { label: "反応の多い記事" },
           ]}
         />
 
         {/* Page header */}
         <div className="mb-8">
           <h1 className="text-2xl font-black tracking-tight text-zinc-900 dark:text-zinc-100 sm:text-3xl">
-            人気ランキング
+            反応の多い記事ランキング
           </h1>
           <p className="mt-2 text-sm text-zinc-500 dark:text-zinc-400">
-            {pLabel}よく読まれている{cLabel === "総合" ? "" : cLabel + "の"}
-            コンテンツをランキング形式でご紹介
+            {category === "all" ? "全カテゴリー" : cLabel}の記事を、{pLabel}のコメントといいねの多い順に並べています
           </p>
         </div>
 
@@ -135,7 +134,7 @@ export default async function RankingPage({ searchParams }: Props) {
 
         {/* Note */}
         <p className="mt-12 text-center text-xs text-zinc-300 dark:text-zinc-700">
-          ランキングはコメント数・いいね数をもとに集計しています
+          コメント1件を3点、コメントへのいいね1件を1点として集計し、同点は新しい順に並べています。慰霊の場や実在の事件などを扱う記事は含めていません
         </p>
       </div>
     </div>
