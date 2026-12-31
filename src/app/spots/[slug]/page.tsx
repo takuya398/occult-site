@@ -1,3 +1,4 @@
+import { splitArticleTokens } from "@/lib/article-tokens";
 import { toJstIso } from "@/lib/dates";
 import { DEFAULT_OG_IMAGE, summarize } from "@/lib/seo";
 import { type Metadata } from "next";
@@ -229,10 +230,7 @@ export default async function SpotsDetailPage({
     ? `https://www.google.com/maps?q=${spot.lat},${spot.lng}&output=embed`
     : null;
 
-  const hasVideoToken = contentBody.includes("{{VIDEO}}");
-  const [beforeVideo, afterVideo = ""] = contentBody.split("{{VIDEO}}");
-  const hasMapToken = beforeVideo.includes("{{MAP}}");
-  const [beforeMap, afterMap = ""] = beforeVideo.split("{{MAP}}");
+  const parts = splitArticleTokens(contentBody);
 
   // {{HOTLINES}} の位置に相談窓口の部品を差し込む
   const renderMarkdown = (markdown: string) =>
@@ -371,29 +369,31 @@ export default async function SpotsDetailPage({
           {spot.evaluation && <SpotEvaluationCard evaluation={spot.evaluation} />}
           <Card>
             <div className="prose prose-neutral max-w-none dark:prose-invert">
-              {renderMarkdown(beforeMap)}
-              {hasMapToken && mapUrl && (
-                <div className="not-prose my-6 overflow-hidden rounded-xl border border-zinc-200 dark:border-zinc-700">
-                  <iframe
-                    src={mapUrl}
-                    width="100%"
-                    height="400"
-                    style={{ border: 0 }}
-                    allowFullScreen
-                    loading="lazy"
-                    referrerPolicy="no-referrer-when-downgrade"
-                    title={`${spot.title}の地図`}
-                  />
-                </div>
-              )}
-              {afterMap && renderMarkdown(afterMap)}
-              {hasVideoToken && videoUrl && (
-                <div className="my-6">
-                  <EmbedMedia url={videoUrl} />
-                </div>
-              )}
-              {afterVideo && renderMarkdown(afterVideo)}
-              {!hasVideoToken && videoUrl && (
+              {parts.map((part, i) => {
+                if (part.type === "text") return <Fragment key={i}>{renderMarkdown(part.text)}</Fragment>;
+                if (part.type === "map") {
+                  return mapUrl ? (
+                    <div key={i} className="not-prose my-6 overflow-hidden rounded-xl border border-zinc-200 dark:border-zinc-700">
+                      <iframe
+                        src={mapUrl}
+                        width="100%"
+                        height="400"
+                        style={{ border: 0 }}
+                        allowFullScreen
+                        loading="lazy"
+                        referrerPolicy="no-referrer-when-downgrade"
+                        title={`${spot.title}の地図`}
+                      />
+                    </div>
+                  ) : null;
+                }
+                return videoUrl ? (
+                  <div key={i} className="my-6">
+                    <EmbedMedia url={videoUrl} />
+                  </div>
+                ) : null;
+              })}
+              {videoUrl && !parts.some((part) => part.type === "video") && (
                 <div className="my-6">
                   <EmbedMedia url={videoUrl} />
                 </div>

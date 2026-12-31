@@ -10,7 +10,7 @@ tags: ["心霊スポット","洞窟","湯河原","椿ライン"]
 cover: "https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/shitodo-no-iwaya/cover"
 youtube: "https://www.youtube.com/watch?v=uA0yPtypie8"
 summary: "湯河原町鍛冶屋のしとどの窟は、源頼朝が身を隠したと伝えられる岩屋です。洞内外の観音像は、江戸時代に地域の人々が死者の供養のために奉納したものです。"
-mapQuery: "しとどの巌 神奈川県"
+mapQuery: "しとどの窟 神奈川県湯河原町"
 updatedAt: "2026-12-30T12:53:25+09:00"
 ---
 
