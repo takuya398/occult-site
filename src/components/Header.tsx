@@ -140,16 +140,16 @@ export default function Header() {
     <>
       <header className="fixed top-0 left-0 right-0 z-20 border-b border-zinc-200 bg-white/95">
         {/* ── 1段目 ── */}
-        <div className="mx-auto flex w-full max-w-5xl items-center justify-between px-4 py-3 sm:px-6">
+        <div className="mx-auto flex w-full max-w-5xl items-center justify-between gap-4 px-4 py-3 sm:px-6 xl:max-w-7xl">
           {/* サイト名 */}
           <Link href="/" className="flex shrink-0 items-center gap-2 whitespace-nowrap text-sm font-semibold tracking-tight sm:text-base">
             <Image src="/logo.png" alt="オカルトペディア" width={28} height={28} className="rounded-full" priority />
             オカルトペディア
           </Link>
 
-          {/* PC: ナビ + 検索 */}
+          {/* 幅1280px以上: ナビ + 検索 / 640〜1279px: 検索だけ(ナビは2段目) */}
           <div className="hidden sm:flex sm:items-center sm:gap-4">
-            <nav className="flex items-center gap-3 text-sm text-zinc-600">
+            <nav className="hidden items-center gap-3 text-sm text-zinc-600 xl:flex">
               {navLinks.map((link) => {
                 const isActive = pathname.startsWith(link.href);
                 const { className, style } = navPill(link.variant);
@@ -188,8 +188,8 @@ export default function Header() {
           </button>
         </div>
 
-        {/* ── 2段目（Mobile専用: ナビ） ── */}
-        <div className="sm:hidden overflow-x-auto no-scrollbar px-4 pt-1 pb-2">
+        {/* ── 2段目（幅1280px未満: ナビ） ── */}
+        <div className="mx-auto max-w-5xl overflow-x-auto no-scrollbar px-4 pt-1 pb-2 sm:px-6 xl:hidden">
           <nav className="flex items-center gap-2 w-max">
             {navLinks.map((link) => {
               const isActive = pathname.startsWith(link.href);
