@@ -6,7 +6,7 @@ factLevel: "official"
 factBasis: "前橋市の案内で、施設の所在地と概要を確認した。「まゆみ」の話や怪異の裏付けは確認できていない。"
 phenomenonTags: ["rumor"]
 evaluatedAt: "2026-12-29"
-updatedAt: "2026-12-29T15:00:00+09:00"
+updatedAt: "2026-12-31T16:28:00+09:00"
 prefecture: "群馬県"
 category: "心霊スポット"
 danger: 2
@@ -158,8 +158,6 @@ mapQuery: "赤城少年自然の家 群馬県"
 **施設利用について**
 
 利用を希望する場合は、赤城少年自然の家へ直接問い合わせること（前橋市の案内）。
-
-![赤い屋根の建物と駐車場を真上から見た航空写真の地図画面](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/akagi-shizen-no-ie/scene4.jpg)
 
 ---
 

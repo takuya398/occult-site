@@ -122,6 +122,11 @@
     "stage": "日本（山間部の集落が舞台として語られがち／断定不可）",
     "motif": "呪いの木箱・因習・閉鎖集落",
     "tone": "じわりと重い絶望感",
+    "coverImage": {
+      "type": "image",
+      "src": "https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/legends/kotoribako/37e639b7-b2d4-4b3e-a39b-21e741552685-1024x683.jpg",
+      "alt": "障子から光が差す暗い和室に置かれた、赤い染みのある古い木箱のイメージ画像"
+    },
     "videoUrls": [
       "https://www.youtube.com/watch?v=i2_FuQwLtOc"
     ],
