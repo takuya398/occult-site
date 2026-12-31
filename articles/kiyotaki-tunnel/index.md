@@ -28,7 +28,7 @@ evaluatedAt: "2026-12-29"
 
 清滝トンネルは、京都市右京区の清滝へ向かう道にあるトンネルだ。廃線になった鉄道用トンネルを道路に転用したもので、入口の信号で交互に通行する。
 
-![scene1](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/kiyotaki-tunnel/scene1.jpg)
+![だいだい色の照明が続く、狭いトンネルの内部の画像](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/kiyotaki-tunnel/scene1.jpg)
 
 ---
 
@@ -69,7 +69,7 @@ evaluatedAt: "2026-12-29"
 
 車のボンネットに人が落ちてきた、窓に手形が付いていた、という噂もある。
 
-![scene2](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/kiyotaki-tunnel/scene2.jpg)
+![トンネルを歩く白い服の女性と、「タスケテ」の赤い文字のイメージ画像](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/kiyotaki-tunnel/scene2.jpg)
 
 ---
 
@@ -81,7 +81,7 @@ evaluatedAt: "2026-12-29"
 
 > ※ 噂や体験談は、事実を保証するものではありません。
 
-![scene3](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/kiyotaki-tunnel/scene3.jpg)
+![車の前に浮かぶ女性の霊と、青信号のともるトンネルのイメージ画像](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/kiyotaki-tunnel/scene3.jpg)
 
 ---
 
@@ -95,7 +95,7 @@ evaluatedAt: "2026-12-29"
 
 深夜の訪問や騒音は避けること。
 
-![scene4](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/kiyotaki-tunnel/scene4.jpg)
+![暗いトンネルの奥に浮かぶ、人の顔のような影のイメージ画像](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/kiyotaki-tunnel/scene4.jpg)
 
 ---
 

@@ -42,7 +42,7 @@ mapQuery: "宮城県仙台市太白区 八木山橋"
 
 東北大学新聞の記事は、人の背丈より高い欄干と、乗り越えを防ぐ返しが設けられていると伝えています。
 
-![scene1](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/yagiyama-bridge/scene1.jpg)
+![両側に高いフェンスが続く、夜の橋の画像](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/yagiyama-bridge/scene1.jpg)
 
 ---
 
@@ -77,7 +77,7 @@ mapQuery: "宮城県仙台市太白区 八木山橋"
 
 橋を通ると引き寄せられる、人影が見える、といった噂があります。いずれも裏づけは確認できていません。
 
-![scene2](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/yagiyama-bridge/scene2.jpg)
+![つたの絡む高いフェンスと、夜の橋の車道の画像](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/yagiyama-bridge/scene2.jpg)
 
 ---
 
@@ -85,7 +85,7 @@ mapQuery: "宮城県仙台市太白区 八木山橋"
 
 出典と発言者を確認できる体験談は見つかっていません。出所を確かめられない話は、この記事では体験談として紹介しません。
 
-![scene3](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/yagiyama-bridge/scene3.jpg)
+![霧の夜の橋を、うつむいて歩く人のイメージ画像](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/yagiyama-bridge/scene3.jpg)
 
 ---
 
@@ -101,7 +101,7 @@ mapQuery: "宮城県仙台市太白区 八木山橋"
 
 {{HOTLINES}}
 
-![scene4](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/yagiyama-bridge/scene4.jpg)
+![夜の橋で手を合わせる男性と、後ろに立つ女性の霊のイメージ画像](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/yagiyama-bridge/scene4.jpg)
 
 ---
 

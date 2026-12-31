@@ -45,7 +45,7 @@ updatedAt: "2026-12-31T13:23:00+09:00"
 
 信憑性はCとした。公園の情報は公的な資料で確認できる一方、怪異の話は噂や伝聞が中心で、背景として語られる事件や事故も確認できていないためだ。
 
-![scene1](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/akigase-park/scene1.jpg)
+![竹やぶの奥へ続く、落ち葉の積もった薄暗い道の写真](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/akigase-park/scene1.jpg)
 
 ---
 
@@ -93,7 +93,7 @@ JR埼京線の中浦和駅から、秋ヶ瀬緑道を歩いて30分以上かか�
 
 似た話が複数の記事に載っているが、目撃した人の名前や日時は分からない。互いに独立した証言かどうかも確かめられない。
 
-![scene2](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/akigase-park/scene2.jpg)
+![街灯の下の夜道に浮かぶ、両手を上げた子どものような影の画像](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/akigase-park/scene2.jpg)
 
 ---
 
@@ -105,7 +105,7 @@ JR埼京線の中浦和駅から、秋ヶ瀬緑道を歩いて30分以上かか�
 
 語り手自身も、熱に浮かされて見た幻の可能性はあると話している。
 
-![scene3](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/akigase-park/scene3.jpg)
+![金網のフェンスに沿って続く夜道の写真](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/akigase-park/scene3.jpg)
 
 **川沿いで聞こえた笑い声**
 
@@ -122,7 +122,7 @@ JR埼京線の中浦和駅から、秋ヶ瀬緑道を歩いて30分以上かか�
 - **祠を荒らさない。** 信仰の場として、触れたり傷つけたりしない。
 - **駐車場は公園を利用する人のためのもの。** 園外の用事での駐車や、長時間の滞留は避ける。
 
-![scene4](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/akigase-park/scene4.jpg)
+![白いもやがかかった、金網のフェンス沿いの夜道の画像](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/akigase-park/scene4.jpg)
 
 ---
 

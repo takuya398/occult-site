@@ -20,17 +20,17 @@ updatedAt: "2026-12-29T19:23:33+09:00"
 
 開聞トンネルは、御倉本1号トンネル（全長152m）と御倉本2号トンネル（全長625m）をまとめた呼び名だ。休暇村指宿の紹介によると1966年に造られた。照明はなく、天井の採光窓から光が入る。二つのトンネルの間には、骨組みだけの区間がある。
 
-![scene1](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/kaimon-tunnel/scene1.jpg)
+![天井の開口部から木の根が垂れ下がる、トンネルの内部の写真](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/kaimon-tunnel/scene1.jpg)
 
 同じ紹介では、ゴルフ場や公園の利用者から地元の人の農作業が見えないようにする目隠しとして造られた、とされている。
 
 ## 語られる怪談
 
-![scene2](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/kaimon-tunnel/scene2.jpg)
+![だいだい色の壁と波形の天井が続く、トンネルの内部の写真](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/kaimon-tunnel/scene2.jpg)
 
 採光窓から女性が逆さまにのぞく、といった噂がある。裏付けは確認できていない。
 
-![scene3](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/kaimon-tunnel/scene3.jpg)
+![天井の採光窓から光が差し込む、トンネルの内部の写真](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/kaimon-tunnel/scene3.jpg)
 
 {{VIDEO}}
 
@@ -42,4 +42,4 @@ updatedAt: "2026-12-29T19:23:33+09:00"
 
 道幅が狭く暗いため、ライトを点けてゆっくり走る。トンネル内で停車や消灯をしない。
 
-![scene4](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/kaimon-tunnel/scene4.jpg)
+![トンネルの出口から見える、木々に囲まれた道の写真](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/kaimon-tunnel/scene4.jpg)

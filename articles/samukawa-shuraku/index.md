@@ -20,19 +20,19 @@ updatedAt: "2026-12-31T13:11:20+09:00"
 
 宮崎日日新聞によると、ミカンやビワ、桃などが育ち「桃源郷」として知られた。明治初期には五十数戸、250人超が暮らしていた。
 
-![scene1](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/samukawa-shuraku/scene1.jpg)
+![屋根と外壁が崩れかけた、木造の廃屋の写真](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/samukawa-shuraku/scene1.jpg)
 
 ## 集団移転
 
 過疎化が進み、1978年に寒川小・中学校が廃校になった。病院がないことや水源の維持の難しさが決め手となり、1989年に最後の6世帯13人が集団移転した。西都市の年表には同年3月の移転完工式が記録されている。
 
-![scene2](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/samukawa-shuraku/scene2.jpg)
+![縁側に古い椅子や物が残る、廃屋の写真](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/samukawa-shuraku/scene2.jpg)
 
 ## 移転の後
 
 2023年の取材では、建物の多くが朽ち、旧校舎も半倒壊していたと伝えられている。移転した人々は市内の地区で新しい生活を送った。
 
-![scene3](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/samukawa-shuraku/scene3.jpg)
+![天井が落ちかけ、木材が散らばる廃屋の廊下の写真](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/samukawa-shuraku/scene3.jpg)
 
 {{VIDEO}}
 
@@ -40,7 +40,7 @@ updatedAt: "2026-12-31T13:11:20+09:00"
 
 山道は険しく、建物は崩れるおそれがある。残された家財に触れない。元住民や関係者の思いを傷つける紹介や行為は控えてほしい。
 
-![scene4](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/samukawa-shuraku/scene4.jpg)
+![木々の中を上へ続く、落ち葉の積もった石段の写真](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/samukawa-shuraku/scene4.jpg)
 
 ## 画像のクレジット
 

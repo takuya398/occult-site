@@ -16,7 +16,7 @@ updatedAt: "2026-12-30T12:53:25+09:00"
 
 苔むした坑口の奥に、切り石を積んだ長い闇が続きます。旧天城トンネル（正式名称は天城山隧道）は、「霊が出る」と語られることの多いトンネルです。ただ、その姿を形づくっているのは、明治の土木技術と文学の舞台としての歴史です。
 
-![scene1](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/kyu-amagi-tunnel/scene1.jpg)
+![明かりに照らされた石壁が続く、暗いトンネルの内部の画像](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/kyu-amagi-tunnel/scene1.jpg)
 
 ## 明治の石造トンネル
 
@@ -24,13 +24,13 @@ updatedAt: "2026-12-30T12:53:25+09:00"
 
 1998年に国の登録有形文化財となり、2001年には道路トンネルとして初めて国の重要文化財に指定されました。この指定にともない、登録有形文化財の登録は抹消されています。
 
-![scene2](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/kyu-amagi-tunnel/scene2.jpg)
+![石積みの壁が奥まで続き、出口の光が見えるトンネルの画像](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/kyu-amagi-tunnel/scene2.jpg)
 
 ## 『伊豆の踊子』と踊子歩道
 
 川端康成の小説『伊豆の踊子』ゆかりのトンネルとして知られ、映画にも登場してきました。浄蓮の滝から河津七滝までの「踊子歩道」の一部です。
 
-![scene3](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/kyu-amagi-tunnel/scene3.jpg)
+![石積みのトンネルに立つ、白い服の女性の霊のイメージ画像](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/kyu-amagi-tunnel/scene3.jpg)
 
 ## 語られる噂
 
@@ -40,7 +40,7 @@ updatedAt: "2026-12-30T12:53:25+09:00"
 
 ## 訪れるときの注意
 
-![scene4](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/kyu-amagi-tunnel/scene4.jpg)
+![トンネルの壁際に置かれたぬいぐるみと花、奥の人影のイメージ画像](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/kyu-amagi-tunnel/scene4.jpg)
 
 公衆トイレは冬季に閉鎖されます。天候や道路の状況は出かける前に確認し、壁面に触れて傷つけないようにしてください。文化財であることを忘れずに歩きたい場所です。
 

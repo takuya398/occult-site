@@ -27,7 +27,7 @@ evaluatedAt: "2026-12-29"
 
 移転の時期と理由は資料によって説明が異なる。1972年の浦山ダム着工に伴う移転とする記事がある一方、1980年頃とする紹介もある。集落そのものはダムの湖に沈んでいない。
 
-![scene1](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/take-shuraku/scene1.jpg)
+![杉林の中で崩れ落ちた、木造の廃屋の画像](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/take-shuraku/scene1.jpg)
 
 ## 基本情報
 
@@ -43,7 +43,7 @@ evaluatedAt: "2026-12-29"
 
 2003年発売のゲーム『SIREN』の羽生蛇村は、この集落がモデルだと語られている。地元の公民館長が「製作者が訪れて情景を参考にした」と話した取材記事がある。ただし、制作会社の公式発表は今回確認できなかった。
 
-![scene2](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/take-shuraku/scene2.jpg)
+![杉林の奥へ続く、細い山道の画像](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/take-shuraku/scene2.jpg)
 
 ## 語られている噂
 
@@ -54,7 +54,7 @@ evaluatedAt: "2026-12-29"
 
 2013年の火事は祟りではなく放火だった。
 
-![scene3](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/take-shuraku/scene3.jpg)
+![杉林の暗い山道に立つ4人の後ろ姿のイメージ画像](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/take-shuraku/scene3.jpg)
 
 ## 立ち入ってはいけない理由
 
@@ -65,7 +65,7 @@ evaluatedAt: "2026-12-29"
 
 信仰の場である神社を含め、肝試し目的の訪問はしないでほしい。
 
-![scene4](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/take-shuraku/scene4.jpg)
+![霧の漂う廃集落を見つめる4人の後ろ姿のイメージ画像](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/take-shuraku/scene4.jpg)
 
 ## 動画
 

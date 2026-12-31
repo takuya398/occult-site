@@ -35,7 +35,7 @@ updatedAt: "2026-12-29T19:23:33+09:00"
 
 旧小峰トンネル（小峰隧道）は、小峰峠の旧道にあるトンネルだ。現在は廃道になっている区間とされ、心霊スポットとして知られている。
 
-![scene1](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/kyu-komine-tunnel/scene1.jpg)
+![赤と青の落書きがある、暗いトンネルの内部の画像](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/kyu-komine-tunnel/scene1.jpg)
 
 ---
 
@@ -68,7 +68,7 @@ updatedAt: "2026-12-29T19:23:33+09:00"
 
 撮影した写真に、いないはずの人影のようなものが写っていたという話がある。
 
-![scene2](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/kyu-komine-tunnel/scene2.jpg)
+![トンネルを走る車のルームミラーに、人影が映るイメージ画像](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/kyu-komine-tunnel/scene2.jpg)
 
 ---
 
@@ -80,7 +80,7 @@ updatedAt: "2026-12-29T19:23:33+09:00"
 
 > ※ 噂や体験談は、事実を保証するものではありません。
 
-![scene3](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/kyu-komine-tunnel/scene3.jpg)
+![霧の山中にある、暗いトンネルの入り口のイメージ画像](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/kyu-komine-tunnel/scene3.jpg)
 
 ---
 
@@ -94,7 +94,7 @@ updatedAt: "2026-12-29T19:23:33+09:00"
 
 深夜の大声や集団での行動は避けること。
 
-![scene4](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/kyu-komine-tunnel/scene4.jpg)
+![杉林の道の先にある、古いトンネルの入り口の画像](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/kyu-komine-tunnel/scene4.jpg)
 
 ---
 

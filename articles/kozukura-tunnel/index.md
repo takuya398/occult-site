@@ -30,7 +30,7 @@ mapQuery: "神奈川県鎌倉市小坪 小坪トンネル 県道311号線"
 
 紹介サイトによると、川端康成の短編「無言」（1953年）には、トンネルの手前に火葬場があり、幽霊が出る噂があるという趣旨の描写があります。当サイトは原典を直接確認していません。
 
-![scene1](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/kozukura-tunnel/scene1.jpg)
+![だいだい色の照明がともる、壁の黒ずんだトンネルの内部の画像](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/kozukura-tunnel/scene1.jpg)
 
 ---
 
@@ -75,7 +75,7 @@ mapQuery: "神奈川県鎌倉市小坪 小坪トンネル 県道311号線"
 - 上から女性や武者の姿が落ちてくる
 - 窓ガラスに手形がつく
 
-![scene2](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/kozukura-tunnel/scene2.jpg)
+![草木に覆われた斜面と、道路のトンネルの入り口の画像](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/kozukura-tunnel/scene2.jpg)
 
 ---
 
@@ -83,7 +83,7 @@ mapQuery: "神奈川県鎌倉市小坪 小坪トンネル 県道311号線"
 
 出典と発言者を確認できる体験談は見つかっていません。出所を確かめられない話は、この記事では体験談として紹介しません。
 
-![scene3](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/kozukura-tunnel/scene3.jpg)
+![車のフロントガラスに付いた、無数の白い手形のイメージ画像](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/kozukura-tunnel/scene3.jpg)
 
 ---
 
@@ -91,7 +91,7 @@ mapQuery: "神奈川県鎌倉市小坪 小坪トンネル 県道311号線"
 
 現役の道路です。徒歩での立ち入りや、トンネル内での停車、肝試し目的の低速走行は事故につながります。周辺には住宅や火葬場があるため、夜間の騒音や撮影は控えてください。
 
-![scene4](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/kozukura-tunnel/scene4.jpg)
+![トンネルの天井から車の前へ逆さに現れる女性の霊のイメージ画像](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/kozukura-tunnel/scene4.jpg)
 
 ---
 

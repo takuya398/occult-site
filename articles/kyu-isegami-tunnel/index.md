@@ -20,19 +20,19 @@ updatedAt: "2026-12-30T12:37:46+09:00"
 
 文化庁の資料では、明治30年(1897年)の完成、延長308メートルの石造で、所有者は豊田市。2000年に国の登録有形文化財となった。
 
-![scene1](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/kyu-isegami-tunnel/scene1.jpg)
+![小さな照明が点々と続く、暗いトンネルの内部の画像](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/kyu-isegami-tunnel/scene1.jpg)
 
 ## 役割の移り変わり
 
 中日新聞によると、幅は約3.2メートル。1960年に新しい伊勢神トンネルが開通し、物流の道はそちらに移った。市は路面の修繕を重ね、2023年には舗装工事を行った。
 
-![scene2](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/kyu-isegami-tunnel/scene2.jpg)
+![石積みの壁が続き、奥に出口の光が見えるトンネルの画像](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/kyu-isegami-tunnel/scene2.jpg)
 
 ## 怪談とその背景
 
 すすり泣きや人柱の噂がある。同紙の取材で市の担当者は、1959年の伊勢湾台風で近くの母子が亡くなり幽霊になったという噂が語られる一方、トンネル内や付近で死者が出た記録は市に残っていないと説明した。研究者は、不安を感じやすい場所に自然に生まれた話とみている。
 
-![scene3](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/kyu-isegami-tunnel/scene3.jpg)
+![夜道の車の前に立つ、着物姿の女性の霊のイメージ画像](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/kyu-isegami-tunnel/scene3.jpg)
 
 {{VIDEO}}
 
@@ -42,4 +42,4 @@ updatedAt: "2026-12-30T12:37:46+09:00"
 
 {{MAP}}
 
-![scene4](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/kyu-isegami-tunnel/scene4.jpg)
+![車のルームミラーに映る、軍服のような姿の人影のイメージ画像](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/kyu-isegami-tunnel/scene4.jpg)

@@ -27,7 +27,7 @@ evaluatedAt: "2026-12-29"
 
 閉業の正確な年は分かっていない。1990年代の前半から半ばに閉じたとする紹介がある。
 
-![scene1](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/naruto-skyline/scene1.jpg)
+![壁に落書きがあり、板でふさがれた廃屋の外観の画像](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/naruto-skyline/scene1.jpg)
 
 ## 基本情報
 
@@ -43,13 +43,13 @@ evaluatedAt: "2026-12-29"
 
 目立つ場所に廃墟が長く残ったことに加え、2010年制作の心霊映像作品『稲川淳二 四国巡礼・恐怖の現場』で廃ホテルとして取り上げられたことで知られるようになった。
 
-![scene2](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/naruto-skyline/scene2.jpg)
+![壁紙のはがれた、下へ続く暗い階段の画像](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/naruto-skyline/scene2.jpg)
 
 ## 語られている噂
 
 長い髪の女性の霊が現れる、写真に何かが写る、といった話がある。ホテルで人が亡くなった、火災があったという話も番組やネットで語られているが、新聞記事や公的記録による裏付けは確認できていない。
 
-![scene3](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/naruto-skyline/scene3.jpg)
+![暗い階段の下に立つ、赤い服の女性のイメージ画像](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/naruto-skyline/scene3.jpg)
 
 ## 立ち入ってはいけない理由
 
@@ -57,7 +57,7 @@ evaluatedAt: "2026-12-29"
 - 閉業後も所有者がいるとみられ、無断で入れば不法侵入になるおそれがある
 - 道路沿いの路上駐車は事故につながる
 
-![scene4](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/naruto-skyline/scene4.jpg)
+![ひさしのある入り口と、草の茂る廃屋の外観の画像](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/naruto-skyline/scene4.jpg)
 
 ## 動画
 

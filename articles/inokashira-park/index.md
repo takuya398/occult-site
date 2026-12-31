@@ -45,7 +45,7 @@ evaluatedAt: "2026-12-29"
 
 1994年4月には、公園内で男性の遺体の一部が見つかる事件が起きた。事件は未解決のまま、2009年に公訴時効を迎えている。被害者とご遺族に配慮し、このページでは詳しい内容を扱わない。
 
-![scene1](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/inokashira-park/scene1.jpg)
+![木の説明板と竹の柵がある、石で囲まれた湧き水の画像](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/inokashira-park/scene1.jpg)
 
 ---
 
@@ -90,7 +90,7 @@ evaluatedAt: "2026-12-29"
 
 夜の池の周辺に白い服の女の霊がさまよう、という話がある。白いワンピースの幽霊という姿は、ホラー作品の影響が大きいのではないかという指摘もある。
 
-![scene2](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/inokashira-park/scene2.jpg)
+![暗い池でボートに乗る2人と、岸辺の小さなお堂のイメージ画像](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/inokashira-park/scene2.jpg)
 
 ---
 
@@ -98,7 +98,7 @@ evaluatedAt: "2026-12-29"
 
 出典を開いて確認できた体験談は、現時点ではありません。
 
-![scene3](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/inokashira-park/scene3.jpg)
+![桜の花びらが散る公園の、石のテーブルと腰掛けの画像](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/inokashira-park/scene3.jpg)
 
 ---
 
@@ -112,7 +112,7 @@ evaluatedAt: "2026-12-29"
 
 夜の池の周辺は足元が見えにくい。深夜の大声や集団での行動は避けること。
 
-![scene4](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/inokashira-park/scene4.jpg)
+![街灯に照らされた、夜の池沿いの道とごみ箱のイメージ画像](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/inokashira-park/scene4.jpg)
 
 ---
 

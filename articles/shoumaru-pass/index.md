@@ -39,7 +39,7 @@ mapQuery: "埼玉県飯能市 正丸峠"
 
 埼玉新聞の1991年8〜9月号には正丸峠の怪奇な噂について詳細な特集記事が組まれた記録があり、「妖怪よつんばい」という呼び名でこの峠の怪異が語られていたことが記録されている。「白い着物を着た女性・四つん這いで追いかけてくる老婆・男の子の霊・人面犬・口裂け女」などのバリエーション豊かな怪談が語り継がれている。
 
-![scene1](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/shoumaru-pass/scene1.jpg)
+![点検の看板と信号機が立つ、正丸トンネルの入り口の画像](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/shoumaru-pass/scene1.jpg)
 
 ---
 
@@ -102,7 +102,7 @@ mapQuery: "埼玉県飯能市 正丸峠"
 **正丸トンネル内でも心霊現象が発生する**
 峠道だけでなく、現役の正丸トンネル内でも心霊現象が報告されている。
 
-![scene2](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/shoumaru-pass/scene2.jpg)
+![道の中央に立つ杉の木と、注意を知らせる標識の画像](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/shoumaru-pass/scene2.jpg)
 
 ---
 
@@ -112,7 +112,7 @@ mapQuery: "埼玉県飯能市 正丸峠"
 
 マダムシカダのブログによる記録。「埼玉県の最強心霊スポット正丸峠をご存じですか？昭和世代なら知っている『あなたの知らない世界』でも紹介されてしまうほど、心霊現象が多いのです。かくいうマダムも、失踪事件を起こしたときに正丸峠に……」という書き出しで始まる体験談が残っている。「今はクマが出るから行くのはやめたほうがいいです」という現代の追記も印象的だ。（マダムシカダのブログより）
 
-![scene3](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/shoumaru-pass/scene3.jpg)
+![夜の山道を車の前へはう、女性の霊のイメージ画像](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/shoumaru-pass/scene3.jpg)
 
 **体験談②「埼玉新聞の1991年8月14日号と9月9日号に、正丸峠の怪奇な噂について特集記事が組まれた。『妖怪よつんばい』という名称はこの記事で初めて目にした」**
 
@@ -140,7 +140,7 @@ traveroom.jpによる解説記事。「走り屋や頭文字Dの聖地として�
 **夜間の山道の孤立**
 夜間は人気が完全になくなる山道だ。万が一のトラブルに対処できない状況になりやすい。
 
-![scene4](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/shoumaru-pass/scene4.jpg)
+![霧の夜道のガードレール脇に立つ、白い服の女性のイメージ画像](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/shoumaru-pass/scene4.jpg)
 
 ---
 

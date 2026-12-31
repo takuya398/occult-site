@@ -43,7 +43,7 @@ evaluatedAt: "2026-12-29"
 
 旧善波トンネル（善波隧道）は、神奈川県の伊勢原市と秦野市の境にあります。神奈川新聞によると、1928年に供用され、1963年に新善波隧道ができた後は裏道として使われています。
 
-![scene1](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/kyu-zenba-tunnel/scene1.jpg)
+![だいだい色の照明がともる、夜のトンネルの入り口のイメージ画像](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/kyu-zenba-tunnel/scene1.jpg)
 
 ---
 
@@ -81,7 +81,7 @@ evaluatedAt: "2026-12-29"
 - 走る車の前に人影が飛び出す
 - バイクの若者が車と並んで走り、姿を消す
 
-![scene2](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/kyu-zenba-tunnel/scene2.jpg)
+![ぬれた路面に照明が映る、トンネルの内部のイメージ画像](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/kyu-zenba-tunnel/scene2.jpg)
 
 ---
 
@@ -89,7 +89,7 @@ evaluatedAt: "2026-12-29"
 
 出典と発言者を確認できる体験談は見つかっていません。出所を確かめられない話は、この記事では体験談として紹介しません。
 
-![scene3](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/kyu-zenba-tunnel/scene3.jpg)
+![車の前を横切る、透けた子どもの姿のイメージ画像](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/kyu-zenba-tunnel/scene3.jpg)
 
 ---
 
@@ -97,7 +97,7 @@ evaluatedAt: "2026-12-29"
 
 現役の道路です。峠道はカーブが多く、歩行や停車は危険です。神奈川新聞の記事には、付近の落石注意の看板も取り上げられています。肝試し目的の訪問は避けてください。
 
-![scene4](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/kyu-zenba-tunnel/scene4.jpg)
+![薄暗い照明の下に続く、トンネルの内部のイメージ画像](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/kyu-zenba-tunnel/scene4.jpg)
 
 ---
 

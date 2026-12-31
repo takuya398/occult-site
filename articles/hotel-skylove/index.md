@@ -19,11 +19,11 @@ updatedAt: "2026-12-29T21:18:51+09:00"
 
 ホテルすかいらぶは、伊勢原市にあったコテージ形式のホテルだ。廃業後は廃墟となった。
 
-![scene1](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/hotel-skylove/scene1.jpg)
+![布団が散らばり、窓のガラスがなくなった廃屋の部屋の画像](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/hotel-skylove/scene1.jpg)
 
 読売新聞は、2022年1月20日の夜に伊勢原市善波の廃業したホテル敷地で火災があり、平屋と2階建ての建物各3棟が全焼したと報じた。けが人はいなかった。現場は心霊スポットとして話題になっていた場所とされる。記事はホテル名を示していないが、このホテルの敷地とみられる。現在の建物の状態は確認していない。
 
-![scene2](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/hotel-skylove/scene2.jpg)
+![花柄のソファとベッドが残る、廃ホテルの客室の画像](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/hotel-skylove/scene2.jpg)
 
 2017年1月にも建物の火災があったと、複数の個人サイトが伝えている。
 
@@ -31,7 +31,7 @@ updatedAt: "2026-12-29T21:18:51+09:00"
 
 殺人事件があって廃業した、女性の霊が出る、という話が広まった。事件を裏付ける記録は確認できていない。**事実として扱える話ではない。**
 
-![scene3](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/hotel-skylove/scene3.jpg)
+![落書きされた廃車と、草木に覆われた看板のある入り口の画像](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/hotel-skylove/scene3.jpg)
 
 {{VIDEO}}
 
@@ -39,4 +39,4 @@ updatedAt: "2026-12-29T21:18:51+09:00"
 
 無断の立ち入りは、法に触れるおそれがあり、火災跡は崩れる危険もある。近隣への迷惑にもなる。
 
-![scene4](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/hotel-skylove/scene4.jpg)
+![廃屋の窓の奥に立つ、白い服の人影のイメージ画像](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/hotel-skylove/scene4.jpg)

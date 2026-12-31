@@ -37,7 +37,7 @@ updatedAt: "2026-12-30T12:53:52+09:00"
 
 1842年（天保13年）に山田早苗が著した「玉川泝源日記」には、この場所が「五十人淵」という名で記されている。ただし、ここで確認できるのは名前の記載までで、遊女の殺害が起きたことを裏付けるものではない。現在は厳重な立入禁止措置が取られており、「関東最恐の心霊スポット」として知られている。
 
-![scene1](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/oiran-buchi/scene1.jpg)
+![さびた鉄骨の支柱が立つ、森の中の古いつり橋の画像](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/oiran-buchi/scene1.jpg)
 
 ---
 
@@ -89,13 +89,13 @@ updatedAt: "2026-12-30T12:53:52+09:00"
 **独特の冷気・重い空気**
 淵の周辺は独特の冷気と重苦しい空気があり、近づくだけで体調に変化を感じるという体験談が語り継がれている。
 
-![scene2](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/oiran-buchi/scene2.jpg)
+![格子の奥に並ぶ着物姿の遊女たちと、手前の男を描いたイメージ画像](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/oiran-buchi/scene2.jpg)
 
 ---
 
 ## 体験談
 
-![scene3](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/oiran-buchi/scene3.jpg)
+![夜の渓流に、着物姿の女性たちの霊が立つイメージ画像](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/oiran-buchi/scene3.jpg)
 
 **体験談①「集英社オンラインのホラー探検隊が沢登りで花魁淵の最深部に挑んだ。探検隊を本物の心霊現象が襲った」**
 
@@ -125,7 +125,7 @@ Podcast「昭和オカルト奇譚」（マサ）による体験記録。「山�
 **山間部の危険**
 山間部のため夜間は完全な暗闇になる。野生動物も生息している。
 
-![scene4](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/oiran-buchi/scene4.jpg)
+![車の窓の外に現れた女性の霊と、「慰霊碑」の石碑のイメージ画像](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/oiran-buchi/scene4.jpg)
 
 ---
 

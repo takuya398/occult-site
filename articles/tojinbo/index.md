@@ -39,7 +39,7 @@ mapQuery: "東尋坊 福井県"
 
 自殺の名所と呼ばれることもあり、現地では看板や電話の設置など、命を守る取り組みが行われている。
 
-![scene1](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/tojinbo/scene1.jpg)
+![柱のような岩が並ぶ断崖と、奥に見える海と島の画像](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/tojinbo/scene1.jpg)
 
 ---
 
@@ -90,7 +90,7 @@ mapQuery: "東尋坊 福井県"
 
 近くの雄島にも、回り方にまつわる言い伝えがある。
 
-![scene2](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/tojinbo/scene2.jpg)
+![曇り空の下の、荒い岩場と海の画像](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/tojinbo/scene2.jpg)
 
 ---
 
@@ -98,7 +98,7 @@ mapQuery: "東尋坊 福井県"
 
 出典を開いて確認できた体験談は、現時点ではありません。
 
-![scene3](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/tojinbo/scene3.jpg)
+![木造の小さなお堂に立つ、石の地蔵の画像](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/tojinbo/scene3.jpg)
 
 ---
 
@@ -114,7 +114,7 @@ mapQuery: "東尋坊 福井県"
 
 {{HOTLINES}}
 
-![scene4](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/tojinbo/scene4.jpg)
+![「東尋坊」「国定公園越前海岸」と書かれた木の標柱と海の画像](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/tojinbo/scene4.jpg)
 
 ---
 

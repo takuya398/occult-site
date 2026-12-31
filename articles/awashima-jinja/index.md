@@ -57,7 +57,7 @@ mapQuery: "和歌山県和歌山市加太 淡嶋神社"
 
 「宝物殿には髪の毛が伸びる人形がある」という噂があり、テレビ番組「北野誠のおまえら行くな。」スピンオフや「初出し世界の恐怖映像 超絶叫200%最強版！」などのTV特番で取り上げられたことで全国的な知名度を獲得した。
 
-![scene1](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/awashima-jinja/scene1.jpg)
+![朱塗りの柵の奥に並ぶ、着物姿の日本人形の画像](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/awashima-jinja/scene1.jpg)
 
 ---
 
@@ -120,7 +120,7 @@ mapQuery: "和歌山県和歌山市加太 淡嶋神社"
 **夜になると雰囲気が一変する**
 昼間は観光客で賑わう場所だが、「夜になると心霊スポットのような雰囲気が漂う」という証言が複数残っており、夜間の雰囲気が昼間とは全く異なるとされている。
 
-![scene2](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/awashima-jinja/scene2.jpg)
+![開いた朱色の扉の奥に並ぶ、たくさんのひな人形の画像](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/awashima-jinja/scene2.jpg)
 
 ---
 
@@ -132,7 +132,7 @@ mapQuery: "和歌山県和歌山市加太 淡嶋神社"
 
 「友人は、同じ種類の人形が並べられていることにちょっと怖いと感じたようです」という言葉も残っており、視覚的な恐怖と物理的な怪異が重なった体験として語り継がれている。（奇々怪々より）
 
-![scene3](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/awashima-jinja/scene3.jpg)
+![ガラスケースに入った髪の長い日本人形のイメージ画像](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/awashima-jinja/scene3.jpg)
 
 **体験談②「髪ののびる人形がまつられているという人形供養の神社です。日本人形がずらっと並ぶ姿に奇妙な感覚に襲われます」**
 
@@ -160,7 +160,7 @@ Tripadvisorに投稿された訪問者の口コミ（2016年）。体験では�
 **夜間の閉門時間**
 参拝時間は9時〜17時。夜間の立入は禁止されている。
 
-![scene4](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/awashima-jinja/scene4.jpg)
+![人形の並ぶ部屋で頭を押さえてうつむく人のイメージ画像](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/awashima-jinja/scene4.jpg)
 
 ---
 

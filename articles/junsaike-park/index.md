@@ -20,11 +20,11 @@ updatedAt: "2026-12-30T12:41:50+09:00"
 
 新潟市の案内によると、東池と西池の二つの砂丘湖がある地区公園で、面積は7万3000平方メートル。名前は、池に生える水生植物のジュンサイに由来する。東池にはスイレンやヒシ、西池にはジュンサイなどが見られる。
 
-![scene1](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/junsaike-park/scene1.jpg)
+![木立の中の浅い流れと、周りの草や石の画像](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/junsaike-park/scene1.jpg)
 
 名木のしだれ桜があり、春にはライトアップが行われる。
 
-![scene2](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/junsaike-park/scene2.jpg)
+![水草の浮かぶ池と、岸辺に咲く桜の画像](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/junsaike-park/scene2.jpg)
 
 ## 砂丘がつくった池
 
@@ -38,7 +38,7 @@ updatedAt: "2026-12-30T12:41:50+09:00"
 
 夜に女性の人影を見た、といった噂がある。裏付けとなる公的な記録は確認していない。噂は公園の事実とは分けて受け止めてほしい。
 
-![scene3](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/junsaike-park/scene3.jpg)
+![月の夜に照らされた、しだれ桜の画像](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/junsaike-park/scene3.jpg)
 
 {{VIDEO}}
 
@@ -50,4 +50,4 @@ updatedAt: "2026-12-30T12:41:50+09:00"
 
 周辺は住宅地だ。夜間に大声を出したり、撮影のために長く滞在したりしない。水辺では足元に気を付ける。
 
-![scene4](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/junsaike-park/scene4.jpg)
+![草木に囲まれた、夕暮れの暗い池の画像](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/junsaike-park/scene4.jpg)

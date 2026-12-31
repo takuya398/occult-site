@@ -45,7 +45,7 @@ updatedAt: "2026-12-31T13:44:47+09:00"
 
 信憑性はCとした。トンネルは実在するが、知名度の元になった市報の話を確認できず、怪異の話も噂や伝聞が中心のためだ。
 
-![scene1](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/shinmisato-tunnel/scene1.jpg)
+![夜の地下道の入り口と、奥へ続く歩道の画像](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/shinmisato-tunnel/scene1.jpg)
 
 ---
 
@@ -98,7 +98,7 @@ JR武蔵野線「新三郷駅」から徒歩約10分。ららぽーと新三郷�
 
 トンネルの中で寒気を感じるという話がある。
 
-![scene2](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/shinmisato-tunnel/scene2.jpg)
+![地下道に立つ白い服の女性と、壁から出る手のイメージ画像](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/shinmisato-tunnel/scene2.jpg)
 
 ---
 
@@ -110,7 +110,7 @@ JR武蔵野線「新三郷駅」から徒歩約10分。ららぽーと新三郷�
 
 トンネルを出て救急車を呼んだが、到着したときには跡形もなかったという。いつ、誰が体験したのかは書かれていない。（心霊スポット畏怖より）
 
-![scene3](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/shinmisato-tunnel/scene3.jpg)
+![昼間の地下道の入り口と、中へ入る車の画像](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/shinmisato-tunnel/scene3.jpg)
 
 **体験談「快晴なのに、異様に湿っぽかった」**
 
@@ -138,7 +138,7 @@ JR武蔵野線「新三郷駅」から徒歩約10分。ららぽーと新三郷�
 
 車の通行が多い抜け道だ。夜に肝試しで歩くことは避けること。
 
-![scene4](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/shinmisato-tunnel/scene4.jpg)
+![赤い照明に照らされた、地下道の歩道と車道の画像](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/shinmisato-tunnel/scene4.jpg)
 
 ---
 

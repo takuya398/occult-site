@@ -45,7 +45,7 @@ mapQuery: "南畑ダム 福岡県"
 
 信憑性はCとした。ダムの歴史は公的な資料で確認できる一方、怪異の話は噂や伝聞で、背景として語られる事件にもダムとの関係を確認できないものがあるためだ。
 
-![scene1](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/minamihata-dam/scene1.jpg)
+![夜のダムの上の道に、人影が立つイメージ画像](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/minamihata-dam/scene1.jpg)
 
 ---
 
@@ -108,7 +108,7 @@ mapQuery: "南畑ダム 福岡県"
 
 近くの墓地で騒ぐと呪われるという噂がある。供花を踏んだ人が後に亡くなったという話もあるが、確認できる記録はない。
 
-![scene2](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/minamihata-dam/scene2.jpg)
+![「南畑ダム」と書かれた銘板の画像](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/minamihata-dam/scene2.jpg)
 
 ---
 
@@ -118,7 +118,7 @@ mapQuery: "南畑ダム 福岡県"
 
 「トイレで上を向くと女性の霊が覗き込んでいる」という話は、心霊情報サイトで噂として紹介されている。個人の体験として確認できたものではない。
 
-![scene3](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/minamihata-dam/scene3.jpg)
+![山に囲まれたダムと湖面のイメージ画像](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/minamihata-dam/scene3.jpg)
 
 **体験談「釣りの帰りにダム横を走っていると、後部座席から原因不明の物音がずっと聞こえた」**
 
@@ -156,7 +156,7 @@ mapQuery: "南畑ダム 福岡県"
 
 ダム周辺には住民が生活しているエリアも近い。深夜の騒音・ゴミの投棄は厳禁だ。
 
-![scene4](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/minamihata-dam/scene4.jpg)
+![フェンスと街灯のある、ダムの上の道の画像](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/minamihata-dam/scene4.jpg)
 
 ---
 

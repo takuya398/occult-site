@@ -47,7 +47,7 @@ mapQuery: "地球岬 北海道"
 
 一方で、飛び降り自殺の名所と語られることもある。
 
-![scene1](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/chikyu-misaki/scene1.jpg)
+![夜の霧の中に浮かぶ、海辺の鐘のイメージ画像](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/chikyu-misaki/scene1.jpg)
 
 ---
 
@@ -112,7 +112,7 @@ JR室蘭本線「母恋駅」から徒歩約30分または車で約5分。室蘭
 
 断崖の縁付近で崖下から手が伸びてくるのを目撃したという体験談が残っている。立ち入り禁止エリアでふざけていると足を引っ張られたという報告も多い。
 
-![scene2](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/chikyu-misaki/scene2.jpg)
+![球形の飾りが付いた鐘と、海を眺める人たちのイメージ画像](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/chikyu-misaki/scene2.jpg)
 
 ---
 
@@ -124,7 +124,7 @@ JR室蘭本線「母恋駅」から徒歩約30分または車で約5分。室蘭
 
 > ※ 体験談は個人の証言であり、事実を保証するものではありません。
 
-![scene3](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/chikyu-misaki/scene3.jpg)
+![霧の断崖に立つ、白い服の長い髪の女性のイメージ画像](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/chikyu-misaki/scene3.jpg)
 
 ---
 
@@ -150,7 +150,7 @@ JR室蘭本線「母恋駅」から徒歩約30分または車で約5分。室蘭
 
 体が重くなる・寒気・頭痛などの体調異変を訴える訪問者が多い。精神的に不安定な状態での訪問は特に避けること。
 
-![scene4](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/chikyu-misaki/scene4.jpg)
+![夜の岬で、カメラの画面に映った女性の顔のイメージ画像](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/chikyu-misaki/scene4.jpg)
 
 ---
 

@@ -45,7 +45,7 @@ evaluatedAt: "2026-12-29"
 
 欄干には珍しく蛍光灯の高欄照明がある。欄干に衝突する交通事故が多かったため、夜間の視認性を上げる目的で設置されたと説明されている。
 
-![scene1](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/kohoku-bridge/scene1.jpg)
+![河川敷から見た、緑色のアーチ橋の画像](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/kohoku-bridge/scene1.jpg)
 
 ---
 
@@ -88,7 +88,7 @@ evaluatedAt: "2026-12-29"
 
 髪の長い女性が手招きをしていた、という噂もある。
 
-![scene2](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/kohoku-bridge/scene2.jpg)
+![夜の橋の歩道に立つ、白い服の長い髪の女性のイメージ画像](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/kohoku-bridge/scene2.jpg)
 
 ---
 
@@ -96,7 +96,7 @@ evaluatedAt: "2026-12-29"
 
 出典を開いて確認できた体験談は、現時点ではありません。
 
-![scene3](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/kohoku-bridge/scene3.jpg)
+![歩道から見た、アーチ橋と車道の画像](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/kohoku-bridge/scene3.jpg)
 
 ---
 
@@ -110,7 +110,7 @@ evaluatedAt: "2026-12-29"
 
 暗く足元が見えにくい。
 
-![scene4](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/kohoku-bridge/scene4.jpg)
+![街灯のともる夜の橋と、飾りの付いた親柱の画像](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/kohoku-bridge/scene4.jpg)
 
 ---
 

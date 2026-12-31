@@ -51,7 +51,7 @@ updatedAt: "2026-12-30T12:53:52+09:00"
 
 「大晦日の深夜に霧が立ち込め裸足の足音が聞こえると神隠しに遭う」「存在しないはずのカーブミラーが現れる」「トンネル上の廃神社の鐘が夜中に鳴る」という3つの怪談で知られる。
 
-![scene1](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/ozako-tunnel/scene1.jpg)
+![岩肌の残る壁と、奥にだいだい色の明かりが見えるトンネルの画像](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/ozako-tunnel/scene1.jpg)
 
 ---
 
@@ -118,7 +118,7 @@ updatedAt: "2026-12-30T12:53:52+09:00"
 
 大晦日の夜に訪れた者が濃い霧に包まれ、視界を失いかけたという体験談が残っている。
 
-![scene2](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/ozako-tunnel/scene2.jpg)
+![霧の中、トンネルへ続く足跡のイメージ画像](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/ozako-tunnel/scene2.jpg)
 
 ---
 
@@ -132,7 +132,7 @@ updatedAt: "2026-12-30T12:53:52+09:00"
 
 「反射的に恐怖を感じ、その場から急いで逃げた」と語っている。翌日改めて確認しに行くとカーブミラーは消えていたという。（ウワサの心霊話より）
 
-![scene3](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/ozako-tunnel/scene3.jpg)
+![割れたカーブミラーが立つ、岩壁のトンネルのイメージ画像](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/ozako-tunnel/scene3.jpg)
 
 **体験談②「大晦日の深夜に訪れると濃い霧に包まれ、背後から何かがついてくる感覚があった」**
 
@@ -174,7 +174,7 @@ updatedAt: "2026-12-30T12:53:52+09:00"
 
 現役の生活道路でもあり、深夜の騒音・ゴミ等は地域住民への迷惑となる。
 
-![scene4](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/ozako-tunnel/scene4.jpg)
+![トンネルのそばに鳥居と石段、石仏が並ぶイメージ画像](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/ozako-tunnel/scene4.jpg)
 
 ---
 

@@ -43,7 +43,7 @@ updatedAt: "2026-12-31T13:44:47+09:00"
 
 かつては平和の滝、西岡水源地とともに「札幌三大心霊スポット」と呼ばれていたという。信憑性はCとした。トンネルの歴史は市の資料で確認できるが、怪異の話は噂や個人の体験談で、裏付けがないためだ。
 
-![scene1](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/kyu-kobetsuzawa-tunnel/scene1.jpg)
+![裸電球がともり、出口の光が見えるトンネルの内部のイメージ画像](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/kyu-kobetsuzawa-tunnel/scene1.jpg)
 
 ---
 
@@ -88,7 +88,7 @@ updatedAt: "2026-12-31T13:44:47+09:00"
 
 帰宅した後に物音がした、しばらくして事故に遭ったという話もある。トンネルとの関係を示すものはない。
 
-![scene2](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/kyu-kobetsuzawa-tunnel/scene2.jpg)
+![森の中に立つ、小さな古い祠のイメージ画像](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/kyu-kobetsuzawa-tunnel/scene2.jpg)
 
 ---
 
@@ -100,7 +100,7 @@ updatedAt: "2026-12-31T13:44:47+09:00"
 
 両肩に手が乗ったように感じ、お経を唱えると消えた。ところが直後に耳元で声がして、気を失った。目を覚ますと友人の車の中だったと書かれている。（北海道そらマガジンより）
 
-![scene3](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/kyu-kobetsuzawa-tunnel/scene3.jpg)
+![トンネルの壁に浮かぶ、赤黒い人型の影のイメージ画像](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/kyu-kobetsuzawa-tunnel/scene3.jpg)
 
 > ※ 体験談は個人の証言であり、事実を保証するものではありません。
 
@@ -126,7 +126,7 @@ updatedAt: "2026-12-31T13:44:47+09:00"
 
 現在機能している新小別沢トンネルは普通に通行できる。心霊スポット目的での急停車・徘徊は交通事故の原因になる。
 
-![scene4](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/kyu-kobetsuzawa-tunnel/scene4.jpg)
+![雪の残る道と、大きなトンネルの入り口のイメージ画像](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/kyu-kobetsuzawa-tunnel/scene4.jpg)
 
 ---
 

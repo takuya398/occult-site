@@ -43,7 +43,7 @@ updatedAt: "2026-12-31T13:44:47+09:00"
 
 信憑性はCとした。建物と営業の時期は複数の訪問記で確認できる一方、怪異の話や、背景として語られる死者の話には裏付けがないためだ。
 
-![scene1](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/oga-prince-hotel/scene1.jpg)
+![破片の散らばる階段と、落書きのある柱の画像](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/oga-prince-hotel/scene1.jpg)
 
 ---
 
@@ -98,7 +98,7 @@ updatedAt: "2026-12-31T13:44:47+09:00"
 
 地下にある赤い椅子に座ると不幸が起きるという噂がある。「Ruin's Cat」の筆者が探索したときには、地下に赤い椅子は見当たらなかったという。
 
-![scene2](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/oga-prince-hotel/scene2.jpg)
+![天井が傷み、床に破片の散らばる暗い広間の画像](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/oga-prince-hotel/scene2.jpg)
 
 ---
 
@@ -110,7 +110,7 @@ updatedAt: "2026-12-31T13:44:47+09:00"
 
 ところが途中から、友人が手を振り返す前に、先輩が先へ進むようになった。おかしいと思った友人が走って追いつき、なぜ進んだのかと聞くと、先輩は「お前、振り返してただろ」と答えたという。2人が車に戻ると、助手席のガラスに手形がいくつか付いていたと書かれている。（日本の心霊スポット大全集より）
 
-![scene3](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/oga-prince-hotel/scene3.jpg)
+![窓からつたの入り込んだ、廃墟の暗い廊下の画像](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/oga-prince-hotel/scene3.jpg)
 
 **語られている噂**
 
@@ -148,7 +148,7 @@ updatedAt: "2026-12-31T13:44:47+09:00"
 
 周辺は道が狭く人通りが少ない。携帯電話の電波が圏外になる可能性もある。
 
-![scene4](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/oga-prince-hotel/scene4.jpg)
+![窓ガラスのない、4階建ての廃ホテルの外観のイメージ画像](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/oga-prince-hotel/scene4.jpg)
 
 ---
 

@@ -43,7 +43,7 @@ mapQuery: "青木ヶ原樹海 山梨県"
 
 信憑性はCとした。自然や歴史は公的な資料で確認できる一方、怪異の話は伝聞が中心で、裏付けがないためだ。
 
-![scene1](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/aokigahara/scene1.jpg)
+![木漏れ日が差す森の道と、奥を歩く人の写真](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/aokigahara/scene1.jpg)
 
 写真: Big Ben in Japan / CC BY-SA 2.0
 
@@ -89,7 +89,7 @@ mapQuery: "青木ヶ原樹海 山梨県"
 
 「複数の自衛隊員が見た」と書かれることもあるが、たどれる出所は、投稿者が友人の自衛官から聞いたという1つの話だった。別々の証言が一致したものとは言えない。
 
-![scene2](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/aokigahara/scene2.jpg)
+![こけむした地面に木の根が張る森の画像](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/aokigahara/scene2.jpg)
 
 ---
 
@@ -105,7 +105,7 @@ mapQuery: "青木ヶ原樹海 山梨県"
 
 別の訓練では、「助けて」という声とともに女性が近づいてきた。道に迷い、偶然見つけた隊員に助けを求めた人だったという。こちらは、霊ではなく生きている人の話として語られている。
 
-![scene3](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/aokigahara/scene3.jpg)
+![林の中に立つ、借金の相談を呼びかける看板の写真](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/aokigahara/scene3.jpg)
 
 写真: Davide Mauro / CC BY-SA 4.0
 
@@ -120,7 +120,7 @@ mapQuery: "青木ヶ原樹海 山梨県"
 - **自然を傷つけない。** 動植物や溶岩を採ること、たき火や野営は控えるよう、山梨県の公式観光サイトが呼びかけている。
 - **困っている人や異変に気づいたら、** 警察（110番）に連絡する。
 
-![scene4](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/aokigahara/scene4.jpg)
+![洞窟の入り口へ下りる石段と竹の手すりの写真](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/aokigahara/scene4.jpg)
 
 写真: Kounoichi / CC BY-SA 4.0
 

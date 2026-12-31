@@ -22,11 +22,11 @@ updatedAt: "2026-12-31T13:11:20+09:00"
 
 ## 語られる怪談
 
-![scene2](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/ushikubi-tunnel/scene2.jpg)
+![トンネルの壁際に立つ、供え物の置かれた石の地蔵の画像](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/ushikubi-tunnel/scene2.jpg)
 
 トンネル内の地蔵の首が落ちる、老婆の霊が出る、といった噂がある。裏付けは確認できていない。
 
-![scene3](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/ushikubi-tunnel/scene3.jpg)
+![地蔵のない台座に、瓶や缶が供えられている画像](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/ushikubi-tunnel/scene3.jpg)
 
 {{VIDEO}}
 
@@ -38,4 +38,4 @@ updatedAt: "2026-12-31T13:11:20+09:00"
 
 山道では落石や野生動物に注意する。夜間の通行は避け、地蔵などに触れない。
 
-![scene4](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/ushikubi-tunnel/scene4.jpg)
+![壁の塗装がはがれ、入り口に小さな明かりが並ぶトンネルの画像](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/ushikubi-tunnel/scene4.jpg)

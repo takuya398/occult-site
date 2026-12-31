@@ -26,7 +26,7 @@ evaluatedAt: "2026-12-29"
 
 将門塚は東京都千代田区大手町1-2-1にある、東京都指定の旧跡です。神田明神は、祭神である平将門の首を納めた墳墓で、かつて神田明神があった旧跡でもあると説明しています。
 
-![scene1](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/masakado-kubizuka/scene1)
+![「将門塚」の説明が書かれた案内板の画像](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/masakado-kubizuka/scene1)
 
 ---
 
@@ -48,7 +48,7 @@ evaluatedAt: "2026-12-29"
 
 京都でさらされた将門の首が東国へ飛び、この地に落ちたという伝説があります。その後、荒れた塚の周りで災いが起き、祟りを恐れた人々が改めて供養したとも言い伝えられています。これらは伝説であり、史実として確認されたものではありません。
 
-![scene2](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/masakado-kubizuka/scene2)
+![さらし首と、それを見上げる人々を描いた白黒の絵](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/masakado-kubizuka/scene2)
 
 ---
 
@@ -58,7 +58,7 @@ evaluatedAt: "2026-12-29"
 
 戦後の工事で重機が横転したという話も伝えられていますが、当サイトでは一次資料を確認できていません。
 
-![scene3](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/masakado-kubizuka/scene3)
+![ビルの前に立つ石碑と、供えられた花の画像](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/masakado-kubizuka/scene3)
 
 ---
 
@@ -66,7 +66,7 @@ evaluatedAt: "2026-12-29"
 
 史蹟将門塚保存会などによる整備が重ねられ、第6次改修工事は2021年4月26日に竣工しました。供養と祈りの場なので、静かに参拝し、周囲の人の迷惑にならないようにしてください。
 
-![scene4](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/masakado-kubizuka/scene4)
+![夜の石碑の背後に、武者の顔が浮かぶイメージ画像](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/masakado-kubizuka/scene4)
 
 ---
 

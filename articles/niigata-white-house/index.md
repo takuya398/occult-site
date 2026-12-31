@@ -19,15 +19,15 @@ updatedAt: "2026-12-29T21:18:51+09:00"
 
 この廃屋には、家族が殺害されたという怪談がある。しかし、廃墟を紹介する個人サイトは、物件は管理されており心霊などの噂は事実無根だと記している。別のサイトも、会社経営者の別荘が使われなくなった建物だという地元の人の話を紹介している。当サイトでも事件の記録は確認していない。
 
-![scene1](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/niigata-white-house/scene1.jpg)
+![木々に囲まれた、落書きのある2階建ての廃屋の画像](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/niigata-white-house/scene1.jpg)
 
 ## 怪談として語られていること
 
-![scene2](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/niigata-white-house/scene2.jpg)
+![茂みに埋もれた、白い壁の廃屋の外観の画像](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/niigata-white-house/scene2.jpg)
 
 2階の窓に人影が見える、夜に灯りがともる、といった話がある。いずれも噂だ。
 
-![scene3](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/niigata-white-house/scene3.jpg)
+![両側の壁に落書きのある、四角い通路の画像](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/niigata-white-house/scene3.jpg)
 
 {{VIDEO}}
 
@@ -35,4 +35,4 @@ updatedAt: "2026-12-29T21:18:51+09:00"
 
 実在する建物に事件の話を結び付けることは、所有者や地域の迷惑になる。写真を撮るための訪問も控えてほしい。
 
-![scene4](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/niigata-white-house/scene4.jpg)
+![木材が崩れ、壁に落書きの残る廃屋の内部の画像](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/niigata-white-house/scene4.jpg)

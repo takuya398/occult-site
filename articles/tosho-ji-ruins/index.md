@@ -19,17 +19,17 @@ updatedAt: "2026-12-29T19:23:33+09:00"
 
 鎌倉市によると、東勝寺跡は北条得宗家の氏寺の跡で、鎌倉幕府滅亡の地として国の史跡に指定されている。発掘調査では、北条氏の紋がついた瓦や建物の遺構、火災の痕跡が確認された。遺構は埋め戻され、現在は草地になっている。
 
-![scene1](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/tosho-ji-ruins/scene1.jpg)
+![シダに囲まれた岩穴の中に、石塔と花が供えられた画像](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/tosho-ji-ruins/scene1.jpg)
 
 ## 腹切りやぐらの伝承
 
 史跡の東側に「腹切りやぐら」と呼ばれるやぐらがある。新田義貞の鎌倉攻めの際、北条高時らがここで自害したという伝承から名が付いたとされる。鎌倉市は伝承として紹介しており、自害の場所がこのやぐらだと確定しているわけではない。
 
-![scene2](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/tosho-ji-ruins/scene2.jpg)
+![岩穴の前に立つ、文字の書かれた木の標柱と供えられた花の画像](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/tosho-ji-ruins/scene2.jpg)
 
 ## 語られる怪談
 
-![scene3](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/tosho-ji-ruins/scene3.jpg)
+![木々に覆われた岩穴と、入り口に立つ標柱の画像](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/tosho-ji-ruins/scene3.jpg)
 
 武士の霊を見た、声が聞こえた、写真に何かが写った、といった話がある。裏付けは確認できない噂だ。
 
@@ -39,4 +39,4 @@ updatedAt: "2026-12-29T19:23:33+09:00"
 
 鎌倉市は、住宅地のため静かに見学し、夜間の訪問は控えるよう案内している。見学はフェンスの外から行う。腹切りやぐらを撮影して掲載する場合などは、管理者の宝戒寺への確認が必要とされる。
 
-![scene4](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/tosho-ji-ruins/scene4.jpg)
+![夜の岩穴の奥に、よろい姿のような人影が立つイメージ画像](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/tosho-ji-ruins/scene4.jpg)

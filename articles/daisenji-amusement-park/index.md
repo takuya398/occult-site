@@ -43,7 +43,7 @@ updatedAt: "2026-12-29T19:30:16+09:00"
 
 廃墟化後に子供の霊の噂が流れ、富山の心霊スポットとして知られるようになった。廃墟ブームによる無断侵入の危険性から遊具はすべて撤去されており、現在は「大観台」と呼ばれる建物のみが残存している。遊具がなくなった跡地でも子供の声・子供の霊の目撃が続いているという体験談が残っている。
 
-![scene1](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/daisenji-amusement-park/scene1.jpg)
+![高台から遊園地のジェットコースターを眺める、黄色い帽子の子どもたちの画像](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/daisenji-amusement-park/scene1.jpg)
 
 ---
 
@@ -98,9 +98,9 @@ updatedAt: "2026-12-29T19:30:16+09:00"
 
 > ※ 体験談は個人の証言であり、事実を保証するものではありません。
 
-![scene2](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/daisenji-amusement-park/scene2.jpg)
+![木々に覆われた、薄暗い山道の画像](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/daisenji-amusement-park/scene2.jpg)
 
-![scene3](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/daisenji-amusement-park/scene3.jpg)
+![天井や棚が崩れ、物が散らばる廃屋の部屋の画像](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/daisenji-amusement-park/scene3.jpg)
 
 ---
 
@@ -120,7 +120,7 @@ updatedAt: "2026-12-29T19:30:16+09:00"
 
 住宅地に近い場所であり、深夜の訪問・騒音は厳に慎むこと。
 
-![scene4](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/daisenji-amusement-park/scene4.jpg)
+![机や椅子が倒れ、紙が散らばる廃屋の部屋の画像](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/daisenji-amusement-park/scene4.jpg)
 
 ---
 

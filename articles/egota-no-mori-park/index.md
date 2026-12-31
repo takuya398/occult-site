@@ -20,11 +20,11 @@ updatedAt: "2026-12-30T12:41:50+09:00"
 
 中野区によると、大正時代に結核療養所が置かれ、戦後に国立療養所中野病院となった。病院は1993年（平成5年）に閉院した。跡地の樹林を生かした公園は、2007年4月1日に開園した。敷地には保健福祉施設もある。
 
-![scene1](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/egota-no-mori-park/scene1.jpg)
+![街灯がともる、夜の公園の入り口の画像](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/egota-no-mori-park/scene1.jpg)
 
 療養した人や働いた人の歴史がある場所で、病気を怪談の原因のように扱うことは避けたい。
 
-![scene2](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/egota-no-mori-park/scene2.jpg)
+![夜の公園の中へまっすぐ延びる歩道の画像](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/egota-no-mori-park/scene2.jpg)
 
 ## 東京市療養所の開設
 
@@ -38,7 +38,7 @@ updatedAt: "2026-12-30T12:41:50+09:00"
 
 病院の建物が残っていた時代から、声が聞こえる、人影を見た、といった噂があった。裏付けは確認できていない。
 
-![scene3](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/egota-no-mori-park/scene3.jpg)
+![案内板と車止めが置かれた、夕方の公園の入り口の画像](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/egota-no-mori-park/scene3.jpg)
 
 {{VIDEO}}
 
@@ -50,4 +50,4 @@ updatedAt: "2026-12-30T12:41:50+09:00"
 
 午後11時から翌朝6時までは利用できない。園内は禁煙で、火気の使用も禁止されている。利用できる時間でも、近隣に配慮して静かに過ごす。
 
-![scene4](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/egota-no-mori-park/scene4.jpg)
+![大きな木々の間を曲がって進む、公園の園路の画像](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/egota-no-mori-park/scene4.jpg)

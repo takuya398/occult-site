@@ -37,7 +37,7 @@ updatedAt: "2026-12-29T19:23:33+09:00"
 
 横向温泉ロッジは、猪苗代町にある宿泊施設の廃墟です。探索記録は1980年代に閉館したようだと記していますが、正確な閉業年は確認できていません。
 
-![scene1](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/yokomuki-onsen-lodge/scene1.jpg)
+![ガラスのない玄関の奥に、がれきが積み重なる廃墟の画像](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/yokomuki-onsen-lodge/scene1.jpg)
 
 ---
 
@@ -71,7 +71,7 @@ updatedAt: "2026-12-29T19:23:33+09:00"
 
 いずれも裏づけは確認できていません。
 
-![scene2](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/yokomuki-onsen-lodge/scene2.jpg)
+![外階段が崩れかけた、斜めの屋根を持つ廃墟の外観の画像](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/yokomuki-onsen-lodge/scene2.jpg)
 
 ---
 
@@ -79,7 +79,7 @@ updatedAt: "2026-12-29T19:23:33+09:00"
 
 ある個人ブログは、10年以上前に訪れ、後で動画を確認すると人の声のような音が入っていたと書いています。動画は公開されておらず、確認できません。無断の立ち入りはまねしないでください。
 
-![scene3](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/yokomuki-onsen-lodge/scene3.jpg)
+![両側の壁に落書きがあり、天井のはがれた廊下の画像](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/yokomuki-onsen-lodge/scene3.jpg)
 
 ---
 
@@ -87,7 +87,7 @@ updatedAt: "2026-12-29T19:23:33+09:00"
 
 建物は天井や床、ベランダの崩れがあると記録されています。許可のない立ち入りは建造物侵入などにあたるおそれがあり、大変危険です。
 
-![scene4](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/yokomuki-onsen-lodge/scene4.jpg)
+![天井が落ち、壁や柱に落書きのある廃墟の広間の画像](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/yokomuki-onsen-lodge/scene4.jpg)
 
 ---
 

@@ -28,7 +28,7 @@ evaluatedAt: "2026-12-29"
 
 1927年（昭和2年）に水生植物群落が国の天然記念物に指定され、1988年には生物群集全体が対象になった。2023年には指定の範囲が広がり、池の岸も含まれるようになった。
 
-![scene1](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/midoro-ike/scene1.jpg)
+![枯れた水草の残る池と、奥に見える山の画像](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/midoro-ike/scene1.jpg)
 
 ## 基本情報
 
@@ -48,13 +48,13 @@ evaluatedAt: "2026-12-29"
 
 雨の夜にタクシーに乗った女性が「深泥池まで」と告げ、着くころには姿が消えて座席がぬれていた、という話が広く語られている。1969年10月の新聞にこの種の話が載ったと紹介されることがあるが、当時の紙面は今回確認していない。
 
-![scene2](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/midoro-ike/scene2.jpg)
+![池に残る杭と、対岸に建つ建物の画像](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/midoro-ike/scene2.jpg)
 
 ## そのほかの噂
 
 火の玉や幽霊を見たという話、底なし沼だという話がある。いずれも裏付けはない。特定の施設や病気と結び付ける噂もネット上にあるが、根拠がなく偏見につながるため、この記事では扱わない。
 
-![scene3](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/midoro-ike/scene3.jpg)
+![雨の夜、タクシーのミラーに長い髪の女性が映るイメージ画像](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/midoro-ike/scene3.jpg)
 
 ## 訪ねるときの注意
 
@@ -62,7 +62,7 @@ evaluatedAt: "2026-12-29"
 - **立ち入らない・えさを与えない**：道路から静かに眺める
 - **車に注意**：池の周りは車が通る。夜の路上駐車や騒ぎは避ける
 
-![scene4](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/midoro-ike/scene4.jpg)
+![月夜の池沿いの道に立つ、白い服の女性のイメージ画像](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/midoro-ike/scene4.jpg)
 
 ## 動画
 

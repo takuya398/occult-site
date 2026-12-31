@@ -41,7 +41,7 @@ mapQuery: "緑山峠 神奈川県"
 
 個人の心霊スポットサイトは、閉鎖前はカーブが多く、バイクなどの事故が多い道だったと記しています。同サイトには、若いライダーが事故で亡くなり、慰霊碑が置かれていたという記録もあります。事故の日時や状況は、公的資料や報道では確認していません。
 
-![scene1](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/midoriyama-pass/scene1.jpg)
+![ガードレールのある、木々に囲まれた夜道の画像](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/midoriyama-pass/scene1.jpg)
 
 ---
 
@@ -83,7 +83,7 @@ mapQuery: "緑山峠 神奈川県"
 - 姿は見えないのに排気音だけが聞こえる
 - 廃道の峠付近で火の玉が見える
 
-![scene2](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/midoriyama-pass/scene2.jpg)
+![夜の山道を走るバイクと、それを見る2人のイメージ画像](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/midoriyama-pass/scene2.jpg)
 
 ---
 
@@ -91,7 +91,7 @@ mapQuery: "緑山峠 神奈川県"
 
 出典と発言者を確認できる体験談は見つかっていません。出所を確かめられない話は、この記事では体験談として紹介しません。
 
-![scene3](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/midoriyama-pass/scene3.jpg)
+![夜の山道で倒れたバイクと、血の付いたガードレールのイメージ画像](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/midoriyama-pass/scene3.jpg)
 
 ---
 
@@ -99,7 +99,7 @@ mapQuery: "緑山峠 神奈川県"
 
 旧道は閉鎖されており、車両は進入できません。路面の管理状況は分からず、夜間は暗いと考えられます。周辺はスタジオの敷地に接しているため、立ち入りの表示や管理者の指示に従ってください。事故で亡くなった方がいたとされる場所です。騒いだり、面白半分で訪れたりしないでください。
 
-![scene4](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/midoriyama-pass/scene4.jpg)
+![夜の山道の奥に、小さな光が浮かぶイメージ画像](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/midoriyama-pass/scene4.jpg)
 
 ---
 

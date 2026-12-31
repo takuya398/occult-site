@@ -42,7 +42,7 @@ mapQuery: "足摺岬 高知県"
 
 その一方で、自殺の名所と語られることもあり、岬の崖周辺には自殺防止の看板・供養のお地蔵様・献花が今も設置されている。自殺の歴史は平安時代の「補陀落渡海」──命がけの海への旅立ち──にまで遡るとも言われており、この地が死を求める人を引き寄せ続けてきた歴史的事実は記録に残っている。
 
-![scene1](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/ashizuri-misaki/scene1.jpg)
+![海に面した、穴の開いた岩の画像](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/ashizuri-misaki/scene1.jpg)
 
 ---
 
@@ -101,7 +101,7 @@ mapQuery: "足摺岬 高知県"
 
 足摺岬を観光した後、近くの宿泊施設で眠っていたら、白い服の女性の幽霊に首を絞められたという体験談が伝わっている。岬の霊が宿泊先までついてきたという解釈で語られている。
 
-![scene2](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/ashizuri-misaki/scene2.jpg)
+![断崖の上に白い灯台が立つ岬を空から見た画像](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/ashizuri-misaki/scene2.jpg)
 
 ---
 
@@ -121,7 +121,7 @@ mapQuery: "足摺岬 高知県"
 
 > ※ 体験談は個人の証言であり、事実を保証するものではありません。
 
-![scene3](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/ashizuri-misaki/scene3.jpg)
+![海を見下ろす白い灯台の画像](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/ashizuri-misaki/scene3.jpg)
 
 ---
 
@@ -147,7 +147,7 @@ mapQuery: "足摺岬 高知県"
 
 {{HOTLINES}}
 
-![scene4](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/ashizuri-misaki/scene4.jpg)
+![林の中の大きな岩と、横に立つ説明板の画像](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/ashizuri-misaki/scene4.jpg)
 
 ---
 

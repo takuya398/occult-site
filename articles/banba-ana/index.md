@@ -43,7 +43,7 @@ updatedAt: "2026-12-31T13:44:47+09:00"
 
 信憑性はCとした。穴の存在と言い伝えは資料で確認できる一方、人骨の話は調査の証言と食い違い、怪異の話には裏付けがないためだ。
 
-![scene1](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/banba-ana/scene1.jpg)
+![シダに囲まれて地面に開いた、暗い穴のイメージ画像](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/banba-ana/scene1.jpg)
 
 ---
 
@@ -88,7 +88,7 @@ updatedAt: "2026-12-31T13:44:47+09:00"
 
 穴の周りで写真を撮ると、奇妙なものが写るという噂もある。
 
-![scene2](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/banba-ana/scene2.jpg)
+![木の柵で囲んだ森の縦穴を調べる、作業服の2人のイメージ画像](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/banba-ana/scene2.jpg)
 
 ---
 
@@ -98,7 +98,7 @@ updatedAt: "2026-12-31T13:44:47+09:00"
 
 情報サイト「日本の心霊スポット大全集」に掲載されている、4人で訪れた際の話。穴をのぞき込んでいたAの肩をBがふざけてゆすり、Aが怒鳴り声をあげた。怒鳴る前の写真には写らなかった白い光の球が、怒鳴った後の何枚かに写っていたという。投稿者は、眠っていた霊が起きたように感じたと書いている。（日本の心霊スポット大全集より）
 
-![scene3](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/banba-ana/scene3.jpg)
+![有刺鉄線の奥に見える、草に隠れた穴のイメージ画像](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/banba-ana/scene3.jpg)
 
 > ※ 体験談は個人の証言であり、事実を保証するものではありません。
 
@@ -120,7 +120,7 @@ updatedAt: "2026-12-31T13:44:47+09:00"
 
 土地の所有者や立ち入りの可否は確認できていない。杭や有刺鉄線を越えないこと。
 
-![scene4](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/banba-ana/scene4.jpg)
+![木のほこらの石像と、供えられた飲み物のイメージ画像](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/banba-ana/scene4.jpg)
 
 ---
 
