@@ -3,3 +3,8 @@
 - [アサ芸プラス「埼玉最恐心霊スポット秋ヶ瀬公園」](https://www.asagei.com/excerpt/279758)
 - [霊視検証「秋ヶ瀬公園（埼玉県）の真相」](https://www.gibo-kantei.com/story/c/c025/)
 - [大日本観光新聞「埼玉県最強危険心霊スポット10選」](https://bjtp.tokyo/saitama-sinrei-spot/)
+- [埼玉県「秋ヶ瀬公園 現況調書」](https://www.pref.saitama.lg.jp/documents/218893/01_04genkyou_akigase.pdf) | 確認日: 2026-12-31 | 区分: 公的資料 | 裏付け: 開設年月、面積、ゲートの開く時間
+- [埼玉県「GasOneグリーンパーク秋ヶ瀬(秋ヶ瀬公園)」](https://www.pref.saitama.lg.jp/shisetsu/koen/004.html) | 確認日: 2026-12-31 | 区分: 公的資料 | 裏付け: 位置、愛称、交通
+- [埼玉県公園緑地協会「アクセス・駐車場」](https://www.parks.or.jp/akigase/guide/002/002868.html) | 確認日: 2026-12-31 | 区分: 公的資料 | 裏付け: 開園時間、駅からの徒歩時間、駐車場の注意
+- [志木市「羽根倉古戦場跡について」](https://www.city.shiki.lg.jp/soshiki/46/26256.html) | 確認日: 2026-12-31 | 区分: 公的資料 | 裏付け: 1351年の羽根倉合戦の経緯
+- [さいたま市「正平7年高麗経澄軍忠状と羽根倉合戦」](https://www.city.saitama.lg.jp/004/005/004/005/yono/yonokyodo_tenjikaisetsu/p074490.html) | 確認日: 2026-12-31 | 区分: 公的資料 | 裏付け: 合戦の史料、戦死者を祀ったと伝わる塚

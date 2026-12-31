@@ -3,3 +3,8 @@
 - [心霊体験談「青木ヶ原樹海 その3」](https://stories-of-scary-spiritspot.com/archives/4815)
 - [奇々怪々「青木ヶ原樹海の心霊体験」](https://kikikaikai.kusuguru.co.jp/tags/aokigaharajukai)
 - [forRide「バイクで行ける心霊スポット 青木ヶ原樹海編」](https://forride.jp/column/haunted-places_aokigahara)
+- [山梨の文化財ガイド「富士山原始林及び青木ヶ原樹海」](https://www.pref.yamanashi.jp/bunka/bunkazaihogo/bunkazai_data/yamanashinobunkazai_nb0002.html) | 確認日: 2026-12-31 | 区分: 公的資料 | 裏付け: 所在地、貞観噴火、天然記念物の指定範囲
+- [富士の国やまなし観光ネット「青木ヶ原樹海の自然」](https://www.yamanashi-kankou.jp/kokuritsukoen/jp/miryoku/aokigaharajukai.html) | 確認日: 2026-12-31 | 区分: 公的資料 | 裏付け: 面積、森の成り立ち、散策する人へのお願い
+- [富士の国やまなし観光ネット「青木ヶ原樹海散策コース」](https://www.yamanashi-kankou.jp/kokuritsukoen/jp/miryoku/hiking/course3.html) | 確認日: 2026-12-31 | 区分: 公的資料 | 裏付け: 河口湖駅からのバス、ガイドツアー、遊歩道の外への立入禁止
+- [静岡大学防災総合センター「青木ヶ原樹海と溶岩トンネル」](https://www.cnh.shizuoka.ac.jp/research/barchive/mtfuji/024-2) | 確認日: 2026-12-31 | 区分: 学術資料 | 裏付け: 磁石が狂うという話の説明、迷いやすい理由
+- [日本交通公社 全国観光資源台帳「青木ヶ原の樹海」](https://tabi.jtb.or.jp/res/190572-) | 確認日: 2026-12-31 | 区分: Web資料 | 裏付け: 小説『波の塔』とイメージの定着
