@@ -37,8 +37,6 @@ export type GroupedArticles = {
   mysteries: ArticleCard[];
 };
 
-const CDN = "https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto";
-
 // Category sort priority: legends/UMA before mtime-based spots on same date
 const CATEGORY_ORDER: Record<Category, number> = { uma: 0, entities: 0, legends: 1, stories: 1, spots: 2, mysteries: 3 };
 
@@ -93,11 +91,7 @@ export const getDailyHeroArticle = async (): Promise<HeroArticle> => {
   const epochDays = Math.floor(Date.now() / 86_400_000);
   const item = pool[epochDays % pool.length];
 
-  const cover =
-    item.cover ??
-    (item.category === "spots" ? `${CDN}/spots/${item.slug}/cover.jpg` : undefined);
-
-  return { title: item.title, href: item.href, cover, summary: item.summary };
+  return { title: item.title, href: item.href, cover: item.cover, summary: item.summary };
 };
 
 export const getLatestGrouped = async (limitEach = 12): Promise<GroupedArticles> => {
@@ -108,7 +102,7 @@ export const getLatestGrouped = async (limitEach = 12): Promise<GroupedArticles>
     title: x.title,
     slug: x.slug,
     href: x.href,
-    cover: x.cover ?? (x.category === "spots" ? `${CDN}/spots/${x.slug}/cover.jpg` : undefined),
+    cover: x.cover,
     category: x.category,
   });
 

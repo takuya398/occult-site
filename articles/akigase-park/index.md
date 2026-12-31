@@ -8,10 +8,11 @@ danger: 3
 credibility: "B"
 tags: ["心霊スポット","公園","埼玉"]
 cover: "https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/akigase-park/cover.jpg"
+coverCredit: "写真: 京浜にけ / CC BY-SA 3.0（出典は記事末尾の「画像のクレジット」）"
 youtube: "https://www.youtube.com/watch?v=5hVK60CbQm8"
 summary: "さいたま市桜区の荒川沿いに広がる県営公園です。昼は桜の名所として親しまれる一方、夜には女性の霊などの噂が語られています。噂の裏付けは確認できていません。"
 mapQuery: "秋ヶ瀬公園 埼玉県"
-updatedAt: "2026-12-30T12:53:52+09:00"
+updatedAt: "2026-12-31T13:11:20+09:00"
 ---
 
 昼間は家族連れで賑わう広大な公園が、夜になると別の顔を見せる。
@@ -34,6 +35,7 @@ updatedAt: "2026-12-30T12:53:52+09:00"
 - [まとめ](#まとめ)
 - [動画](#動画)
 - [FAQ](#faq)
+- [画像のクレジット](#画像のクレジット)
 
 ---
 
@@ -207,3 +209,9 @@ JR埼京線「中浦和駅」から秋ヶ瀬緑道を徒歩約30分、またはJ
 ### Q. 羽倉古戦場とはどこですか？
 
 秋ヶ瀬公園近くにある南北朝時代の合戦跡地です。足利尊氏と弟・直義の争いに巻き込まれた地元豪族の武士が大勢討ち死にしたとされ、今も碑が残っています。
+
+## 画像のクレジット
+
+- 表紙: 「[Saitama Akigase Park 1](https://commons.wikimedia.org/wiki/File:Saitama_Akigase_Park_1.JPG)」 作者 京浜にけ（Wikimedia Commons）、[CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/deed.ja)
+
+写真そのものは加工していない。表示用に大きさと形式を自動で変換しており、枠に合わせて端が隠れることがある。

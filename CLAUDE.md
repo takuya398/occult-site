@@ -28,6 +28,7 @@
 ## 作業別
 - 記事: `article-writing` / 検査: `site-audit` / 開発: `dev-workflow`
 - 記事制作では、開発用のSkillと複数エージェントを使わない。
+- 画像は原則 GPT で生成する。仕様・権利・記録は `docs/image_rules.md`(2026-12-31 本人承認)。
 - プラグインの選び方に迷ったときだけ `docs/claude/plugins.md` を読む。
 
 ## 引き継ぎと調査結果の再利用
