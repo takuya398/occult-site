@@ -14,7 +14,7 @@ factLevel: "official"
 factBasis: "厚生労働省の資料で、硫黄島の戦没者概数と未収容の遺骨が多いことを確認した。怪異の裏付けではない。"
 phenomenonTags: ["rumor"]
 evaluatedAt: "2026-12-29"
-updatedAt: "2026-12-29T19:23:33+09:00"
+updatedAt: "2026-12-31T13:23:00+09:00"
 ---
 
 硫黄島は、多くの戦没者が眠る慰霊の地です。怪談として語られることもありますが、まず史実を確認します。
@@ -27,7 +27,9 @@ updatedAt: "2026-12-29T19:23:33+09:00"
 
 1945年の硫黄島の戦いでは、日本側の戦没者は約21,900人とされています。
 
-![scene1](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/ioto-tokyo/scene1.jpg)
+![1945年2月23日、摺鉢山に星条旗を立てる米兵の写真](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/ioto-tokyo/scene1.jpg)
+
+1945年2月23日、摺鉢山に星条旗を立てる米兵。撮影: ジョー・ローゼンタール（AP通信） / パブリックドメイン
 
 ---
 
@@ -86,3 +88,9 @@ updatedAt: "2026-12-29T19:23:33+09:00"
 ### Q. 心霊現象は確認されていますか？
 
 確認されていません。語られている話は噂や体験談として扱っています。
+
+## 画像のクレジット
+
+- 1枚目: 「[Raising the Flag on Iwo Jima](https://commons.wikimedia.org/wiki/File:Raising_the_Flag_on_Iwo_Jima_by_Joe_Rosenthal.jpg)」 撮影 ジョー・ローゼンタール（AP通信、1945年）。Wikimedia Commons でパブリックドメイン（米国で著作権が更新されていない）とされている
+
+写真そのものは加工していない。表示用に大きさと形式を自動で変換しており、枠に合わせて端が隠れることがある。

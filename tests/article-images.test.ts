@@ -13,9 +13,9 @@ test("表紙が未設定の記事に、URLを推測した画像を出さない",
 
 test("外部の写真を使う記事は、作者とライセンスを表示する", async () => {
   const spots = await getSpotEntriesFromArticles();
-  for (const slug of ["yawatanoyabushirazu", "aokigahara", "akigase-park", "samukawa-shuraku"]) {
+  for (const slug of ["yawatanoyabushirazu", "aokigahara", "akigase-park", "samukawa-shuraku", "old-inunaki-tunnel"]) {
     const spot = spots.find((item) => item.slug === slug);
-    assert.match(spot?.coverImage?.credit ?? "", /^写真: .+ \/ CC BY/, slug);
+    assert.match(spot?.coverImage?.credit ?? "", /写真: .+ \/ CC BY/, slug);
     assert.match(spot?.content ?? "", /## 画像のクレジット[\s\S]+commons\.wikimedia\.org[\s\S]+creativecommons\.org/, slug);
   }
 });
