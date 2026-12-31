@@ -10,7 +10,6 @@ tags: ["トンネル", "山"]
 cover: "https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/sasiki-tunnel/cover.jpg"
 youtube: "https://www.youtube.com/watch?v=tkhlu3YtH6A"
 summary: "旧佐敷隧道は1903年に造られた延長434メートルの煉瓦造トンネルで、国の登録有形文化財です。建築の見どころと、語られる噂を分けて紹介します。"
-mapQuery: "熊本県葦北郡芦北町 旧佐敷隧道"
 updatedAt: "2026-12-30T12:53:25+09:00"
 ---
 
@@ -42,4 +41,3 @@ updatedAt: "2026-12-30T12:53:25+09:00"
 
 通行できるかどうかは確認できていません。出かける前に芦北町へ確かめ、車の通行に注意して、道の中央で立ち止まらないでください。
 
-{{MAP}}

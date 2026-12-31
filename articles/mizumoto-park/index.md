@@ -10,7 +10,7 @@ tags: ["公園"]
 cover: "https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/mizumoto-park/cover.jpg"
 youtube: "https://www.youtube.com/watch?v=v8F_z9YCX6k"
 summary: "小合溜に沿う都立公園で、水郷の景観が残る。首なしライダーや電話ボックスの噂が語られるが、裏付けは確認できない。公園の歴史と利用の注意を紹介する。"
-mapQuery: "東京都葛飾区南水元4丁目23-5 水元公園"
+mapQuery: "水元公園 東京都葛飾区"
 updatedAt: "2026-12-30T12:41:50+09:00"
 ---
 

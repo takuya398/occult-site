@@ -10,7 +10,6 @@ tags: ["トンネル","心霊スポット"]
 cover: "https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/ushikubi-tunnel/scene1.jpg"
 youtube: "https://www.youtube.com/watch?v=dbSkwP7Tsag"
 summary: "富山県と石川県の県境にある1928年竣工の宮島隧道。牛首トンネルの通称で怪談が語られる。冬期は閉鎖される区間にある。"
-mapQuery: "牛首トンネル 石川県"
 updatedAt: "2026-12-31T13:11:20+09:00"
 ---
 
@@ -32,7 +31,7 @@ updatedAt: "2026-12-31T13:11:20+09:00"
 
 ## 所在地
 
-{{MAP}}
+富山県と石川県の県境を通る県道にあります。前後の区間は冬期に通行止めになるため、地図は載せていません。
 
 ## 訪問時の注意
 
