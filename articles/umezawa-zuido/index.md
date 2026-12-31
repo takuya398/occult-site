@@ -5,12 +5,12 @@ date: "2026-03-29"
 prefecture: "東京都"
 category: "心霊スポット"
 danger: 3
-credibility: "B"
+credibility: "C"
 tags: ["心霊スポット","トンネル","東京"]
 cover: "https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/umezawa-zuido/cover.jpg"
 youtube: "https://www.youtube.com/watch?v=5oE9Ar_QdFw"
 summary: "奥多摩町の林道海沢線にある隧道。東京都の資料では、林道海沢線は起点に柵があり通行が規制されている。心霊写真などの噂に裏付けは確認できていない。"
-updatedAt: "2026-12-30T13:20:00+09:00"
+updatedAt: "2026-12-31T12:32:33+09:00"
 ---
 
 東京都西多摩郡奥多摩町の林道海沢線に、「海沢隧道」と呼ばれるトンネルがあります。
@@ -33,7 +33,7 @@ updatedAt: "2026-12-30T13:20:00+09:00"
 | 所在地 | 東京都西多摩郡奥多摩町 |
 | ジャンル | 林道のトンネル |
 | 危険度 | 3 |
-| 信憑性 | B |
+| 信憑性 | C |
 
 ---
 

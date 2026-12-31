@@ -5,12 +5,12 @@ date: "2026-05-17"
 prefecture: "大阪府"
 category: "心霊スポット"
 danger: 3
-credibility: "B"
+credibility: "C"
 tags: ["山", "墓地"]
 cover: "https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/myouken-shiokiba/cover.jpg"
 youtube: "https://www.youtube.com/watch?v=IWa8Ask82b8"
 summary: "能勢町の妙見山周辺には、昔は仕置場だったと伝わる場所がある。町史にそう伝える記述があると紹介されているが、当サイトは町史の原本と処刑の記録を確認していない。"
-updatedAt: "2026-12-30T13:20:00+09:00"
+updatedAt: "2026-12-31T12:32:33+09:00"
 ---
 
 大阪府豊能郡能勢町の妙見山周辺に、「しおき場」と呼ばれる場所があります。
@@ -33,7 +33,7 @@ updatedAt: "2026-12-30T13:20:00+09:00"
 | 所在地 | 大阪府豊能郡能勢町 |
 | ジャンル | 刑場跡と伝わる山中の場所 |
 | 危険度 | 3 |
-| 信憑性 | B |
+| 信憑性 | C |
 
 ---
 
