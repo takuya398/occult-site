@@ -20,8 +20,8 @@
     "tone": "理不尽な恐怖・じわじわと来る絶望",
     "coverImage": {
       "type": "image",
-      "src": "https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/legends/hasshaku-sama/cover.jpg",
-      "alt": "白いワンピース姿の異様に背の高い女が薄暗い田舎道に立つ"
+      "src": "https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/legends/hasshaku-sama/602fbc81-e54b-4dce-a298-63c9634782ef.png",
+      "alt": "夕焼けの中、塀の上から少年を見下ろす、帽子をかぶった背の高い女のイメージ画像"
     },
     "videoUrls": [
       "https://www.youtube.com/watch?v=7btiHjEzxLI&t=12s"
@@ -56,8 +56,8 @@
     "tone": "集団で育てた未解決の恐怖",
     "coverImage": {
       "type": "image",
-      "src": "https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/legends/kisaragi-station/cover.jpg",
-      "alt": "夜の無人駅、薄暗いホームに浮かぶ駅名標"
+      "src": "https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/legends/kisaragi-station/4ed7f9ad-346e-4b44-9c60-c4c5d549aaf9.png",
+      "alt": "夜の駅のホームに、扉を開けて止まる無人の電車のイメージ画像"
     },
     "videoUrls": [
       "https://www.youtube.com/watch?v=p2V4GpR3Lyw"
@@ -122,11 +122,6 @@
     "stage": "日本（山間部の集落が舞台として語られがち／断定不可）",
     "motif": "呪いの木箱・因習・閉鎖集落",
     "tone": "じわりと重い絶望感",
-    "coverImage": {
-      "type": "image",
-      "src": "https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/legends/kotoribako/cover.jpg",
-      "alt": "薄暗い部屋に置かれたからくり箱"
-    },
     "videoUrls": [
       "https://www.youtube.com/watch?v=i2_FuQwLtOc"
     ],
