@@ -10,7 +10,7 @@ tags: ["廃屋", "事故"]
 cover: "https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/hokutan-yubari/cover.jpg"
 youtube: "https://www.youtube.com/watch?v=EbNjG6Szmmg"
 summary: "北海道夕張市清水沢清陵町。1981年10月16日のガス突出事故で93人が亡くなった北炭夕張新炭鉱の跡地。現在は通洞口と慰霊碑が残る。実際の大事故の現場であり、敬意をもって接したい場所。"
-updatedAt: "2026-12-29T19:23:33+09:00"
+updatedAt: "2026-12-31T16:28:00+09:00"
 ---
 
 北海道夕張市清水沢清陵町に、鉄格子で閉ざされた坑口が残っている。
@@ -59,8 +59,6 @@ updatedAt: "2026-12-29T19:23:33+09:00"
 **重い空気**
 
 現地を訪れた人が、大事故を意識するせいか重い空気を感じた、と記録している。筆者自身も「気のせいだろうか」と書いている。
-
-![ヘルメット姿の人たちが、毛布で覆われた担架を囲む白黒の画像](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/hokutan-yubari/scene2.jpg)
 
 ---
 

@@ -10,7 +10,7 @@ tags: ["心霊スポット","廃ホテル","ホテル","静岡"]
 cover: "https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/shimoda-fujiya-hotel/cover.jpg"
 youtube: "https://www.youtube.com/watch?v=G2t-6o05_i8"
 summary: "静岡県下田市の廃ホテル。4階の神子元38号室で「ウフフフフ」という女の笑い声・赤いワンピースの霊・ラップ現象が報告され、複数のテレビ番組や心霊YouTube「ゾゾゾ」が訪問。2023年1月の不審火で3階以上が焼失したが、心霊スポットとしての伝説は残り続けている。"
-updatedAt: "2026-12-31T13:44:47+09:00"
+updatedAt: "2026-12-31T16:28:00+09:00"
 ---
 
 4階の38号室。
@@ -44,8 +44,6 @@ updatedAt: "2026-12-31T13:44:47+09:00"
 しかし2023年1月22日の未明、釣り人からの通報で火災が発覚。約5時間半後に鎮火したものの、3階から上の大部分が焼失した。電気・ガスが通じていない廃墟での深夜の火災であり、不審火と見られている。この火災で、神子元38号室を含む4階は焼失したとされる。2025年8月20日には、隣の民家に被害が出ていた木造部分について、下田市が緊急代執行による撤去を始めた。
 
 信憑性はCとした。営業の時期や火災、撤去の経緯は報道で確認できる一方、怪異の話は番組や情報サイトで紹介された噂で、裏付けがないためだ。
-
-![床が傷み、破れたカーテンが残る廃屋の部屋の画像](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/shimoda-fujiya-hotel/scene1.jpg)
 
 ---
 
@@ -94,8 +92,6 @@ updatedAt: "2026-12-31T13:44:47+09:00"
 
 地下の従業員休憩室では視線を感じる、心霊写真が撮れるという噂がある。
 
-![赤い落書きの壁の前に、傷んだソファが残る部屋の画像](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/shimoda-fujiya-hotel/scene2.jpg)
-
 ---
 
 ## 体験談
@@ -103,8 +99,6 @@ updatedAt: "2026-12-31T13:44:47+09:00"
 **語られている噂**
 
 廃墟となったホテルについては、誰もいない廊下から足音が聞こえるという噂がある。事実として確認されたものではない。
-
-![台の上に置かれた、着物姿で首のない人形の画像](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/shimoda-fujiya-hotel/scene3.jpg)
 
 **体験談「ゾゾゾ・落合さんが一人で38号室を目指したとき、電話口に謎の物音が入った」**
 
@@ -133,8 +127,6 @@ updatedAt: "2026-12-31T13:44:47+09:00"
 **道の駅・近隣施設への迷惑**
 
 観光客が多く行き交う場所であり、深夜の集団集合・騒音は近隣への重大な迷惑となる。
-
-![つたに覆われた、曲面の窓がある廃ホテルの外観の画像](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/shimoda-fujiya-hotel/scene4.jpg)
 
 ---
 

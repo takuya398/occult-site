@@ -9,7 +9,7 @@ credibility: "C"
 tags: ["心霊スポット","廃ホテル","ホテル","徳島"]
 cover: "https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/yami-hotel-chagall/cover.jpg"
 summary: "徳島市の廃ホテルをめぐっては、すすり泣きの声や白い服の女性の噂が語られています。裏付けは確認できていません。敷地への立ち入りは避けてください。"
-updatedAt: "2026-12-31T13:44:47+09:00"
+updatedAt: "2026-12-31T16:28:00+09:00"
 ---
 
 徳島市に、「闇の廃ホテル」と呼ばれる古いホテルの跡がある。
@@ -40,8 +40,6 @@ updatedAt: "2026-12-31T13:44:47+09:00"
 開業や閉業の時期は確認できていない。「30年以上前から廃墟だった」と書く情報サイトがある一方、もっと後まで営業していたとする説もある。建物の状態についても、大部分が取り壊されたという情報と、まだ残っているという情報があり、食い違っている。
 
 信憑性はCとした。廃ホテルがあることは複数のサイトで紹介されているが、営業の時期や怪異の話を裏付ける資料が見つかっていないためだ。
-
-![ブロック塀の奥に建つ、緑色の外壁の廃ホテルの画像](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/yami-hotel-chagall/scene1.jpg)
 
 ---
 
@@ -85,8 +83,6 @@ updatedAt: "2026-12-31T13:44:47+09:00"
 **近づくと体に異変が起きる**
 
 建物に近づくと体調が悪くなるという噂がある。事実として確認されたものではない。
-
-![「HOTEL Chagall」の看板と、柵でふさがれた入り口の画像](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/yami-hotel-chagall/scene2.jpg)
 
 ---
 
