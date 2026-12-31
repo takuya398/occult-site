@@ -21,7 +21,7 @@ updatedAt: "2026-12-29T19:23:33+09:00"
 
 廃墟を扱うサイトでは、1970年頃からある未完成の建物と紹介されています。一方で、営業していたとする記述もあり、公的な資料では確認できていません。同じ名前の医療機関と混同しないでください。それらとこの建物との関係は確認していません。
 
-![scene1](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/shinai-hospital/scene1.jpg)
+![天井の骨組みがむき出しになり、壁に落書きのある廃墟の内部の画像](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/shinai-hospital/scene1.jpg)
 
 ---
 
@@ -41,9 +41,9 @@ updatedAt: "2026-12-29T19:23:33+09:00"
 
 看護師の霊が出る、撮影した映像に人数より多い姿が映っていた、といった話が紹介されています。稲川淳二のDVDで取り上げられたことでも知られるとされます。いずれの怪異も裏付けは確認できていません。
 
-![scene2](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/shinai-hospital/scene2.jpg)
+![木製のパレットが積まれた、廃墟の1階部分の画像](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/shinai-hospital/scene2.jpg)
 
-![scene3](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/shinai-hospital/scene3.jpg)
+![落書きだらけの壁に囲まれた、廃墟の階段の画像](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/shinai-hospital/scene3.jpg)
 
 ---
 
@@ -51,7 +51,7 @@ updatedAt: "2026-12-29T19:23:33+09:00"
 
 無断で敷地や建物に入らないでください。長く放置された建物には崩落や転落のおそれがあります。
 
-![scene4](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/shinai-hospital/scene4.jpg)
+![壁に3つの大きなどくろの絵が描かれた、廃墟の部屋の画像](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/shinai-hospital/scene4.jpg)
 
 ---
 

@@ -39,7 +39,7 @@ mapQuery: "はねたき橋 群馬県"
 
 はねたき橋（鱍瀧橋）は、渡良瀬川の高津戸峡に架かる歩行者専用の橋です。初代は1953年（昭和28年）に架けられた吊り橋で、1993年に現在の橋への架け替え工事が始まりました。名前は、水が岩に当たって飛び散る様子が滝のように見えることに由来するとされます。
 
-![scene1](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/hanetaki-bridge/scene1.jpg)
+![紅葉の渓谷に架かる、人の行き交う橋の画像](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/hanetaki-bridge/scene1.jpg)
 
 ---
 
@@ -76,7 +76,7 @@ mapQuery: "はねたき橋 群馬県"
 - 姫の霊が通る人を引き寄せる
 - 写真に不思議なものが写る
 
-![scene2](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/hanetaki-bridge/scene2.jpg)
+![白い主塔に向かってまっすぐ延びる歩道橋の画像](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/hanetaki-bridge/scene2.jpg)
 
 ---
 
@@ -84,7 +84,7 @@ mapQuery: "はねたき橋 群馬県"
 
 出典と発言者を確認できる体験談は見つかっていません。出所を確かめられない話は、この記事では体験談として紹介しません。
 
-![scene3](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/hanetaki-bridge/scene3.jpg)
+![夕暮れの中、紅葉の木のそばから延びる橋の画像](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/hanetaki-bridge/scene3.jpg)
 
 ---
 
@@ -94,7 +94,7 @@ mapQuery: "はねたき橋 群馬県"
 
 {{HOTLINES}}
 
-![scene4](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/hanetaki-bridge/scene4.jpg)
+![街灯に照らされた、夜の橋の上のベンチと柵の画像](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/hanetaki-bridge/scene4.jpg)
 
 ---
 

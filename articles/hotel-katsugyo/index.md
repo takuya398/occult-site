@@ -39,7 +39,7 @@ evaluatedAt: "2026-12-29"
 
 ホテル活魚は千葉県東金市にある2階建ての廃墟だ。1975年ごろに「油井グランドホテル」として開業し、のちに生け簀のある割烹料亭となった。料亭時代の「活魚」の看板が通称の由来とされる。
 
-![scene1](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/hotel-katsugyo/scene1.jpg)
+![赤い枠のベッドと、アーチ形の窓がある廃ホテルの客室の画像](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/hotel-katsugyo/scene1.jpg)
 
 ---
 
@@ -74,7 +74,7 @@ evaluatedAt: "2026-12-29"
 
 少女の人影が見える、廊下で物音がする、といった噂がある。いずれも確認されたものではない。実在の被害者を幽霊の話に重ねることには慎重でありたい。
 
-![scene2](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/hotel-katsugyo/scene2.jpg)
+![大きな業務用冷蔵庫の前に立つ、後ろ姿の女性2人のイメージ画像](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/hotel-katsugyo/scene2.jpg)
 
 ---
 
@@ -82,7 +82,7 @@ evaluatedAt: "2026-12-29"
 
 出典を開いて確認できた体験談は、現時点ではありません。
 
-![scene3](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/hotel-katsugyo/scene3.jpg)
+![木の枝に覆われた、廃ホテルの建物の外観の画像](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/hotel-katsugyo/scene3.jpg)
 
 ---
 
@@ -100,7 +100,7 @@ evaluatedAt: "2026-12-29"
 
 肝試し、撮影、配信などの目的で訪れないこと。
 
-![scene4](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/hotel-katsugyo/scene4.jpg)
+![廃屋の壁に描かれた、赤い顔と文字の落書きの画像](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/hotel-katsugyo/scene4.jpg)
 
 ---
 

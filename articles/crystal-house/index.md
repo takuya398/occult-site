@@ -45,7 +45,7 @@ updatedAt: "2026-12-31T13:44:47+09:00"
 
 信憑性はCとした。建物があったことは複数の訪問記で確認できる一方、怪異や事件の話には裏付けがないためだ。
 
-![scene1](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/crystal-house/scene1.jpg)
+![ガラスのない骨組みの建物と、中に残されたピアノのイメージ画像](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/crystal-house/scene1.jpg)
 
 ---
 
@@ -84,7 +84,7 @@ updatedAt: "2026-12-31T13:44:47+09:00"
 
 誰もいない建物から、人の話し声や物音が聞こえるという噂もある。
 
-![scene2](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/crystal-house/scene2.jpg)
+![有刺鉄線の奥に見える、ガラス張りの建物の夜のイメージ画像](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/crystal-house/scene2.jpg)
 
 ---
 
@@ -94,7 +94,7 @@ updatedAt: "2026-12-31T13:44:47+09:00"
 
 情報サイト「心霊スポット恐怖体験談」に掲載されている話。友人の車で肝試しに向かう途中、車内にピアノの音が響いて驚いたが、実際は車のCDが別の曲に切り替わっただけだった。ところが建物の近くに車を止めると、運転していた友人が「建物が見えた時、歌詞の間で悲鳴のような声が聞こえなかったか」と言い出し、一行は車を降りずに帰ったという。（心霊スポット恐怖体験談より）
 
-![scene3](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/crystal-house/scene3.jpg)
+![暗い廃屋の隅に置かれた、傷んだピアノのイメージ画像](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/crystal-house/scene3.jpg)
 
 > ※ 体験談は個人の証言であり、事実を保証するものではありません。
 
@@ -116,7 +116,7 @@ updatedAt: "2026-12-31T13:44:47+09:00"
 
 誘拐された女の子の噂を裏付ける記録は見つかっていない。事実として広めないこと。
 
-![scene4](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/crystal-house/scene4.jpg)
+![道路脇の茂みに建つ、窓枠の並ぶ平屋の廃屋のイメージ画像](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/crystal-house/scene4.jpg)
 
 ---
 

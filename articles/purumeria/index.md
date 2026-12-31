@@ -47,7 +47,7 @@ updatedAt: "2026-12-30T12:53:52+09:00"
 
 「整形手術の失敗で命を落とした女性の霊が出る」「不審火の痕跡が繰り返し確認される」という噂が語り継がれているが、整形手術失敗の事件を裏付ける公的記録は確認されていない。
 
-![scene1](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/purumeria/scene1.jpg)
+![「RESIDENCIA PLUMERIA」と書かれた、夜の廃墟の外観の画像](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/purumeria/scene1.jpg)
 
 ---
 
@@ -108,7 +108,7 @@ updatedAt: "2026-12-30T12:53:52+09:00"
 
 写真に霊が写ったという報告が相次いでいるとされ、「写真に霊が写ったとか、声が聞こえる等の噂話も盛りだくさん」と地元でも語られている。
 
-![scene2](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/purumeria/scene2.jpg)
+![海沿いの廃墟のベランダに、白い服の女性が立つイメージ画像](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/purumeria/scene2.jpg)
 
 ---
 
@@ -118,7 +118,7 @@ updatedAt: "2026-12-30T12:53:52+09:00"
 
 地元の南知多地区に展開するパチンコ有楽グループのスタッフブログに掲載された証言。「皆さんご存知、地元民なら老若男女すべてが知っている南知多最恐心霊スポット」と紹介しており、「前の道を通るだけでも雰囲気の違いに寒気がします。写真に霊が写ったとか、声が聞こえる等の噂話も盛りだくさん。テレビが取材に来たりとか、某霊力者が『絶対に行きたくない』と言ったとかの話もあり、全国的にも有名らしいです」と記録している。（駅前情報局ブログより）
 
-![scene3](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/purumeria/scene3.jpg)
+![道路から見た、夜の大きな廃墟の画像](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/purumeria/scene3.jpg)
 
 **体験談②「2022年3月19日、廃墟で火災が発生。東海テレビが翌日の鶯花荘寮の火災と並べて報道した」**
 
@@ -146,7 +146,7 @@ updatedAt: "2026-12-30T12:53:52+09:00"
 
 内海海水浴場などの観光地に近い場所であり、深夜の騒音・ゴミは地域全体への迷惑となる。
 
-![scene4](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/purumeria/scene4.jpg)
+![霧の山中に建つ、窓の壊れた大きな廃墟の画像](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/purumeria/scene4.jpg)
 
 ---
 

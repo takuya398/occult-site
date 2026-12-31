@@ -39,7 +39,7 @@ mapQuery: "打越橋 神奈川県"
 
 打越橋は、横浜市中区にあるアーチ橋です。1928年（昭和3年）8月に完成しました。関東大震災の復興事業で市内に造られた橋の一つで、長さは約38メートルです。
 
-![scene1](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/uchikoshi-bridge/scene1.jpg)
+![夜の橋の入り口と、フェンスの付いた欄干の画像](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/uchikoshi-bridge/scene1.jpg)
 
 ---
 
@@ -74,7 +74,7 @@ JR根岸線「山手駅」から徒歩約10分。または「石川町駅」か�
 
 橋の下を通ると何かが落ちてくる、引き寄せられる、といった噂があります。裏づけは確認できていません。
 
-![scene2](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/uchikoshi-bridge/scene2.jpg)
+![布をかけられた石の地蔵と、供えられた花の画像](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/uchikoshi-bridge/scene2.jpg)
 
 ---
 
@@ -82,7 +82,7 @@ JR根岸線「山手駅」から徒歩約10分。または「石川町駅」か�
 
 地域情報サイト「はまれぽ」は2011年に、出演者が現地で不調や違和感を訴える取材記事を掲載しました。出演者個人の感想であり、心霊現象を確認したものではありません。
 
-![scene3](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/uchikoshi-bridge/scene3.jpg)
+![道路から見上げた、赤い鉄骨のアーチ橋の画像](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/uchikoshi-bridge/scene3.jpg)
 
 ---
 
@@ -92,7 +92,7 @@ JR根岸線「山手駅」から徒歩約10分。または「石川町駅」か�
 
 {{HOTLINES}}
 
-![scene4](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/uchikoshi-bridge/scene4.jpg)
+![横から見た赤いアーチ橋と、奥の住宅の画像](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/uchikoshi-bridge/scene4.jpg)
 
 ---
 

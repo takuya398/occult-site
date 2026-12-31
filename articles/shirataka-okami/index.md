@@ -27,7 +27,7 @@ evaluatedAt: "2026-12-29"
 
 シゲノの生涯は、アンヌ・ブッシィ著『神と人のはざまに生きる』（東京大学出版会）で研究されている（本書は未読で、紹介記事を通じた情報）。
 
-![scene1](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/shirataka-okami/scene1.jpg)
+![さびた鳥居の奥に、石灯籠と石碑が見える画像](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/shirataka-okami/scene1.jpg)
 
 ## 基本情報
 
@@ -43,7 +43,7 @@ evaluatedAt: "2026-12-29"
 
 シゲノの死後、教会は解散状態になったとされる。行場が荒れた時期の写真や映像が広まり、心霊スポットとして扱われるようになった。
 
-![scene2](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/shirataka-okami/scene2.jpg)
+![夜の草地と、暗がりへ続く道の画像](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/shirataka-okami/scene2.jpg)
 
 ## 現在の様子
 
@@ -51,7 +51,7 @@ evaluatedAt: "2026-12-29"
 
 隣接する瀧川神社は別の団体だという指摘もある。ネットで紹介される建物や滝の写真が、白高大神のものとは限らない。
 
-![scene3](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/shirataka-okami/scene3.jpg)
+![石の鳥居と、奥の暗い洞窟へ続く入り口の画像](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/shirataka-okami/scene3.jpg)
 
 ## 語られている噂
 
@@ -63,7 +63,7 @@ evaluatedAt: "2026-12-29"
 - 周辺には田畑や民家がある
 - 夜間の訪問、無断の立ち入りや撮影、物に触れる行為はしないこと
 
-![scene4](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/shirataka-okami/scene4.jpg)
+![小さな石の鳥居が立つ、暗い洞窟の内部の画像](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/shirataka-okami/scene4.jpg)
 
 ## 動画
 

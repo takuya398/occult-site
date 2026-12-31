@@ -50,7 +50,7 @@ mapQuery: "赤城少年自然の家 群馬県"
 
 同じ赤城山には別の施設「国立赤城青少年交流の家」（前橋市富士見町赤城山27）がある。この2つを混同している情報サイトもあるが、本記事で扱うのは前橋市の赤城少年自然の家だ。
 
-![scene1](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/akagi-shizen-no-ie/scene1.jpg)
+![山を背にした横長の建物と駐車場の白黒の画像](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/akagi-shizen-no-ie/scene1.jpg)
 
 ---
 
@@ -88,7 +88,7 @@ mapQuery: "赤城少年自然の家 群馬県"
 
 「まゆみ」という少女が実在したことや、施設で亡くなったことを裏付ける資料は確認されていない。
 
-![scene2](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/akagi-shizen-no-ie/scene2.jpg)
+![建物の前で耳をふさいで怖がる子どもたちのイメージ画像](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/akagi-shizen-no-ie/scene2.jpg)
 
 ---
 
@@ -121,7 +121,7 @@ mapQuery: "赤城少年自然の家 群馬県"
 **エアコンや照明の異変、お札の噂**
 エアコンが突然切れる、照明が点滅する、部屋の壁にお札が貼られていた、といった話も語られている。
 
-![scene3](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/akagi-shizen-no-ie/scene3.jpg)
+![霧の夜の建物と、林のそばに立つ人影のイメージ画像](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/akagi-shizen-no-ie/scene3.jpg)
 
 ---
 
@@ -159,7 +159,7 @@ mapQuery: "赤城少年自然の家 群馬県"
 
 利用を希望する場合は、赤城少年自然の家へ直接問い合わせること（前橋市の案内）。
 
-![scene4](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/akagi-shizen-no-ie/scene4.jpg)
+![赤い屋根の建物と駐車場を真上から見た航空写真の地図画面](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/akagi-shizen-no-ie/scene4.jpg)
 
 ---
 

@@ -20,19 +20,19 @@ updatedAt: "2026-12-30T12:54:48+09:00"
 
 歴史の道百選を紹介する資料によると、昭和34年に海沿いの国道が開通するまで、両県を結ぶ主要な道でした。香川県側では阿波街道、徳島県側では讃岐街道と呼ばれます。石畳の道が残り、古道の登り口には藩政期の番所跡があります。
 
-![scene1](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/osaka-toge/scene1.jpg)
+![「展望台 あせび公園」の案内板と、霊山寺への道を示す石柱の画像](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/osaka-toge/scene1.jpg)
 
 ## 大坂口御番所跡
 
 徳島県の案内によると、大坂口御番所は約230年間、国境の警備を担った関所の一つです。見学できるのは日曜のみで、時間は10時から16時と案内されています。
 
-![scene2](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/osaka-toge/scene2.jpg)
+![ガードレールのある、木々に囲まれた山道の画像](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/osaka-toge/scene2.jpg)
 
 ## 義経の伝承
 
 1185年、屋島へ向かう源義経がこの峠を越えたと伝えられ、『平家物語』にも大坂越えの記述があります。ただし、義経が通ったのはより西の別の峠だとする説もあります。
 
-![scene3](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/osaka-toge/scene3.jpg)
+![木々に覆われた、落ち葉の積もった山道の画像](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/osaka-toge/scene3.jpg)
 
 ## 語られる怪談
 
@@ -48,4 +48,4 @@ updatedAt: "2026-12-30T12:54:48+09:00"
 
 徳島県は、急な登り下りに対応できる体力と技術が必要な道として案内しています。落ち葉で足元が見えにくいことがあるため、明るい時間に装備を整えて歩いてください。
 
-![scene4](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/osaka-toge/scene4.jpg)
+![道端の草の中に立つ、古い石仏の画像](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/osaka-toge/scene4.jpg)

@@ -40,7 +40,7 @@ mapQuery: "足尾銅山観光 栃木県日光市足尾町"
 
 現地には毒が染み出したとされる「赤い池」があり、血のような色から心霊スポットとしてのイメージを一層引き立てている。現在この池に近づくことはできない。
 
-![scene1](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/ashio-copper-mine/scene1.jpg)
+![屋根の骨組みだけが残る、れんが造りの廃屋の画像](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/ashio-copper-mine/scene1.jpg)
 
 ---
 
@@ -105,7 +105,7 @@ mapQuery: "足尾銅山観光 栃木県日光市足尾町"
 
 足尾銅山関連の廃墟施設では、霊の目撃情報が多数報告されている。鉱山施設として使われた建物の廃墟が、独特の不気味な雰囲気を持っている。
 
-![scene2](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/ashio-copper-mine/scene2.jpg)
+![「見学順路」の看板がある坑道の通路の画像](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/ashio-copper-mine/scene2.jpg)
 
 ---
 
@@ -121,7 +121,7 @@ mapQuery: "足尾銅山観光 栃木県日光市足尾町"
 
 > ※ 体験談は個人の証言であり、事実を保証するものではありません。
 
-![scene3](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/ashio-copper-mine/scene3.jpg)
+![坑道の壁に浮かぶ無数の手形のイメージ画像](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/ashio-copper-mine/scene3.jpg)
 
 ---
 
@@ -145,7 +145,7 @@ mapQuery: "足尾銅山観光 栃木県日光市足尾町"
 
 渡良瀬川上流の山間部のため、天候の急変に注意が必要だ。
 
-![scene4](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/ashio-copper-mine/scene4.jpg)
+![霧の山あいに残る、れんが造りの廃工場のイメージ画像](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/ashio-copper-mine/scene4.jpg)
 
 ---
 

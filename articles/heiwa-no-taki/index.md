@@ -39,7 +39,7 @@ mapQuery: "平和の滝 北海道"
 
 平和の滝は、札幌市西区を流れる琴似発寒川の上流にある滝です。「右股の滝」とも呼ばれます。名称は周辺の地名「平和」に由来すると紹介されています。
 
-![scene1](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/heiwa-no-taki/scene1.jpg)
+![夜の滝のそばに立つ、白い服の長い髪の人影のイメージ画像](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/heiwa-no-taki/scene1.jpg)
 
 ---
 
@@ -78,7 +78,7 @@ mapQuery: "平和の滝 北海道"
 
 いずれも裏づけは確認できていません。
 
-![scene2](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/heiwa-no-taki/scene2.jpg)
+![小さな明かりが照らす、夜の森の道のイメージ画像](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/heiwa-no-taki/scene2.jpg)
 
 ---
 
@@ -86,7 +86,7 @@ mapQuery: "平和の滝 北海道"
 
 出典と発言者を確認できる体験談は見つかっていません。出所を確かめられない話は、この記事では体験談として紹介しません。
 
-![scene3](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/heiwa-no-taki/scene3.jpg)
+![緑の中を流れ落ちる滝の画像](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/heiwa-no-taki/scene3.jpg)
 
 ---
 
@@ -96,7 +96,7 @@ mapQuery: "平和の滝 北海道"
 
 {{HOTLINES}}
 
-![scene4](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/heiwa-no-taki/scene4.jpg)
+![夜の下り階段と、宙に写った白い光の画像](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/heiwa-no-taki/scene4.jpg)
 
 ---
 

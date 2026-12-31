@@ -20,19 +20,19 @@ updatedAt: "2026-12-30T12:37:46+09:00"
 
 むつ市によると、貞観4年(862年)に円仁(慈覚大師)が開いたとされ、天台宗の修験道場として栄えた。蛎崎の乱で廃寺となり、1530年に再興された。
 
-![scene1](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/osorezan/scene1.jpg)
+![砂利の広場から見た、瓦屋根の門と案内板の写真](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/osorezan/scene1.jpg)
 
 ## 行事と参拝の期間
 
 例大祭は7月20日から24日。秋詣りは10月のスポーツの日を最終日とする土・日・月曜日。開門は午前6時から午後6時で、11月から4月は休山する。時間は変わることがあるため、事前に確認してほしい。
 
-![scene2](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/osorezan/scene2.jpg)
+![石灯籠と風車が並ぶ参道と、2階建ての大きな山門の写真](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/osorezan/scene2.jpg)
 
 ## 語られる話について
 
 恐山は怪談とあわせて紹介されることがあるが、裏付けのある怪異の記録は確認していない。
 
-![scene3](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/osorezan/scene3.jpg)
+![岩場に供えられた、色とりどりの風車と花の写真](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/osorezan/scene3.jpg)
 
 {{VIDEO}}
 
@@ -42,4 +42,4 @@ updatedAt: "2026-12-30T12:37:46+09:00"
 
 {{MAP}}
 
-![scene4](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/osorezan/scene4.jpg)
+![霧のかかる湖と、草の茂る岸辺の写真](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/osorezan/scene4.jpg)

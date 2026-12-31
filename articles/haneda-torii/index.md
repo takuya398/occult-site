@@ -37,7 +37,7 @@ mapQuery: "東京都大田区羽田空港1丁目 旧穴守稲荷神社大鳥居"
 
 鳥居が長く残った理由として「祟り」の話がよく語られるが、これは伝承であり、事実として確認されたものではない。
 
-![scene1](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/haneda-torii/scene1.jpg)
+![荷物を抱えた人々が赤い鳥居の前を行き交う、戦後の町を想像したイメージ画像](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/haneda-torii/scene1.jpg)
 
 ---
 
@@ -85,7 +85,7 @@ mapQuery: "東京都大田区羽田空港1丁目 旧穴守稲荷神社大鳥居"
 **多摩川河口の無縁仏堂**
 近くの多摩川には、水難の犠牲者や、関東大震災・東京大空襲の遺体が流れ着いたと伝えられ、「五十間鼻無縁仏堂」が祀られている。亡くなった方を供養する場所であり、興味本位で扱うべきではない。
 
-![scene2](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/haneda-torii/scene2.jpg)
+![作業員や兵士が集まり、赤い鳥居の撤去を試みる様子を想像したイメージ画像](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/haneda-torii/scene2.jpg)
 
 ---
 
@@ -97,7 +97,7 @@ mapQuery: "東京都大田区羽田空港1丁目 旧穴守稲荷神社大鳥居"
 
 社団法人日本エアマンシップ・操縦士養成機構の「パイロット相談室」に掲載された怪談記事は、米軍が鳥居を撤去しようとするとロープが切れて作業員が大怪我をし、不幸が続いたため放置された、という伝説を紹介している。（パイロット相談室より）
 
-![scene3](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/haneda-torii/scene3.jpg)
+![夜の霧の中に立つ赤い鳥居と、くぐる人影のイメージ画像](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/haneda-torii/scene3.jpg)
 
 **検証「1999年の移設では何もなかった」**
 
@@ -124,7 +124,7 @@ mapQuery: "東京都大田区羽田空港1丁目 旧穴守稲荷神社大鳥居"
 **強制退去された地域への敬意**
 1945年に強制退去させられた住民の記憶が宿る場所だ。その歴史的意味を理解した上で訪れることが求められる。
 
-![scene4](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/haneda-torii/scene4.jpg)
+![「平和」の額が掛かった、夜の水辺の鳥居の画像](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/haneda-torii/scene4.jpg)
 
 ---
 

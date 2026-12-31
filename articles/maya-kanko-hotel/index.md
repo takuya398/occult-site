@@ -25,7 +25,7 @@ evaluatedAt: "2026-12-29"
 
 ホテルとしての営業を終えた後、1993年頃まで使われ、その後は廃墟になった。
 
-![scene1](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/maya-kanko-hotel/scene1.jpg)
+![つたのはう、曲面のバルコニーがある廃ホテルの外観の画像](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/maya-kanko-hotel/scene1.jpg)
 
 ## 基本情報
 
@@ -42,13 +42,13 @@ evaluatedAt: "2026-12-29"
 
 テレビ朝日の取材では、窓ガラスが割られ、落書きや備品の持ち去りがあったと伝えられている。外壁の落下や鉄筋の露出も進んでいる。
 
-![scene2](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/maya-kanko-hotel/scene2.jpg)
+![天井の塗装がはがれた、舞台のある大きな広間の画像](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/maya-kanko-hotel/scene2.jpg)
 
 ## 公式の見学ツアー
 
 保存に取り組む「摩耶山再生の会」などが、見学ツアーを開いてきた。参加費は保全や防犯の費用に充てられている。神戸観光局も特別ツアーを実施している。開催日や料金は、主催者の最新の案内を確認してほしい。
 
-![scene3](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/maya-kanko-hotel/scene3.jpg)
+![廃墟の廊下に立ち、窓の外を見る人のイメージ画像](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/maya-kanko-hotel/scene3.jpg)
 
 ## 心霊の噂
 
@@ -59,7 +59,7 @@ evaluatedAt: "2026-12-29"
 - 見学は公式ツアーで。無断で近づかない
 - 建物や周辺の物を持ち帰らない
 
-![scene4](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/maya-kanko-hotel/scene4.jpg)
+![「入ってはいけない部屋」の札が掛かる扉と、荒れた廊下のイメージ画像](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/maya-kanko-hotel/scene4.jpg)
 
 ## FAQ
 

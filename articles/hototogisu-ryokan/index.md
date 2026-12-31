@@ -27,13 +27,13 @@ evaluatedAt: "2026-12-29"
 
 関西テレビの取材では、近隣の住民が延焼への不安を語り、火事はこれが2回目だとも話している。
 
-![scene1](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/hototogisu-ryokan/scene1.jpg)
+![渓流沿いに建つ、木々に囲まれた廃旅館の画像](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/hototogisu-ryokan/scene1.jpg)
 
 ## 旅館の歴史
 
 山中渓に鉄道が通った翌年の1931年（昭和6年）に開業したと紹介されている。周辺にも旅館が建ち、昭和30年代には温泉街としてにぎわった。その後、道路の建設などで旅館は次々と廃業し、ほととぎすの建物が残った。
 
-![scene2](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/hototogisu-ryokan/scene2.jpg)
+![椅子や家具が倒れ、床に破片が散らばる和室の画像](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/hototogisu-ryokan/scene2.jpg)
 
 ## 基本情報
 
@@ -49,7 +49,7 @@ evaluatedAt: "2026-12-29"
 
 白い着物の女性の霊や火の玉の話がある。裏付けはない。火の玉は、付近に生息するホタルを見間違えたのではないかという見方もある。
 
-![scene3](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/hototogisu-ryokan/scene3.jpg)
+![つたと落書きに覆われた、3階建ての廃屋の外観の画像](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/hototogisu-ryokan/scene3.jpg)
 
 ## 立ち入ってはいけない理由
 
@@ -57,7 +57,7 @@ evaluatedAt: "2026-12-29"
 - 火災と老朽化で、崩れる危険がある
 - 火の不始末は、周辺の住宅や鉄道に被害を広げる
 
-![scene4](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/hototogisu-ryokan/scene4.jpg)
+![木立の中に建つ、壁の傷んだ廃屋の外観の画像](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/hototogisu-ryokan/scene4.jpg)
 
 ## 動画
 

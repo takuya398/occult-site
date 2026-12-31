@@ -45,7 +45,7 @@ updatedAt: "2026-12-30T12:53:52+09:00"
 
 廃墟時代には「落ち武者の霊が出る」「視線を感じる」という体験談が語られたが、廃墟検索地図は「心霊スポット等の噂は事実無根」と明記している。
 
-![scene1](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/ninja-mura/scene1.jpg)
+![なまこ壁の建物と、石畳の広場が残る廃施設の画像](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/ninja-mura/scene1.jpg)
 
 ---
 
@@ -102,7 +102,7 @@ updatedAt: "2026-12-30T12:53:52+09:00"
 
 廃墟内に残されたマネキンの目が夜に光って見えた、気づいたら位置が変わっていたという報告もある。
 
-![scene2](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/ninja-mura/scene2.jpg)
+![草に埋もれた、瓦屋根の2階建ての廃屋の画像](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/ninja-mura/scene2.jpg)
 
 ---
 
@@ -114,7 +114,7 @@ updatedAt: "2026-12-30T12:53:52+09:00"
 
 また「どんぐり村の工事をしていた人から、あそこは洒落にならないくらい霊が出て仕事に行きたくなかったと聞いた」という証言も残っている。（5ch・福岡市西区心霊スレより）
 
-![scene3](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/ninja-mura/scene3.jpg)
+![割れた窓越しに見える、瓦屋根の廃屋の画像](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/ninja-mura/scene3.jpg)
 
 **体験談②「友人が廃墟になった忍者村に夕方6時半（真っ暗）に行ったが何も出なかった。翌日は昼から探索して暗くなったら幽霊が出るのを待つという」**
 
@@ -142,7 +142,7 @@ updatedAt: "2026-12-30T12:53:52+09:00"
 
 住宅地に近い場所であり、深夜の訪問は地域住民への迷惑となる。
 
-![scene4](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/ninja-mura/scene4.jpg)
+![道路から見た、閉ざされた塀と古い建物の画像](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/ninja-mura/scene4.jpg)
 
 ---
 

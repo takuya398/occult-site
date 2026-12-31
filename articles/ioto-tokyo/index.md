@@ -49,7 +49,7 @@ updatedAt: "2026-12-31T13:23:00+09:00"
 
 厚生労働省の資料では、硫黄島の遺骨収集は昭和27年（1952年）から行われています。令和8年3月末の時点で、収容された遺骨は10,780柱、収容されていない遺骨は11,120柱です（いずれも概数）。
 
-![scene2](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/ioto-tokyo/scene2.jpg)
+![文字が書き残された、古いコンクリートの壁の写真](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/ioto-tokyo/scene2.jpg)
 
 ---
 
@@ -57,7 +57,7 @@ updatedAt: "2026-12-31T13:23:00+09:00"
 
 水を求める声が聞こえる、兵士の姿を見たといった怪談が、ウェブの記事などで紹介されています。いずれも裏付けは確認できていません。戦没者と遺族に配慮し、興味本位で広めないようにしてください。
 
-![scene3](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/ioto-tokyo/scene3.jpg)
+![「桓武天皇 柏原陵」と書かれた宮内庁の立て札の写真](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/ioto-tokyo/scene3.jpg)
 
 ---
 
@@ -65,7 +65,7 @@ updatedAt: "2026-12-31T13:23:00+09:00"
 
 一般の人は自由に上陸できません。無断で近づかないでください。火山活動がある島であることにも注意が必要です。
 
-![scene4](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/ioto-tokyo/scene4.jpg)
+![花の供えられた「慰霊碑」の石碑の写真](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/ioto-tokyo/scene4.jpg)
 
 ---
 

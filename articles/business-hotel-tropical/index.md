@@ -47,7 +47,7 @@ updatedAt: "2026-12-29T19:23:33+09:00"
 
 一方、心霊スポットとしての知名度は確実で、三和タクシーの「心霊スポット巡礼ツアー」コースに組み込まれ、心霊系YouTubeチャンネル「ゾゾゾ」が取材、さらに神奈川警察が公式Instagramで立入禁止を呼びかける動画を公開したことで、神奈川県最も有名な廃墟心霊スポットのひとつとして認知されている。
 
-![scene1](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/business-hotel-tropical/scene1.jpg)
+![雪の残る道沿いに建つ、壁の傷んだ廃ホテルのイメージ画像](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/business-hotel-tropical/scene1.jpg)
 
 ---
 
@@ -108,7 +108,7 @@ updatedAt: "2026-12-29T19:23:33+09:00"
 
 廃業前に実際に宿泊した人物が「物凄く怖い体験をした」と語っており、廃業後の心霊スポット化以前から何らかの異変があったとしている。
 
-![scene2](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/business-hotel-tropical/scene2.jpg)
+![廃屋の壁に描かれた大きな顔の落書きのイメージ画像](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/business-hotel-tropical/scene2.jpg)
 
 ---
 
@@ -122,7 +122,7 @@ updatedAt: "2026-12-29T19:23:33+09:00"
 
 「16年くらい別に記憶を掘り起こさないでいたら、現在は神奈川随一の心霊スポットになっていてめちゃめちゃびっくりした。でも、本当にそうです。ここは本物なんです」と語っており、体験の具体的な内容は述べていないが「死人にまつわる話が多い場所だ」と認識している。（心霊気違・投稿より）
 
-![scene3](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/business-hotel-tropical/scene3.jpg)
+![赤い手形と落書きで覆われた廃屋の廊下のイメージ画像](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/business-hotel-tropical/scene3.jpg)
 
 > ※ 体験談は個人の証言であり、事実を保証するものではありません。
 
@@ -148,7 +148,7 @@ updatedAt: "2026-12-29T19:23:33+09:00"
 
 建物の外観は公道から観察可能。それ以上の接近・侵入は法律上および安全上の問題がある。
 
-![scene4](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/business-hotel-tropical/scene4.jpg)
+![赤い手形の付いた部屋と、割れた扉の先の景色のイメージ画像](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/business-hotel-tropical/scene4.jpg)
 
 ---
 

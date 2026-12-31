@@ -43,7 +43,7 @@ updatedAt: "2026-12-29T19:23:33+09:00"
 
 「心霊写真が必ず撮れる」という噂があるが、具体的な事件・事故の記録は確認されていない。「怪異の中心は具体的な霊の目撃談よりも、その場にいるだけで感じる心理的な圧迫感だ」（全国心霊スポット「幽現地」）という指摘が残っており、4000体の石仏に見つめられるような視覚的体験が怪異の本質と考えられている。
 
-![scene1](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/arigata-yama/scene1.jpg)
+![斜面に段々に並ぶ、たくさんの石仏や石碑の画像](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/arigata-yama/scene1.jpg)
 
 ---
 
@@ -89,13 +89,13 @@ updatedAt: "2026-12-29T19:23:33+09:00"
 **石仏の表情が変わる・動く気がする**
 石仏の数が多いため「どこを向いても石仏の目が合う」「石仏の表情が変わって見える」「石仏が動いた気がした」という体験談が語り継がれている。
 
-![scene2](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/arigata-yama/scene2.jpg)
+![木立の中に立つ石の層塔と五輪塔の画像](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/arigata-yama/scene2.jpg)
 
 ---
 
 ## 体験談
 
-![scene3](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/arigata-yama/scene3.jpg)
+![無数の石仏の間に立つ、後ろ姿の人物のイメージ画像](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/arigata-yama/scene3.jpg)
 
 **訪問記録：2011年3月の探訪**
 
@@ -119,7 +119,7 @@ updatedAt: "2026-12-29T19:23:33+09:00"
 **地域への配慮**
 住宅地に近い場所のため、深夜の騒音・ゴミは地域住民への迷惑となる。
 
-![scene4](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/arigata-yama/scene4.jpg)
+![夜に石仏の並ぶ斜面をカメラで撮る人のイメージ画像](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/arigata-yama/scene4.jpg)
 
 ---
 

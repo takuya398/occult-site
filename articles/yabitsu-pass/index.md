@@ -49,7 +49,7 @@ mapQuery: "ヤビツ峠 神奈川県"
 
 「ヤビツ」という名前の由来について、かつて甲斐国の武田氏と後北条氏が争った際にこの地が戦場となり「矢櫃（やびつ）」として使われたという説があり、峠で戦死した武士たちの霊がさまよっているという怪談に結びついている。「カーブミラーに大きな女の顔が映る」「車の後ろを老婆の霊が追いかけてくる」「足を掴まれる」という体験談が語り継がれており、霊視検証でも調査対象となった。
 
-![scene1](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/yabitsu-pass/scene1.jpg)
+![夜の公衆トイレの内部と、石積みの壁の画像](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/yabitsu-pass/scene1.jpg)
 
 ---
 
@@ -116,7 +116,7 @@ mapQuery: "ヤビツ峠 神奈川県"
 
 走行中に白い影が車に取り憑いたり後ろから追いかけてくるという報告が残っている。霊感の強い人が多く体験しているという。
 
-![scene2](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/yabitsu-pass/scene2.jpg)
+![夜に照らされた、石仏と小さな祠が並ぶ場所の画像](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/yabitsu-pass/scene2.jpg)
 
 ---
 
@@ -128,7 +128,7 @@ mapQuery: "ヤビツ峠 神奈川県"
 
 「そこで私は3度のおかしな現象に遭遇しました」という書き出しで始まる体験談が記録されているが、具体的な現象の詳細は「心霊系のことは書きたくない」として記述されていない。「ヤビツ峠という珍しいカタカナ文字に惹かれて通ってみることにしたのが間違いだった」という言葉が印象的だ。（本当に怖かった心霊スポット体験談より）
 
-![scene3](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/yabitsu-pass/scene3.jpg)
+![「ヤビツ峠」の標識がある夜道を、女性の霊が走ってくるイメージ画像](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/yabitsu-pass/scene3.jpg)
 
 **体験談②「霊視調査では峠道沿いに複数の地縛霊を確認。カーブミラーへの霊の映り込みは霊視上も確認された」**
 
@@ -164,7 +164,7 @@ mapQuery: "ヤビツ峠 神奈川県"
 
 山中のため、夜間に事故・怪我をしても救助が困難だ。電波が不安定になる場所もある。
 
-![scene4](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/yabitsu-pass/scene4.jpg)
+![夜景の見える展望台で、足首をつかむ手のイメージ画像](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/yabitsu-pass/scene4.jpg)
 
 ---
 

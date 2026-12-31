@@ -43,7 +43,7 @@ updatedAt: "2026-12-31T13:44:47+09:00"
 
 信憑性はCとした。落書きがあることは複数の訪問記で確認できる一方、背景として語られる事件は地元で否定されており、怪異の話にも裏付けがないためだ。
 
-![scene1](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/hotel-celine/scene1.jpg)
+![赤い壁の部屋に古いソファが残る、廃ホテルのイメージ画像](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/hotel-celine/scene1.jpg)
 
 ---
 
@@ -98,13 +98,13 @@ updatedAt: "2026-12-31T13:44:47+09:00"
 
 建物の中で、人の話し声が聞こえるという噂もある。
 
-![scene2](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/hotel-celine/scene2.jpg)
+![壁に線で描かれた人の体と、文字の落書きのイメージ画像](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/hotel-celine/scene2.jpg)
 
 ---
 
 ## 体験談
 
-![scene3](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/hotel-celine/scene3.jpg)
+![廃屋の壁に描かれた、刃物を持つ妊婦の絵のイメージ画像](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/hotel-celine/scene3.jpg)
 
 **語られている噂**
 
@@ -134,7 +134,7 @@ updatedAt: "2026-12-31T13:44:47+09:00"
 
 県道18号線沿いで、路肩への駐停車は後続車との事故リスクがある。
 
-![scene4](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/hotel-celine/scene4.jpg)
+![傷んだ壁の部屋に、破れたソファとベッドが残る廃屋のイメージ画像](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/hotel-celine/scene4.jpg)
 
 ---
 

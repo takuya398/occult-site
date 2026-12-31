@@ -20,7 +20,7 @@ updatedAt: "2026-12-31T13:11:20+09:00"
 
 市川市の説明では、ここに入ると出られない、祟りがあると言われ、出口が分からないことのたとえにもなった。行方不明者の記録を示すものではない。
 
-![scene1](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/yawatanoyabushirazu/scene1.jpg)
+![竹が密集して生える、やぶの中の写真](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/yawatanoyabushirazu/scene1.jpg)
 
 写真: しんぎんぐきゃっと / CC BY-SA 4.0
 
@@ -28,7 +28,7 @@ updatedAt: "2026-12-31T13:11:20+09:00"
 
 日本武尊の陣所の跡、葛飾八幡宮を最初に勧請した土地、平将門の乱にまつわる土地などの説が伝わる。徳川光圀が入って老人に戒められたという話は、錦絵になって広まった。
 
-![scene2](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/yawatanoyabushirazu/scene2.jpg)
+![石の柵に囲まれた竹やぶと、入り口の石の鳥居の写真](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/yawatanoyabushirazu/scene2.jpg)
 
 写真: くろふね / CC BY 3.0
 
@@ -36,7 +36,7 @@ updatedAt: "2026-12-31T13:11:20+09:00"
 
 市の説明は、行徳の入会地で八幡の住民がみだりに入れなかったことから「八幡知らず」と呼ばれ、藪知らずになったのではないか、という見方を紹介している。
 
-![scene3](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/yawatanoyabushirazu/scene3.jpg)
+![竹やぶを囲む石の柵と、ビルの並ぶ通りの歩道の写真](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/yawatanoyabushirazu/scene3.jpg)
 
 写真: しんぎんぐきゃっと / CC BY-SA 4.0
 
@@ -46,7 +46,7 @@ updatedAt: "2026-12-31T13:11:20+09:00"
 
 柵の中には入らない。交通量の多い道路沿いのため、撮影などで通行の妨げにならないようにする。
 
-![scene4](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/yawatanoyabushirazu/scene4.jpg)
+![黄葉したいちょうと、朱色の門の写真](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/yawatanoyabushirazu/scene4.jpg)
 
 写真: くろふね / CC BY 3.0
 

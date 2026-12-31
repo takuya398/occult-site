@@ -49,7 +49,7 @@ updatedAt: "2026-12-29T19:23:33+09:00"
 
 愛知県民でその名を知らない者はいないと言われる「愛知最恐の心霊スポット」だ。
 
-![scene1](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/chitose-ro/scene1.jpg)
+![川沿いに建つ、壁の黒ずんだ大きな廃旅館の画像](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/chitose-ro/scene1.jpg)
 
 ---
 
@@ -110,7 +110,7 @@ updatedAt: "2026-12-29T19:23:33+09:00"
 
 千歳楼付近の庄内川川岸でも謎の音が聞こえるという噂がある。
 
-![scene2](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/chitose-ro/scene2.jpg)
+![川に面して横に長く延びる、廃旅館の外観の画像](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/chitose-ro/scene2.jpg)
 
 ---
 
@@ -128,7 +128,7 @@ updatedAt: "2026-12-29T19:23:33+09:00"
 
 > ※ 体験談は個人の証言であり、事実を保証するものではありません。
 
-![scene3](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/chitose-ro/scene3.jpg)
+![天井が崩れ、長机が並ぶ荒れた広間のイメージ画像](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/chitose-ro/scene3.jpg)
 
 ---
 
@@ -154,7 +154,7 @@ updatedAt: "2026-12-29T19:23:33+09:00"
 
 騒音・ゴミ等は厳禁だ。
 
-![scene4](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/chitose-ro/scene4.jpg)
+![夕暮れの中に建つ、木造の古い廃旅館のイメージ画像](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/chitose-ro/scene4.jpg)
 
 ---
 

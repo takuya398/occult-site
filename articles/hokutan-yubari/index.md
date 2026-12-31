@@ -29,7 +29,7 @@ updatedAt: "2026-12-29T19:23:33+09:00"
 
 現在は通洞口と慰霊碑が残る。通洞口は「空気が通るように」という遺族の要望から密閉されず、鉄格子で閉じられている。
 
-![scene1](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/hokutan-yubari/scene1.jpg)
+![砕石の敷かれた、奥が埋まった坑道跡のような通路の画像](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/hokutan-yubari/scene1.jpg)
 
 ---
 
@@ -60,7 +60,7 @@ updatedAt: "2026-12-29T19:23:33+09:00"
 
 現地を訪れた人が、大事故を意識するせいか重い空気を感じた、と記録している。筆者自身も「気のせいだろうか」と書いている。
 
-![scene2](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/hokutan-yubari/scene2.jpg)
+![ヘルメット姿の人たちが、毛布で覆われた担架を囲む白黒の画像](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/hokutan-yubari/scene2.jpg)
 
 ---
 
@@ -72,7 +72,7 @@ updatedAt: "2026-12-29T19:23:33+09:00"
 
 > ※ 噂や体験談は、事実を保証するものではありません。
 
-![scene3](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/hokutan-yubari/scene3.jpg)
+![暗い坑道に置かれた、古い炭車のイメージ画像](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/hokutan-yubari/scene3.jpg)
 
 ---
 
@@ -86,7 +86,7 @@ updatedAt: "2026-12-29T19:23:33+09:00"
 
 肝試しや騒ぐ目的で訪れないこと。私有地や空き家への無断立ち入りもしないこと。
 
-![scene4](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/hokutan-yubari/scene4.jpg)
+![水のたまった坑道に炭車が並び、奥に人影が見えるイメージ画像](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/hokutan-yubari/scene4.jpg)
 
 ---
 

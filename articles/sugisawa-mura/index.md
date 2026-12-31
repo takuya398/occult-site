@@ -20,7 +20,7 @@ updatedAt: "2026-12-31T13:11:20+09:00"
 
 ## 広まった経緯
 
-![scene2](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/sugisawa-mura/scene2.jpg)
+![杉の大木の根元に、小さな鳥居が立つ林道の画像](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/sugisawa-mura/scene2.jpg)
 
 この話はインターネット上で話題になり、テレビの特集番組で取り上げられて全国に広まった。
 
@@ -28,7 +28,7 @@ updatedAt: "2026-12-31T13:11:20+09:00"
 
 周辺地域で過去に実際に起きた事件が下地になった、という指摘がある。一つの説にすぎず、伝説との直接の関係は確定していない。実在の事件には遺族がいるため、当サイトでは詳細を扱わない。
 
-![scene3](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/sugisawa-mura/scene3.jpg)
+![林の中の地面に、花や飲み物が供えられた場所の画像](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/sugisawa-mura/scene3.jpg)
 
 {{VIDEO}}
 

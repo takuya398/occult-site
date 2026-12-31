@@ -49,7 +49,7 @@ updatedAt: "2026-12-29T19:23:33+09:00"
 
 現在は円形校舎1棟と鉄骨のみが残る体育館跡が残存している。1階部分は水没し、校舎周囲は深い泥に覆われ、ヒグマ・エゾシカの生息地ともなっている。霊能者・宜保愛子がテレビ番組でこの場所を「霊がたくさんいる」と語ったことで北海道屈指の心霊スポットとして定着した。しかし5chの元美唄住民は「言われる程のことは昔ありません。自殺とか、殺されたとか」と証言している。
 
-![scene1](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/numahigashi-school/scene1.jpg)
+![らせん階段を中心にした、円形の廃校舎の内部の画像](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/numahigashi-school/scene1.jpg)
 
 ---
 
@@ -107,7 +107,7 @@ updatedAt: "2026-12-29T19:23:33+09:00"
 **肝試しに来た者が錯乱・行方不明になった**
 肝試しを目的に訪れた者が校舎内で突然錯乱状態に陥り行方不明になったという噂が語り継がれているが、具体的な記録は確認されていない。
 
-![scene2](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/numahigashi-school/scene2.jpg)
+![円形校舎の柱の前に立つ、赤いランドセルの少女のイメージ画像](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/numahigashi-school/scene2.jpg)
 
 ---
 
@@ -119,7 +119,7 @@ updatedAt: "2026-12-29T19:23:33+09:00"
 
 「北海道の心霊スポットとして有名になった大きなきっかけのひとつが宜保愛子氏の発言」という記述が残っており、この証言がなければここまで有名にはならなかったという見方が強い。（H.T.Informationより）
 
-![scene3](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/numahigashi-school/scene3.jpg)
+![木々に囲まれた、3階建ての円形の廃校舎の外観の画像](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/numahigashi-school/scene3.jpg)
 
 **体験談②「元美唄人だが、言われる程のことは昔ありません。おもしろ半分に行って壊したりしないでください」**
 
@@ -150,7 +150,7 @@ updatedAt: "2026-12-29T19:23:33+09:00"
 **元住民への敬意**
 この場所はかつて多くの子供たちが通った思い出の学校だ。「おもしろ半分に行って壊したりしないでください」という元住民の言葉を忘れてはならない。
 
-![scene4](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/numahigashi-school/scene4.jpg)
+![円形校舎の内部に、煙のような影と人影が浮かぶイメージ画像](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/numahigashi-school/scene4.jpg)
 
 ---
 

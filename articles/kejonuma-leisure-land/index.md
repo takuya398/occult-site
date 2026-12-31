@@ -23,7 +23,7 @@ evaluatedAt: "2026-12-29"
 
 1979年に「化女沼保養ランド」として開園し、2001年に閉園した。閉園後は、夢を引き継ぐ人が現れるまで撤去しないという所有者の方針で、遊具や土地が分割されずに残されてきた。2016年には売却先の募集が報じられた（希望価格5億円）。その後の状況は確認していない。
 
-![scene1](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/kejonuma-leisure-land/scene1.jpg)
+![枯れ草の中に残る、古い回転木馬と観覧車の画像](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/kejonuma-leisure-land/scene1.jpg)
 
 ## 基本情報
 
@@ -39,13 +39,13 @@ evaluatedAt: "2026-12-29"
 
 文春オンラインの記事では、当時の所有者が「できればまた遊園地にしたい」と語っている。遊具を残してきたのは、訪れた人の思い出と自身の夢が詰まっているからだという。
 
-![scene2](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/kejonuma-leisure-land/scene2.jpg)
+![霧の中に立つ、さびた観覧車の画像](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/kejonuma-leisure-land/scene2.jpg)
 
 ## 心霊の噂
 
 テレビ番組などで心霊スポットとして扱われたことがある。一方、所有者と交流のある人物は、ここは心霊スポットではなく、元運営者は事実無根の扱いに迷惑していると話している。
 
-![scene3](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/kejonuma-leisure-land/scene3.jpg)
+![月明かりの下に立つ、観覧車のイメージ画像](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/kejonuma-leisure-land/scene3.jpg)
 
 ## 化女沼の伝説
 
@@ -56,7 +56,7 @@ evaluatedAt: "2026-12-29"
 - 跡地は私有地で、機械警備などで管理されているとされる。無断で立ち入らない
 - 過去には見学の催しがあったが、現在の実施は確認していない
 
-![scene4](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/kejonuma-leisure-land/scene4.jpg)
+![花の絵が描かれた、さびた遊具の画像](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/kejonuma-leisure-land/scene4.jpg)
 
 ## 動画
 

@@ -45,7 +45,7 @@ updatedAt: "2026-12-31T13:44:47+09:00"
 
 信憑性はCとした。営業の時期や火災、撤去の経緯は報道で確認できる一方、怪異の話は番組や情報サイトで紹介された噂で、裏付けがないためだ。
 
-![scene1](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/shimoda-fujiya-hotel/scene1.jpg)
+![床が傷み、破れたカーテンが残る廃屋の部屋の画像](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/shimoda-fujiya-hotel/scene1.jpg)
 
 ---
 
@@ -94,7 +94,7 @@ updatedAt: "2026-12-31T13:44:47+09:00"
 
 地下の従業員休憩室では視線を感じる、心霊写真が撮れるという噂がある。
 
-![scene2](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/shimoda-fujiya-hotel/scene2.jpg)
+![赤い落書きの壁の前に、傷んだソファが残る部屋の画像](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/shimoda-fujiya-hotel/scene2.jpg)
 
 ---
 
@@ -104,7 +104,7 @@ updatedAt: "2026-12-31T13:44:47+09:00"
 
 廃墟となったホテルについては、誰もいない廊下から足音が聞こえるという噂がある。事実として確認されたものではない。
 
-![scene3](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/shimoda-fujiya-hotel/scene3.jpg)
+![台の上に置かれた、着物姿で首のない人形の画像](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/shimoda-fujiya-hotel/scene3.jpg)
 
 **体験談「ゾゾゾ・落合さんが一人で38号室を目指したとき、電話口に謎の物音が入った」**
 
@@ -134,7 +134,7 @@ updatedAt: "2026-12-31T13:44:47+09:00"
 
 観光客が多く行き交う場所であり、深夜の集団集合・騒音は近隣への重大な迷惑となる。
 
-![scene4](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/shimoda-fujiya-hotel/scene4.jpg)
+![つたに覆われた、曲面の窓がある廃ホテルの外観の画像](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/shimoda-fujiya-hotel/scene4.jpg)
 
 ---
 

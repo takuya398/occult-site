@@ -41,7 +41,7 @@ updatedAt: "2026-12-31T13:44:47+09:00"
 
 信憑性はCとした。廃ホテルがあることは複数のサイトで紹介されているが、営業の時期や怪異の話を裏付ける資料が見つかっていないためだ。
 
-![scene1](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/yami-hotel-chagall/scene1.jpg)
+![ブロック塀の奥に建つ、緑色の外壁の廃ホテルの画像](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/yami-hotel-chagall/scene1.jpg)
 
 ---
 
@@ -86,7 +86,7 @@ updatedAt: "2026-12-31T13:44:47+09:00"
 
 建物に近づくと体調が悪くなるという噂がある。事実として確認されたものではない。
 
-![scene2](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/yami-hotel-chagall/scene2.jpg)
+![「HOTEL Chagall」の看板と、柵でふさがれた入り口の画像](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/yami-hotel-chagall/scene2.jpg)
 
 ---
 
@@ -96,7 +96,7 @@ updatedAt: "2026-12-31T13:44:47+09:00"
 
 全国心霊マップに掲載されている、隣のホテルの元従業員の話。働き始めたときには、シャガールはすでに廃ホテルになっていた。勤務中に女性の泣き声が聞こえたり、光が見えたりすることが、たびたびあったという。（全国心霊マップより）
 
-![scene3](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/yami-hotel-chagall/scene3.jpg)
+![草木に覆われた、廃ホテルの入り口の白黒の画像](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/yami-hotel-chagall/scene3.jpg)
 
 **語られている噂**
 
@@ -122,7 +122,7 @@ updatedAt: "2026-12-31T13:44:47+09:00"
 
 周辺には営業中の施設や住宅がある。深夜に集まったり、騒いだりしないこと。
 
-![scene4](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/yami-hotel-chagall/scene4.jpg)
+![木々の間に「HOTEL Chagall」の看板が残る入り口の画像](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/yami-hotel-chagall/scene4.jpg)
 
 ---
 

@@ -43,7 +43,7 @@ updatedAt: "2026-12-31T13:44:47+09:00"
 
 信憑性はBとした。お堂の歴史は市の資料で、1963年の事件は書籍や記事で確認でき、名前を出した怪談作家の体験談もある。ただし、怪異そのものを裏付ける資料はない。
 
-![scene1](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/doryodo-ato/scene1.jpg)
+![木立の中に延びる板張りの道と、低い段の跡のイメージ画像](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/doryodo-ato/scene1.jpg)
 
 ---
 
@@ -102,7 +102,7 @@ JR横浜線「片倉駅」から徒歩約30分、またはバスで鑓水峠方�
 
 地蔵を壊した人が白い車に乗っていたことから、白い車で訪れると呪われるという噂がある。地蔵を壊した人や時期は確認できていない。
 
-![scene2](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/doryodo-ato/scene2.jpg)
+![赤い前掛けの石仏と、花の供えられた石塔のイメージ画像](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/doryodo-ato/scene2.jpg)
 
 ---
 
@@ -112,7 +112,7 @@ JR横浜線「片倉駅」から徒歩約30分、またはバスで鑓水峠方�
 
 稲川淳二が怪談として語ったとされる話。道了堂の首なし地蔵には「ふざけて触ると祟りがある」という話があった。取材中に地蔵に触れてしまったADが、帰宅直後に事故にあったという。後日、稲川が再び訪れたときには地蔵がなくなっていたとも語られている。（ブログ「絹の道・道了堂へ」より）
 
-![scene3](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/doryodo-ato/scene3.jpg)
+![夜の林に浮かぶ、石の台に置かれた地蔵の頭部のイメージ画像](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/doryodo-ato/scene3.jpg)
 
 **体験談②「林道を進むにつれ、霊気が段階的に強くなった」**
 
@@ -156,7 +156,7 @@ JR横浜線「片倉駅」から徒歩約30分、またはバスで鑓水峠方�
 
 石碑や灯籠、地蔵は、地域の歴史と信仰を伝えるものだ。触れたり、傷つけたりしないこと。
 
-![scene4](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/doryodo-ato/scene4.jpg)
+![夜の林に座る、赤い前掛けの石仏のイメージ画像](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/doryodo-ato/scene4.jpg)
 
 ---
 

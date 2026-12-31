@@ -27,7 +27,7 @@ evaluatedAt: "2026-12-29"
 
 アフシマノ嶽は、1713年に琉球王府が編んだ地誌『琉球国由来記』に「アフシマノ嶽」として記されている御嶽だと紹介されている。冨着の古い集落では、年中行事でこの御嶽を拝んできたと伝わる。
 
-![scene1](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/sss-utaki/scene1.jpg)
+![夜に照らされた、金属の扉のある赤瓦の建物の画像](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/sss-utaki/scene1.jpg)
 
 ## 基本情報
 
@@ -43,7 +43,7 @@ evaluatedAt: "2026-12-29"
 
 S字カーブが3つ続くことに由来するという説や、付近のガードレールに「SSS」の文字があったという説が語られている。どちらも確定した由来ではない。
 
-![scene2](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/sss-utaki/scene2.jpg)
+![夜に照らされた、赤瓦の屋根と柱だけの建物の画像](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/sss-utaki/scene2.jpg)
 
 ## 語られている噂
 
@@ -53,7 +53,7 @@ S字カーブが3つ続くことに由来するという説や、付近のガー
 
 いずれも公的な記録や資料での裏付けは確認できていない。三大修行場という呼び方も、今回は歴史資料で確認できなかった。
 
-![scene3](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/sss-utaki/scene3.jpg)
+![夜の拝所に座る、白い服の人の後ろ姿のイメージ画像](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/sss-utaki/scene3.jpg)
 
 ## 訪ねてはいけない理由
 
@@ -63,7 +63,7 @@ S字カーブが3つ続くことに由来するという説や、付近のガー
 
 沖縄の御嶽や拝所を肝試しの対象にしないでほしい。
 
-![scene4](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/sss-utaki/scene4.jpg)
+![拝所に座る人と、まわりの闇から伸びる手のイメージ画像](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/sss-utaki/scene4.jpg)
 
 ## 動画
 

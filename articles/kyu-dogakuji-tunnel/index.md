@@ -19,15 +19,15 @@ updatedAt: "2026-12-29T21:18:51+09:00"
 
 石井町の沿革をまとめた資料によると、童学寺越トンネルは1914年に完成した。2001年に新しい童学寺トンネルが開通し、旧トンネルは2004年3月に閉鎖された。出典には徳島新聞の記事が挙げられている。
 
-![scene1](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/kyu-dogakuji-tunnel/scene1.jpg)
+![枯れ木の斜面に挟まれた道と、トンネルの入り口の画像](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/kyu-dogakuji-tunnel/scene1.jpg)
 
 ## 語られる怪談
 
-![scene2](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/kyu-dogakuji-tunnel/scene2.jpg)
+![「この先行止まり」の看板が立つ、暗い道の画像](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/kyu-dogakuji-tunnel/scene2.jpg)
 
 霊を見た、閉鎖された入口で怪異があった、といった話がある。探索を記録した個人サイトは、原因とされる出来事を裏付ける新聞記事や公的記録を確認できなかったとしている。
 
-![scene3](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/kyu-dogakuji-tunnel/scene3.jpg)
+![石碑と、落石注意の標識の画像](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/kyu-dogakuji-tunnel/scene3.jpg)
 
 {{VIDEO}}
 
@@ -35,4 +35,4 @@ updatedAt: "2026-12-29T21:18:51+09:00"
 
 閉鎖は安全のための措置と考えられる。柵や壁を越えたり、壊したりしてはいけない。
 
-![scene4](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/kyu-dogakuji-tunnel/scene4.jpg)
+![コンクリートでふさがれた、トンネルの入り口の画像](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/kyu-dogakuji-tunnel/scene4.jpg)

@@ -43,7 +43,7 @@ updatedAt: "2026-12-29T19:23:33+09:00"
 
 1998年に2階南側西屋の部屋で、身元不明の男性の遺体（死後約3ヶ月）が発見されたといわれている。これは心霊情報サイトが伝える話で、公的資料や報道では確認していない。この話が「訪れた者は必ず近日中に交通事故に遭う」という噂と結びついた。インターネット上の心霊スポットランキングで「全国1位」になったという話がテレビで紹介され（東海テレビ報道）、侵入者が絶えない状況が続いた。2022年3月20日には廃墟内で実際に火災が発生し、消防車約20台が出動、約10時間後に鎮火した。
 
-![scene1](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/oukasou-ryou/scene1.jpg)
+![窓ガラスが割れ、骨組みがむき出しになった廃ホテルの外観の画像](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/oukasou-ryou/scene1.jpg)
 
 ---
 
@@ -112,7 +112,7 @@ updatedAt: "2026-12-29T19:23:33+09:00"
 
 廃墟に近づくだけで体調不良になるという証言が残っている。
 
-![scene2](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/oukasou-ryou/scene2.jpg)
+![布団が山積みになった、廃屋の和室の画像](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/oukasou-ryou/scene2.jpg)
 
 ---
 
@@ -122,7 +122,7 @@ updatedAt: "2026-12-29T19:23:33+09:00"
 
 怪異資料館は、侵入した人がその後に事故に遭ったとされる話として、次の4件を挙げている。1999年5月の愛知県内の事故（3名）、同年8月の四日市市内の堤防からの転落（4名）、同年9月の四日市市内の事故（5名）、2000年1月の鈴鹿市内の事故（4名重傷）だ。同サイト自身が噂レベルと注記しており、廃墟との関係は確認されていない。
 
-![scene3](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/oukasou-ryou/scene3.jpg)
+![壊れた家具やテレビが散らばる、廃墟の部屋の画像](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/oukasou-ryou/scene3.jpg)
 
 **体験談①「霊視調査では関西中部地方屈指の最恐スポットと判断された」**
 
@@ -154,7 +154,7 @@ updatedAt: "2026-12-29T19:23:33+09:00"
 
 湯の山温泉は1300年以上の歴史を持つ由緒ある温泉地だ。不法侵入・騒音・火災は地域全体への迷惑となる。
 
-![scene4](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/oukasou-ryou/scene4.jpg)
+![木々の間に見える、山の斜面に建つ廃ホテルの画像](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/oukasou-ryou/scene4.jpg)
 
 ---
 
