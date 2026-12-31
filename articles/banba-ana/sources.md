@@ -2,3 +2,6 @@
 - [怪異資料館「姥捨て山伝説が残る洞窟 静岡県のバンバ穴」](https://kaii-shiryoukan.com/post-2800/)
 - [全国心霊スポット調査「婆々穴」](https://shin-kichi.com/babbaana/)
 - [朱い塚「婆々穴（バンバ穴）」](https://scary.jp/spirit-spot/sizuoka-banbaana/)
+- [富士山クラブ「団体会員トップに聞く Vol.05 火山洞窟学会 立原弘会長」](http://www.fujisan.or.jp/Membership/interview_05.html) | 確認日: 2026-12-31 | 区分: Web資料 | 裏付け: 言い伝えの内容、テレビ番組での発掘、獣骨と鶏の籠、人骨は見つからなかったこと
+- [地質調査総合センター「熔岩洞穴の構造と成因について」(地質ニュース 1980年1月号)](https://www.gsj.jp/data/chishitsunews/80_01_08.pdf) | 確認日: 2026-12-31 | 区分: 学術資料 | 裏付け: 富士山麓の溶岩洞穴の一つであること、開口部の図
+- [Pioneer Caving Club「婆々穴ファンケイビング」](https://pioneercaving.club/2020/06/06/banbaana.html) | 確認日: 2026-12-31 | 区分: Web資料 | 裏付け: 底がドーム状で横穴が続くこと、ロープ装備での調査、人骨の話は真偽不明とされること

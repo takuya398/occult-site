@@ -2,3 +2,7 @@
 - [怪異資料館「道了堂跡」](https://kaii-shiryoukan.com/2964/)
 - [さんたつ「川奈まり子と歩く、八王子怪奇譚」](https://san-tatsu.jp/articles/295149/)
 - [絹の道・道了堂へ（ブログ）](https://info-hachiouji.tokyo/kinunomichishinrei)
+- [八王子市「はちおうじ物語其の七 主な構成文化財」](https://www.city.hachioji.tokyo.jp/kankobunka/003/monogatari/p026935.html) | 確認日: 2026-12-31 | 区分: 公的資料 | 裏付け: 道了堂の建立年と経緯、大塚山公園の整備年、残っている礎石と灯籠
+- [八王子市「絹の道」](https://www.city.hachioji.tokyo.jp/kankobunka/003/003/001/003/p005200.html) | 確認日: 2026-12-31 | 区分: 公的資料 | 裏付け: 絹の道の役割、お堂に込められた祈り、建物の取り壊し
+- [川奈まり子「谷戸の女（続・八王子）後編」](https://www.himalaya.com/article//722) | 確認日: 2026-12-31 | 区分: Web資料 | 裏付け: 1973年の事件の遺体発見場所が道了堂から約2キロ離れていること
+- [オカルトラベル「道了堂跡(大塚山公園)の歴史と怪談」](https://occultravel.com/archives/6432) | 確認日: 2026-12-31 | 区分: Web資料 | 裏付け: 1963年の事件、1973年の事件の場所、焼失時期に異説があること

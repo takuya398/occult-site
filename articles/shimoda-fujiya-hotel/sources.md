@@ -1,3 +1,6 @@
 - [廃墟写真ブログ Ruin's Cat「下田富士屋ホテル」](https://ruins-cat.com/blog-entry-386.html)
 - [全国心霊スポット調査「下田富士屋ホテル」](https://shin-kichi.com/shimodafujiyahotel/)
 - [心霊スポット畏怖「下田富士屋ホテル」](https://haunted-place.info/6290.html)
+- [TBS NEWS DIG「心霊スポット化…倒壊寸前の“廃墟ホテル”を行政代執行で撤去」](https://newsdig.tbs.co.jp/articles/-/2119730?display=1) | 確認日: 2026-12-31 | 区分: 報道資料 | 裏付け: 1962年の開業届、2001年の廃業届、2023年の火災、代執行の開始
+- [FNNプライムオンライン「20年以上放置された「廃墟ホテル」対象に行政代執行」](https://www.fnn.jp/articles/-/920637?display=full) | 確認日: 2026-12-31 | 区分: 報道資料 | 裏付け: 無断立ち入り、隣の住宅の被害、撤去は木造部分に限ること
+- [毎日新聞「旧下田富士屋ホテルがれき、緊急代執行で撤去」](https://mainichi.jp/articles/20250821/k00/00m/040/116000c) | 確認日: 2026-12-31 | 区分: 報道資料 | 裏付け: 緊急代執行の日付と理由
