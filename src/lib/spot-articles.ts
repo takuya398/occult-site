@@ -296,6 +296,8 @@ const buildSpotEntry = async (slug: string): Promise<SpotEntry | null> => {
       ? (dangerValue as SpotEntry["danger"])
       : undefined;
   const cover = normalizeString(frontmatter.cover) || normalizeString(frontmatter.coverImage) || normalizeString(frontmatter.heroImage);
+  // 外部の写真を使うときの作者名とライセンス(docs/image_rules.md)
+  const coverCredit = normalizeString(frontmatter.coverCredit);
   const ruby = normalizeString(frontmatter.ruby) || undefined;
   const youtube = normalizeString(frontmatter.youtube);
   const gitAddedDate = getGitAddedDate(slug);
@@ -326,8 +328,8 @@ const buildSpotEntry = async (slug: string): Promise<SpotEntry | null> => {
     ? {
         type: "image" as const,
         src: cover,
-        alt: `${title}のイメージ画像`,
-        credit: "イメージ画像",
+        alt: coverCredit ? `${title}の写真` : `${title}のイメージ画像`,
+        credit: coverCredit || "イメージ画像",
       }
     : undefined;
 

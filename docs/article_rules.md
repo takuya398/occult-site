@@ -17,3 +17,7 @@
 ## Styling
 - Do not add color or styling in Markdown.
 - Heading styling must be done in the renderer (ReactMarkdown components/CSS).
+
+## Images
+- Follow `docs/image_rules.md`.
+- External photos: set `coverCredit` in frontmatter and add a "画像のクレジット" section.

@@ -6,13 +6,13 @@ factLevel: "official"
 factBasis: "神奈川県の公表で、三井大橋と城山ダムの完成年を確認した。怪異の裏付けではない。"
 phenomenonTags: ["rumor"]
 evaluatedAt: "2026-12-29"
-updatedAt: "2026-12-29T19:35:00+09:00"
+updatedAt: "2026-12-31T13:11:20+09:00"
 prefecture: "神奈川県"
 category: "心霊スポット"
 danger: 3
 credibility: "C"
 tags: ["橋", "心霊スポット"]
-cover: "https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/mitsui-bridge/cover.jpg"
+cover: "https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/mitsui-bridge/scene1.jpg"
 youtube: "https://www.youtube.com/watch?v=ADS3CRTs2eg"
 summary: "神奈川県相模原市の津久井湖に架かる三井大橋は、1964年に完成した全長212mの橋。城山ダムの建設で多くの家屋が湖底に沈んだ。心霊の噂は確認されたものではない。"
 mapQuery: "三井大橋 神奈川県"
@@ -44,8 +44,6 @@ mapQuery: "三井大橋 神奈川県"
 神奈川県の紹介によると、三井大橋は1964年（昭和39年）に完成した全長212mの下路橋で、「かながわの橋100選」に選ばれています。
 
 湖をつくった城山ダムは1965年に完成しました。ダムの建設では、荒川集落の116世帯を含む285世帯、約1,400人の家屋が湖底に沈んだと紹介されています。
-
-![三井大橋のイメージ画像](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/mitsui-bridge/scene1.jpg)
 
 ---
 

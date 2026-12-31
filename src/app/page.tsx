@@ -7,7 +7,7 @@ import ArticleGridWithFilter from "@/components/ArticleGridWithFilter";
 import CategoryList from "@/components/CategoryList";
 import PopularTags from "@/components/PopularTags";
 import SidebarRankingWidget from "@/components/SidebarRankingWidget";
-import { getAllLatest, getLatestGrouped, getDailyHeroArticle, type LatestItem } from "@/lib/server-loaders";
+import { getAllLatest, getLatestGrouped, getDailyHeroArticle } from "@/lib/server-loaders";
 import { getRankingItems } from "@/lib/ranking/getRankingItems";
 import type { Metadata } from "next";
 
@@ -20,18 +20,8 @@ export const metadata: Metadata = pageMetadata({
 
 export const revalidate = 86400;
 
-const CDN = "https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto";
-
-function withCoverFallback(item: LatestItem): LatestItem {
-  if (item.cover) return item;
-  if (item.category === "spots") {
-    return { ...item, cover: `${CDN}/spots/${item.slug}/cover.jpg` };
-  }
-  return item;
-}
-
 export default async function Home() {
-  const articles = (await getAllLatest(20)).map(withCoverFallback);
+  const articles = await getAllLatest(20);
   const grouped = await getLatestGrouped(12);
 
   const rankingArticles = articles.slice(0, 5);

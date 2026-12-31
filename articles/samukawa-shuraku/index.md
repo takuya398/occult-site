@@ -8,9 +8,10 @@ danger: 3
 credibility: "B"
 tags: ["心霊スポット","廃村","集落","宮崎"]
 cover: "https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/samukawa-shuraku/cover.jpg"
+coverCredit: "写真: Sanjo / CC BY-SA 3.0（出典は記事末尾の「画像のクレジット」）"
 youtube: "https://www.youtube.com/watch?v=Wa5gkNft5X0"
 summary: "西都市の山あいにあった集落。1989年に住民が集団移転した。元住民の思いがある場所。"
-updatedAt: "2026-12-30T12:37:46+09:00"
+updatedAt: "2026-12-31T13:11:20+09:00"
 ---
 
 寒川(さぶかわ)集落は、宮崎県西都市の山中にあった集落だ。**心霊スポットとしてではなく、人が暮らした場所として知ってほしい。**
@@ -40,3 +41,9 @@ updatedAt: "2026-12-30T12:37:46+09:00"
 山道は険しく、建物は崩れるおそれがある。残された家財に触れない。元住民や関係者の思いを傷つける紹介や行為は控えてほしい。
 
 ![scene4](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/samukawa-shuraku/scene4.jpg)
+
+## 画像のクレジット
+
+- 表紙: 「[Sabukawa Saito 2010 01](https://commons.wikimedia.org/wiki/File:Sabukawa_Saito_2010_01.JPG)」 作者 Sanjo（Wikimedia Commons）、[CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/deed.ja)
+
+写真そのものは加工していない。表示用に大きさと形式を自動で変換しており、枠に合わせて端が隠れることがある。

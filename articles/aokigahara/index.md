@@ -2,13 +2,14 @@
 title: "【山梨県の心霊スポット】青木ヶ原樹海｜富士山麓の原生林で語られる怪異の噂"
 slug: "aokigahara"
 date: "2026-03-23"
-updatedAt: "2026-12-29T19:35:00+09:00"
+updatedAt: "2026-12-31T13:11:20+09:00"
 prefecture: "山梨県"
 category: "心霊スポット"
 danger: 5
 credibility: "C"
 tags: ["心霊スポット","森","樹海","山梨"]
 cover: "https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/aokigahara/cover.jpg"
+coverCredit: "写真: Big Ben in Japan / CC BY-SA 2.0（出典は記事末尾の「画像のクレジット」）"
 summary: "富士山北西麓に広がる約3,000ヘクタールの原生林。自衛隊の訓練中に何かに触れられたという話や、「助けて」という声の話などが語られている。いずれも事実として確認されたものではない。"
 mapQuery: "青木ヶ原樹海 山梨県"
 ---
@@ -34,6 +35,7 @@ mapQuery: "青木ヶ原樹海 山梨県"
 - [危険性と注意点](#危険性と注意点)
 - [まとめ](#まとめ)
 - [FAQ](#faq)
+- [画像のクレジット](#画像のクレジット)
 
 ---
 
@@ -44,6 +46,8 @@ mapQuery: "青木ヶ原樹海 山梨県"
 日本を代表する自殺の名所として長年語られてきた場所であり、地元警察やボランティアによる巡回・自殺防止看板の設置など対策が続けられている。自衛隊の訓練でも使用される場所で、複数の訓練参加者から「白い手」の目撃談が独立して報告されており、内容の一致からA評価の信憑性に値する。
 
 ![scene1](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/aokigahara/scene1.jpg)
+
+写真: Big Ben in Japan / CC BY-SA 2.0
 
 ---
 
@@ -120,6 +124,8 @@ mapQuery: "青木ヶ原樹海 山梨県"
 
 ![scene3](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/aokigahara/scene3.jpg)
 
+写真: Davide Mauro / CC BY-SA 4.0
+
 **体験談②「訓練中に『助けて』という声が聞こえた」**
 
 投稿者が友人の自衛官から聞いたという話だ。
@@ -164,6 +170,8 @@ mapQuery: "青木ヶ原樹海 山梨県"
 
 ![scene4](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/aokigahara/scene4.jpg)
 
+写真: Kounoichi / CC BY-SA 4.0
+
 ---
 
 ## まとめ
@@ -195,3 +203,11 @@ mapQuery: "青木ヶ原樹海 山梨県"
 ### Q. 観光で訪れることはできますか？
 
 はい。整備された遊歩道を使ったガイドツアーが行われており、「富岳風穴」「鳴沢氷穴」など観光スポットも近隣にあります。ただし遊歩道から外れることは絶対に避けてください。
+
+## 画像のクレジット
+
+- 表紙と1枚目: 「[Hiking in Aokigahara Sea of Trees (50295849761)](https://commons.wikimedia.org/wiki/File:Hiking_in_Aokigahara_Sea_of_Trees_%2850295849761%29.jpg)」 作者 Big Ben in Japan（Wikimedia Commons）、[CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/deed.ja)
+- 3枚目: 「[Warning signal for suicides in Aokigahara](https://commons.wikimedia.org/wiki/File:Warning_signal_for_suicides_in_Aokigahara.jpg)」 作者 Davide Mauro（Wikimedia Commons）、[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.ja)
+- 4枚目: 「[Fugaku Fuketu Entrance Stairs 20161025](https://commons.wikimedia.org/wiki/File:Fugaku_Fuketu_Entrance_Stairs_20161025.jpg)」 作者 Kounoichi（Wikimedia Commons）、[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.ja)
+
+写真そのものは加工していない。表示用に大きさと形式を自動で変換しており、枠に合わせて端が隠れることがある。
