@@ -1,11 +1,14 @@
 import { readdirSync, readFileSync } from "node:fs";
 import path from "node:path";
 import { hardcodedHotlines, staleHotlines, HOTLINE_STALE_DAYS } from "./lib/hotlines";
+import { applyExclusions, auditContent, type AuditTarget } from "./lib/content-audit";
 import { isRecordableDate } from "./lib/dates";
+import { todayInJapan } from "./lib/sources";
 import storiesData from "./data/json/stories.json";
 import umasData from "./data/json/uma.json";
 import entitiesData from "./data/json/entities.json";
 import mysteriesData from "./data/json/mysteries.json";
+import contentExclusions from "./data/content-audit-ignore.json";
 import { TAGS } from "./data/tags";
 import { UMA_TAG_CATEGORIES } from "./data/uma-tags";
 import { MYSTERY_TAGS } from "./data/mystery-tags";
@@ -293,10 +296,42 @@ const validateHotlines = () => {
   }
 };
 
+// 公開中の記事だけを、原稿の書き方で調べる
+const validateContent = (spots: BaseEntry[]) => {
+  const published = (entries: unknown, category: string): AuditTarget[] =>
+    (entries as (BaseEntry & { contentMd?: string; category: string })[])
+      .filter((entry) => entry.status === "published")
+      .map((entry) => ({
+        key: `${category}/${entry.slug}`,
+        title: entry.title,
+        summary: entry.summary,
+        body: [...new Set([entry.body, entry.content, entry.contentMd])].filter(Boolean).join("\n\n"),
+        coverAlt: typeof entry.coverImage === "object" ? entry.coverImage.alt : undefined,
+        // スポットの表紙は、外部の写真のときだけ作者名が入る
+        coverCredit: entry.coverImage?.credit === "イメージ画像" ? undefined : entry.coverImage?.credit,
+      }));
+  const targets = [
+    ...published(spots, "spots"),
+    ...published(mysteriesData, "mysteries"),
+    ...published(entitiesData, "entities"),
+    ...published(storiesData, "legends"),
+  ];
+  const { blocking, expired, stale } = applyExclusions(targets.flatMap(auditContent), contentExclusions, todayInJapan());
+  for (const issue of blocking) errors.push(`[${issue.id}] ${issue.message}`);
+  // 期限切れは PR の確認(GitHub Actions)だけで止める。日付が変わっただけで本番の反映が止まるのを防ぐ
+  for (const issue of expired) {
+    const message = `[${issue.id}] 除外の期限が切れています。直すか、期限を見直してください: ${issue.message}`;
+    if (process.env.GITHUB_ACTIONS) errors.push(message);
+    else console.warn(`警告: ${message}`);
+  }
+  for (const rule of stale) console.warn(`警告: 使われていない除外です。content-audit-ignore.json から消してください: ${rule.id}`);
+};
+
 const run = async () => {
   const spotsData = await getSpotEntriesFromArticles();
   errors.push(...(await getSpotEvaluationIssues()));
   validateHotlines();
+  validateContent(spotsData as BaseEntry[]);
 
   // spots・stories・mysteries は全体で slug 重複チェック（同一slugSet）
   validateDataset(spotsData as BaseEntry[], "spots", "spots");
