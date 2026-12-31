@@ -80,13 +80,13 @@ const markdownComponents: Components = {
   ),
   h2: (props) => (
     <h2
-      className="mb-4 mt-10 scroll-mt-24 rounded-md border-l-4 border-violet-500 bg-violet-100/70 px-4 py-2 text-2xl font-bold text-violet-900 dark:border-violet-400 dark:bg-violet-500/10 dark:text-violet-200"
+      className="mb-4 mt-10 scroll-mt-24 sm:scroll-mt-32 xl:scroll-mt-24 rounded-md border-l-4 border-violet-500 bg-violet-100/70 px-4 py-2 text-2xl font-bold text-violet-900 dark:border-violet-400 dark:bg-violet-500/10 dark:text-violet-200"
       {...omitNode(props)}
     />
   ),
   h3: (props) => (
     <h3
-      className="mb-3 mt-8 scroll-mt-24 border-l-2 border-indigo-400 pl-3 text-xl font-semibold text-indigo-800 dark:text-indigo-200"
+      className="mb-3 mt-8 scroll-mt-24 sm:scroll-mt-32 xl:scroll-mt-24 border-l-2 border-indigo-400 pl-3 text-xl font-semibold text-indigo-800 dark:text-indigo-200"
       {...omitNode(props)}
     />
   ),

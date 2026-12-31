@@ -150,7 +150,7 @@ export default function RootLayout({
           <Suspense fallback={null}>
             <Header />
           </Suspense>
-          <main className="pt-[145px] sm:pt-[61px]">{children}</main>
+          <main className="pt-[145px] sm:pt-[103px] xl:pt-[61px]">{children}</main>
           <Footer />
         </ThemeProvider>
       </body>

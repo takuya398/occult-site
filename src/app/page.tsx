@@ -78,7 +78,7 @@ export default async function Home() {
           </div>
 
           {/* サイドバー：PC右固定、スマホはメイン下部 */}
-          <aside className="w-full lg:sticky lg:top-[76px] lg:w-72 xl:w-80">
+          <aside className="w-full lg:sticky lg:top-[118px] xl:top-[76px] lg:w-72 xl:w-80">
             <SidebarRankingWidget
               weekly={weeklyRanking}
               monthly={monthlyRanking}
