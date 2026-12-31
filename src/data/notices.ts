@@ -5,9 +5,8 @@ export type Notice = {
 };
 
 const notices: Notice[] = [
-  { date: "2026/06/02", text: "心霊体験談の投稿受付中！あなたの不思議な体験をぜひ投稿してください。", url: "/experiences/new" },
-  { date: "2026/06/02", text: "心霊体験談投稿機能をリリースしました" },
-  { date: "2026/05/21", text: "新記事を追加しました" },
+  { date: "2026/12/31", text: "記事の出典の確認と、画像の作者・ライセンスの表示を進めています。" },
+  { date: "2026/06/02", text: "心霊体験談の投稿を受け付けています。あなたの不思議な体験をお寄せください。", url: "/experiences/new" },
 ];
 
 export default notices;

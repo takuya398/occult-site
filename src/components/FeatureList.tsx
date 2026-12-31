@@ -17,18 +17,9 @@ export default function FeatureList({ articles }: Props) {
 
   return (
     <div className="space-y-5">
-      <div className="flex items-center justify-between">
-        <h2 className="text-xl font-semibold text-zinc-800 dark:text-zinc-200">
-          特集・まとめ
-        </h2>
-        <Link
-          href="/spots"
-          prefetch={false}
-          className="text-xs text-zinc-500 hover:text-red-400 transition-colors"
-        >
-          もっと見る →
-        </Link>
-      </div>
+      <h2 className="text-xl font-semibold text-zinc-800 dark:text-zinc-200">
+        ピックアップ
+      </h2>
       <div className="grid gap-4 sm:grid-cols-3">
         {articles.slice(0, 3).map((item) => (
           <Link
@@ -52,7 +43,7 @@ export default function FeatureList({ articles }: Props) {
             </div>
             <div className="flex flex-1 flex-col p-4 gap-2">
               <span className="gothic-eyebrow text-[10px] tracking-widest text-red-400">
-                特集
+                本日のおすすめ
               </span>
               <h3 className="text-sm font-bold text-zinc-900 dark:text-zinc-100 line-clamp-2">
                 {item.title}

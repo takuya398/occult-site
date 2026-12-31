@@ -70,7 +70,7 @@ export default function Hero({ article, children }: Props) {
           )}
           <div className="absolute inset-0 bg-gradient-to-t from-black/90 via-black/50 to-transparent" />
           <div className="absolute inset-x-0 bottom-0 p-6 sm:p-10">
-            <p className="gothic-eyebrow text-xs mb-3">特集</p>
+            <p className="gothic-eyebrow text-xs mb-3">日替わり</p>
             <h2 className="text-2xl sm:text-3xl font-bold text-white mb-3 line-clamp-2 drop-shadow-lg">
               {article?.title ?? "日本各地の心霊スポット・怪談・UMAを探索する"}
             </h2>

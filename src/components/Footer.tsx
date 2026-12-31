@@ -11,9 +11,9 @@ const mainLinks = [
 
 const genreLinks = [
   { label: "心霊スポット", href: "/spots" },
+  { label: "怪事件・ミステリー", href: "/mysteries" },
   { label: "UMA・異形", href: "/entities" },
-  { label: "都市伝説", href: "/legends" },
-  { label: "怪談", href: "/legends" },
+  { label: "怪談・都市伝説", href: "/legends" },
   { label: "心霊体験談", href: "/experiences" },
 ];
 

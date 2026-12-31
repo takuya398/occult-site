@@ -47,7 +47,7 @@ export default function ArticleGridWithFilter({ grouped }: Props) {
   return (
     <div className="space-y-5">
       <h2 className="text-xl font-semibold text-zinc-800 dark:text-zinc-200">
-        新着記事
+        カテゴリー別の新着・更新
       </h2>
       <div className="flex flex-wrap gap-2">
         {TABS.map((tab) => (

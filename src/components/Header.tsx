@@ -80,6 +80,8 @@ export default function Header() {
     return "/spots";
   }, [pathname]);
 
+  const searchLabel = `${navLinks.find((link) => link.href === basePath)?.label}を検索`;
+
   useEffect(() => {
     setQuery(searchParams.get("q") ?? "");
   }, [searchParams]);
@@ -121,14 +123,14 @@ export default function Header() {
   const searchInput = (id: string, className: string) => (
     <form onSubmit={handleSubmit} className="flex items-center gap-2">
       <label htmlFor={id} className="sr-only">
-        サイト内検索
+        {searchLabel}
       </label>
       <input
         id={id}
         type="search"
         value={query}
         onChange={(e) => setQuery(e.target.value)}
-        placeholder="カテゴリ内検索"
+        placeholder={searchLabel}
         className={className}
       />
     </form>

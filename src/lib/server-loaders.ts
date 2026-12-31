@@ -5,6 +5,7 @@
 import { cache } from "react";
 import { getSpotEntriesFromArticles } from "@/lib/spot-articles";
 import { loadLegends, loadEntities, loadMysteries } from "@/loaders";
+import { isPromotable } from "@/lib/promotion";
 import type { Category } from "@/types";
 
 export type LatestItem = {
@@ -19,6 +20,7 @@ export type LatestItem = {
   category: Category;
   href: string;
   cover?: string;
+  content?: string;
 };
 
 export type ArticleCard = {
@@ -26,6 +28,7 @@ export type ArticleCard = {
   slug: string;
   href: string;
   cover?: string;
+  summary?: string;
   category: string;
 };
 
@@ -82,39 +85,57 @@ export type HeroArticle = {
   summary?: string;
 };
 
+const epochDays = () => Math.floor(Date.now() / 86_400_000);
+
+const toCard = (x: LatestItem): ArticleCard => ({
+  title: x.title,
+  slug: x.slug,
+  href: x.href,
+  cover: x.cover,
+  category: x.category,
+});
+
 export const getDailyHeroArticle = async (): Promise<HeroArticle> => {
   const all = await loadAllItems();
-  const pool = all.filter((x) => x.category === "spots" || x.category === "mysteries");
+  const pool = all.filter((x) => (x.category === "spots" || x.category === "mysteries") && isPromotable(x));
 
   if (pool.length === 0) return pool[0] as never;
 
-  const epochDays = Math.floor(Date.now() / 86_400_000);
-  const item = pool[epochDays % pool.length];
+  const item = pool[epochDays() % pool.length];
 
   return { title: item.title, href: item.href, cover: item.cover, summary: item.summary };
 };
 
-export const getLatestGrouped = async (limitEach = 12): Promise<GroupedArticles> => {
+/** 日替わりのおすすめ。カテゴリーごとに1件ずつ、ほかの枠と重ならない記事を選ぶ */
+export const getDailyPicks = async (excludeHrefs: string[]): Promise<ArticleCard[]> => {
+  const all = await loadAllItems();
+  const used = new Set(excludeHrefs);
+  return (["spots", "mysteries", "entities"] as const).flatMap((category) => {
+    const pool = all.filter((x) => x.category === category && x.cover && !used.has(x.href) && isPromotable(x));
+    if (pool.length === 0) return [];
+    const item = pool[epochDays() % pool.length];
+    return [{ ...toCard(item), summary: item.summary }];
+  });
+};
+
+export const getLatestGrouped = async (
+  limitEach = 12,
+  excludeHrefs: string[] = [],
+  limitAll = limitEach,
+): Promise<GroupedArticles> => {
   const all = await loadAllItems();
   const sorted = [...all].sort(sortByDate);
 
-  const toCard = (x: LatestItem): ArticleCard => ({
-    title: x.title,
-    slug: x.slug,
-    href: x.href,
-    cover: x.cover,
-    category: x.category,
-  });
-
   // "すべて"タブは各カテゴリから均等に枠を確保してから日付順に並べる
   // （spots記事が日付上位を独占するとミステリー等が全く出なくなるため）
-  const perCat = Math.ceil(limitEach / 4);
+  const perCat = Math.ceil(limitAll / 4);
+  const mixPool = sorted.filter((x) => !excludeHrefs.includes(x.href));
   const allMixed = [
-    ...sorted.filter((x) => x.category === "spots").slice(0, perCat),
-    ...sorted.filter((x) => x.category === "stories" || x.category === "legends").slice(0, perCat),
-    ...sorted.filter((x) => x.category === "entities").slice(0, perCat),
-    ...sorted.filter((x) => x.category === "mysteries").slice(0, perCat),
-  ].sort(sortByDate).slice(0, limitEach);
+    ...mixPool.filter((x) => x.category === "spots").slice(0, perCat),
+    ...mixPool.filter((x) => x.category === "stories" || x.category === "legends").slice(0, perCat),
+    ...mixPool.filter((x) => x.category === "entities").slice(0, perCat),
+    ...mixPool.filter((x) => x.category === "mysteries").slice(0, perCat),
+  ].sort(sortByDate).slice(0, limitAll);
 
   return {
     all: allMixed.map(toCard),

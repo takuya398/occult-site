@@ -42,7 +42,7 @@ export default function SidebarRankingWidget({ weekly, monthly, yearly }: Props)
       <div className="border-b border-zinc-100 px-4 pb-3 pt-4 dark:border-zinc-800">
         <div className="flex items-center justify-between">
           <h2 className="text-sm font-bold text-zinc-800 dark:text-zinc-200">
-            人気記事ランキング
+            反応の多い記事
           </h2>
           <Link
             href="/ranking"
@@ -51,6 +51,10 @@ export default function SidebarRankingWidget({ weekly, monthly, yearly }: Props)
             もっと見る →
           </Link>
         </div>
+
+        <p className="mt-1 text-[11px] text-zinc-400 dark:text-zinc-500">
+          コメントといいねの多い順。同じ数なら新しい順
+        </p>
 
         {/* Period tabs */}
         <div className="mt-3 flex gap-1">

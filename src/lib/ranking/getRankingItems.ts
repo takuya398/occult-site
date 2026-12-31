@@ -6,6 +6,7 @@
 import { createAdminClient, isPreviewWithoutDb } from "@/lib/supabase-admin";
 import { getSpotEntriesFromArticles } from "@/lib/spot-articles";
 import { loadLegends, loadEntities, loadMysteries } from "@/loaders";
+import { isPromotable } from "@/lib/promotion";
 import type { Category } from "@/types";
 
 export type Period = "weekly" | "monthly" | "yearly";
@@ -56,7 +57,7 @@ async function loadAllArticles(): Promise<ArticleMeta[]> {
   const mysteriesEntries = loadMysteries();
 
   return [
-    ...spots.map((x): ArticleMeta => ({
+    ...spots.filter(isPromotable).map((x): ArticleMeta => ({
       slug: x.slug,
       articleType: "spots",
       category: "spots",
@@ -104,7 +105,7 @@ async function loadAllArticles(): Promise<ArticleMeta[]> {
       existenceRank: x.existence_rank,
       publishedAt: x.publishedAt,
     })),
-    ...mysteriesEntries.map((x): ArticleMeta => ({
+    ...mysteriesEntries.filter(isPromotable).map((x): ArticleMeta => ({
       slug: x.slug,
       articleType: "mysteries",
       category: "mysteries",
