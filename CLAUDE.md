@@ -28,7 +28,7 @@
 ## 作業別
 - 記事: `article-writing` / 検査: `site-audit` / 開発: `dev-workflow`
 - 記事制作では、開発用のSkillと複数エージェントを使わない。
-- 画像は原則 GPT で生成する。仕様・権利・記録は `docs/image_rules.md`(2026-12-31 本人承認)。
+- 画像制作・生成指示・画像審査は `occult-image-production` を使う。画像は原則 GPT で生成し、仕様・権利・記録は `docs/image_rules.md` に従う。
 - ランキングや特集に出さない記事の基準は `docs/promotion_rules.md`。
 - プラグインの選び方に迷ったときだけ `docs/claude/plugins.md` を読む。
 
