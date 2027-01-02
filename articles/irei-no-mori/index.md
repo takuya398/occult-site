@@ -14,14 +14,14 @@ tags: ["慰霊", "事故", "岩手", "森"]
 cover: "https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/irei-no-mori/cover-v2"
 youtube: "https://www.youtube.com/watch?v=xI-fRsOYc1w"
 summary: "岩手県雫石町の「森のしずく公園」（旧・慰霊の森）は、1971年の全日空機と自衛隊機の衝突事故で亡くなった162人を追悼し、空の安全を祈る場所。心霊の噂も語られるが、確認されたものではない。"
-updatedAt: "2027-01-02T19:59:43+09:00"
+updatedAt: "2027-01-02T20:11:24+09:00"
 ---
 
 1971年7月30日、岩手県雫石町の上空で、全日本空輸の旅客機と航空自衛隊の戦闘機が衝突しました。旅客機の乗客と乗員162人全員が亡くなっています。
 
 墜落地に整備された場所は、いまも遺族や関係者が祈りを捧げる追悼の地です。
 
-※表紙、丸太の階段、杉の葉のしずくの画像は、AIで生成したイメージ画像です。実際の慰霊の森の写真ではありません。
+※この記事の画像は、AIで生成したイメージ画像です。実際の慰霊の森の写真ではありません。
 
 ---
 
@@ -74,7 +74,7 @@ updatedAt: "2027-01-02T19:59:43+09:00"
 
 「人の気配を感じる」「声が聞こえる」といった噂が語られることがあります。いずれも確認されたものではありません。この記事では、犠牲者の姿や最期を怪異として描く話は紹介しません。
 
-![慰霊の森（森のしずく公園）のイメージ画像](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/irei-no-mori/scene2.jpg)
+![霧の深い森で、苔むした岩の前に白と黄色の菊が供えられた、AI生成のイメージ画像](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/irei-no-mori/scene2-v3)
 
 ---
 
@@ -92,7 +92,7 @@ updatedAt: "2027-01-02T19:59:43+09:00"
 - 慰霊碑や慰霊堂、供え物に触れたり傷つけたりしないでください。
 - 山の中の長い階段があります。足元と熊の出没情報に注意してください。
 
-![慰霊の森（森のしずく公園）のイメージ画像](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/irei-no-mori/scene4.jpg)
+![倒木の上に置かれた熊よけの鈴、杖、登山靴の、AI生成のイメージ画像](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/irei-no-mori/scene4-v3)
 
 ---
 
