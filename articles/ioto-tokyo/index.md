@@ -14,12 +14,12 @@ factLevel: "official"
 factBasis: "厚生労働省の資料で、硫黄島の戦没者概数と未収容の遺骨が多いことを確認した。怪異の裏付けではない。"
 phenomenonTags: ["rumor"]
 evaluatedAt: "2026-12-29"
-updatedAt: "2027-01-02T19:22:40+09:00"
+updatedAt: "2027-01-02T19:35:57+09:00"
 ---
 
 硫黄島は、多くの戦没者が眠る慰霊の地です。怪談として語られることもありますが、まず史実を確認します。
 
-※表紙はAIで生成したイメージ画像で、実際の硫黄島の写真ではありません。
+※表紙と白い花束の画像は、AIで生成したイメージ画像です。実際の硫黄島の写真ではありません。
 
 ---
 
@@ -51,7 +51,7 @@ updatedAt: "2027-01-02T19:22:40+09:00"
 
 厚生労働省の資料では、硫黄島の遺骨収集は昭和27年（1952年）から行われています。令和8年3月末の時点で、収容された遺骨は10,780柱、収容されていない遺骨は11,120柱です（いずれも概数）。
 
-![文字が書き残された、古いコンクリートの壁の写真](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/ioto-tokyo/scene2.jpg)
+![島を望む岬の草地に白い花束が置かれた、AI生成のイメージ画像](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/ioto-tokyo/scene2-v2)
 
 ---
 
