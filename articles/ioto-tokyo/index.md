@@ -14,12 +14,12 @@ factLevel: "official"
 factBasis: "厚生労働省の資料で、硫黄島の戦没者概数と未収容の遺骨が多いことを確認した。怪異の裏付けではない。"
 phenomenonTags: ["rumor"]
 evaluatedAt: "2026-12-29"
-updatedAt: "2027-01-02T19:35:57+09:00"
+updatedAt: "2027-01-02T20:28:48+09:00"
 ---
 
 硫黄島は、多くの戦没者が眠る慰霊の地です。怪談として語られることもありますが、まず史実を確認します。
 
-※表紙と白い花束の画像は、AIで生成したイメージ画像です。実際の硫黄島の写真ではありません。
+※この記事の画像は、1945年の写真を除き、AIで生成したイメージ画像です。実際の硫黄島の写真ではありません。
 
 ---
 
@@ -59,13 +59,15 @@ updatedAt: "2027-01-02T19:35:57+09:00"
 
 水を求める声が聞こえる、兵士の姿を見たといった怪談が、ウェブの記事などで紹介されています。いずれも裏付けは確認できていません。戦没者と遺族に配慮し、興味本位で広めないようにしてください。
 
+![夕暮れの黒い砂浜に静かな波が寄せ、遠くに丘が見える、AI生成のイメージ画像](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/ioto-tokyo/scene3-v2)
+
 ---
 
 ## 訪問と注意点
 
 一般の人は自由に上陸できません。無断で近づかないでください。火山活動がある島であることにも注意が必要です。
 
-![花の供えられた「慰霊碑」の石碑の写真](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/ioto-tokyo/scene4.jpg)
+![海を望む岩の上の白い布に、水を入れた器と一輪の白い菊が置かれた、AI生成のイメージ画像](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/ioto-tokyo/scene4-v2)
 
 ---
 
