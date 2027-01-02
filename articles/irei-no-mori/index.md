@@ -11,15 +11,17 @@ category: "心霊スポット"
 danger: 5
 credibility: "C"
 tags: ["慰霊", "事故", "岩手", "森"]
-cover: "https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/irei-no-mori/cover.jpg"
+cover: "https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/irei-no-mori/cover-v2"
 youtube: "https://www.youtube.com/watch?v=xI-fRsOYc1w"
 summary: "岩手県雫石町の「森のしずく公園」（旧・慰霊の森）は、1971年の全日空機と自衛隊機の衝突事故で亡くなった162人を追悼し、空の安全を祈る場所。心霊の噂も語られるが、確認されたものではない。"
-updatedAt: "2026-12-29T19:23:33+09:00"
+updatedAt: "2027-01-02T19:59:43+09:00"
 ---
 
 1971年7月30日、岩手県雫石町の上空で、全日本空輸の旅客機と航空自衛隊の戦闘機が衝突しました。旅客機の乗客と乗員162人全員が亡くなっています。
 
 墜落地に整備された場所は、いまも遺族や関係者が祈りを捧げる追悼の地です。
+
+※表紙、丸太の階段、杉の葉のしずくの画像は、AIで生成したイメージ画像です。実際の慰霊の森の写真ではありません。
 
 ---
 
@@ -43,7 +45,7 @@ updatedAt: "2026-12-29T19:23:33+09:00"
 
 事故で亡くなった162人のうち125人は、静岡県富士市の方でした。富士市と雫石町は慰霊を通じて交流を続け、2013年には友好都市の提携を結んでいます。
 
-![慰霊の森（森のしずく公園）のイメージ画像](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/irei-no-mori/scene1.jpg)
+![霧の深い杉の森を上る丸太の階段の、AI生成のイメージ画像](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/irei-no-mori/scene1-v2)
 
 ---
 
@@ -80,7 +82,7 @@ updatedAt: "2026-12-29T19:23:33+09:00"
 
 出典と発言者を確認できる体験談は見つかっていません。出所を確かめられない話は、この記事では体験談として紹介しません。
 
-![慰霊の森（森のしずく公園）のイメージ画像](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/irei-no-mori/scene3.jpg)
+![杉の葉の先から落ちそうな一粒のしずくの、AI生成のイメージ画像](https://res.cloudinary.com/dgl4jmgvo/image/upload/f_auto,q_auto/spots/irei-no-mori/scene3-v2)
 
 ---
 
